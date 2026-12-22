@@ -22,6 +22,7 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}   # 대기했다가 돌아도 항상 최신 발송 기록을 읽음
       - uses: actions/setup-python@v5
         with: {python-version: "3.13", cache: pip}
       - run: pip install -q -r requirements.txt

@@ -245,3 +245,13 @@ def test_test_mode_sends_one_marked_message(world):
 
 def test_polite_endings_required():
     assert any("~니다" in b for b in bot.problems({**GOOD, "lines": ["엔비디아 주가가 3.5% 내렸다.", GOOD["lines"][1]]}, BODY))
+
+def test_already_sent():
+    old = ["이탈리아, 우크라이나에 최대 2조 8천억 원 규모 군사 지원 승인 / 이탈리아가", "[미국·반도체] 엔비디아 3.5% 하락, 수출 허가 재검토 여파 엔비디아"]
+    assert bot.already_sent("이탈리아, 우크라이나에 최대 2조8천억원 규모 군사 지원 승인", old)
+    assert bot.already_sent("엔비디아 3.5% 하락, 수출 허가 재검토 여파", old)
+    assert not bot.already_sent("엔비디아, 새 AI 칩 공개", old) and not bot.already_sent("독일, 우크라이나에 방공망 지원 승인", old)
+
+def test_same_story_in_channel_not_resent(world, monkeypatch):
+    monkeypatch.setattr(bot, "channel_posts", lambda cfg: ["[미국·반도체] " + GOOD["title"] + " 엔비디아 주가가"])
+    bot.run("live", CFG); assert world["sent"] == []

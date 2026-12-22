@@ -175,6 +175,14 @@ def prefilter(items, st, cfg, now):
     return out[:cfg["max_candidates"]]
 
 
+def already_sent(title, texts):
+    """제목의 두 글자 조각 80% 이상이 기존 글 앞부분에 있으면 같은 글로 본다."""
+    grams = lambda t: {t[i:i + 2] for i in range(len(t) - 1)}
+    norm = lambda t: re.sub(r"\W+", "", t.lower())
+    g = grams(norm(title))
+    return bool(g) and any(len(g & grams(norm(t[:len(title) + 60]))) / len(g) >= 0.8 for t in texts)
+
+
 def before_briefing(now, cfg):
     d = datetime.fromtimestamp(now, KST)
     m = d.hour * 60 + d.minute
@@ -438,6 +446,9 @@ def run(mode, cfg, now=None):
     log(f"1차 필터 통과: {len(cands)}건")
 
     def publish(post, main, region):
+        if already_sent(post["title"], [p["text"] for p in st["posted"]] + chan):
+            log("  같은 글이 이미 있어 제외:", post["title"])
+            return
         text = render(post, main, region, cfg)
         if mode == "live":
             log("발송:", send(text, cfg), "|", post["title"])
