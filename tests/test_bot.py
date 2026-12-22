@@ -255,3 +255,8 @@ def test_already_sent():
 def test_same_story_in_channel_not_resent(world, monkeypatch):
     monkeypatch.setattr(bot, "channel_posts", lambda cfg: ["[미국·반도체] " + GOOD["title"] + " 엔비디아 주가가"])
     bot.run("live", CFG); assert world["sent"] == []
+
+def test_spelled_out_acronyms_rejected():
+    p = lambda x: {**GOOD, "lines": [x, GOOD["lines"][1]]}
+    assert any("한글로" in b for b in bot.problems(p("에스앤피가 등급을 에이에이 마이너스로 내렸습니다."), BODY))
+    assert bot.problems(p("S&P가 등급을 AA-로 내렸습니다."), BODY) == []
