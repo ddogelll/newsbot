@@ -10,7 +10,7 @@ BODY = ("Nvidia shares fell 3.5% on Monday after the Commerce Department said it
         "The company expects a charge of $5.5 billion in the first quarter. Analysts at Morgan Stanley cut the "
         "price target to $180 from $200. The Nasdaq Composite lost 1.2%. ") * 2
 GOOD = {"n": 0, "ok": True, "tag": "미국·반도체", "title": "엔비디아 3.5% 하락, 수출 허가 재검토 여파",
-        "lines": ["엔비디아 주가가 3.5% 내렸다.", "회사는 1분기 55억 달러의 비용을 예상했다."],
+        "lines": ["엔비디아 주가가 3.5% 내렸습니다.", "회사는 1분기 55억 달러의 비용을 예상했습니다."],
         "evidence": ["Nvidia shares fell 3.5% on Monday", "a charge of $5.5 billion in the first quarter"]}
 
 def rss(items):
@@ -25,7 +25,7 @@ def rss(items):
 def test_numbers(line, ok):
     src = ("alpha beta gamma. delta epsilon zeta. $940 billion, 1.2 trillion, a quarter-point cut by end of 2027, "
            "Dec. meeting, passed 331-0, 10-year yield, 35,000 people, third quarter")
-    p = {"tag": "미국", "title": "제목", "lines": [line, "문장이다."], "evidence": ["alpha beta gamma", "delta epsilon zeta"]}
+    p = {"tag": "미국", "title": "제목", "lines": [line + "는 내용입니다.", "문장입니다."], "evidence": ["alpha beta gamma", "delta epsilon zeta"]}
     assert (bot.problems(p, src) == []) is ok, bot.problems(p, src)
 
 def test_fake_evidence_link_question():
@@ -132,7 +132,7 @@ def test_rejected_send_retries_next_run(world, capsys):
 KBODY = ("삼성전자가 미국 고객사와 5조 2,000억원 규모의 반도체 공급 계약을 맺었다고 22일 공시했다. 계약 기간은 2030년까지다. "
          "이는 지난해 매출의 1.7%에 해당한다. 삼성전자 주가는 장중 4.1% 올랐다. ") * 4
 KGOOD = {"n": 0, "ok": True, "tag": "국내", "title": "삼성전자, 5조2,000억원 공급 계약 <공시>",
-         "lines": ["삼성전자가 5조 2,000억원 규모의 공급 계약을 공시했다.", "주가는 장중 4.1% 올랐다."],
+         "lines": ["삼성전자가 5조 2,000억원 규모의 공급 계약을 공시했습니다.", "주가는 장중 4.1% 올랐습니다."],
          "evidence": ["5조 2,000억원 규모의 반도체 공급 계약", "삼성전자 주가는 장중 4.1% 올랐다"]}
 
 @pytest.fixture
@@ -229,7 +229,7 @@ def test_domestic_needs_higher_importance(monkeypatch):
         assert len(bot.select([a], [], CFG)) == n
 
 def test_plunge_needs_percent():
-    p = {**GOOD, "title": "엔비디아 급락", "lines": ["엔비디아 주가가 내렸다.", "회사는 비용을 예상했다."]}
+    p = {**GOOD, "title": "엔비디아 급락", "lines": ["엔비디아 주가가 내렸습니다.", "회사는 비용을 예상했습니다."]}
     assert any("등락률" in b for b in bot.problems(p, BODY))
     assert bot.problems({**p, "title": "엔비디아 3.5% 급락"}, BODY) == []
 
@@ -242,3 +242,6 @@ def test_reaction_to_posted_issue_dropped(monkeypatch):
 
 def test_test_mode_sends_one_marked_message(world):
     bot.run("test", CFG); assert len(world["sent"]) == 1 and "[테스트]" in world["sent"][0] and world["ai"] == 0
+
+def test_polite_endings_required():
+    assert any("~니다" in b for b in bot.problems({**GOOD, "lines": ["엔비디아 주가가 3.5% 내렸다.", GOOD["lines"][1]]}, BODY))
