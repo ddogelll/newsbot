@@ -5,9 +5,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "check=접속 점검, dry=글만 미리보기, live=채널에 발송"
+        description: "check=접속 점검, dry=글만 미리보기, live=채널에 발송, test=시험 글 1개 발송"
         type: choice
-        options: [check, dry, live]
+        options: [check, dry, live, test]
         default: check
 permissions:
   contents: write

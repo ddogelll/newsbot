@@ -1,5 +1,5 @@
 """국내·해외 증시 속보 봇: 수집·필터는 코드, 선별·작성은 AI, 사실 검증은 다시 코드.
-사용: python bot.py check|dry|live"""
+사용: python bot.py check|dry|live|test"""
 import calendar, hashlib, html, json, os, re, sys, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -407,6 +407,9 @@ def headlines(cands, st, cfg):
 
 
 def run(mode, cfg, now=None):
+    if mode == "test":                    # 텔레그램 연결만 확인
+        log("시험 발송:", send(f"<b>[테스트] 속보 봇 연결 확인</b>\n\n시험용 메시지입니다. 뉴스가 아닙니다.\n\n{cfg['footer']}", cfg))
+        return 0
     now = now or time.time()
     st = load_state(cfg, now)
     items, errors = collect(cfg)
@@ -492,6 +495,6 @@ def run(mode, cfg, now=None):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2 or sys.argv[1] not in ("check", "dry", "live"):
-        sys.exit("사용: python bot.py check|dry|live")
+    if len(sys.argv) != 2 or sys.argv[1] not in ("check", "dry", "live", "test"):
+        sys.exit("사용: python bot.py check|dry|live|test")
     sys.exit(run(sys.argv[1], load_cfg()))

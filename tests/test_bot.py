@@ -239,3 +239,6 @@ def test_reaction_to_posted_issue_dropped(monkeypatch):
         monkeypatch.setattr(bot, "ask", lambda *_: {"issues": [{"ids": [0], "region": "해외", "issue": "", "importance": 5,
             "market_wrap": False, "posted_match": match, "development": dev}]})
         assert len(bot.select([a], [], CFG)) == n, (match, dev)
+
+def test_test_mode_sends_one_marked_message(world):
+    bot.run("test", CFG); assert len(world["sent"]) == 1 and "[테스트]" in world["sent"][0] and world["ai"] == 0
