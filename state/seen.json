@@ -1,6 +1,11 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261222138552009",
+"https://www.mk.co.kr/news/stock/12240343",
+"https://www.yna.co.kr/view/AKR20261222163900002",
+"https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+"https://www.yna.co.kr/view/AKR20261223006800072",
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ObnB1UzQwUFh4LWxVTkZ5QXVjMjZORElEczI3LThPc3owNDllV2JKNkdvdWp0dUthTTMxb21kM1V4cXFwbnNaN3FjeDFqOUluWEhnNXJkS1NEZ3FQQWZ0VDlkNUpTZW9obDR6R2FyQWZFUkJlRFpKV2d3?oc=5",
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NT3ZHTW53bkxhQjNKbmVXVU90aGlud2dteUd2dTRYNk1TdEpPWVR2ZWNVd3dwUkhvb3BtZTY4Szl3dWhmbDgzUV9sZUltaHFhUllzeXFtWnRoMnZPWG40SmxHUU5xQTJOVnJGRlFUd2pTZ2ZkUkJyTGFn?oc=5",
 "https://www.yna.co.kr/view/AKR20261223004600079",
@@ -407,6 +412,11 @@
 "https://www.yna.co.kr/view/AKR20261222175800002"
 ],
 "seen_titles": [
+"6cffd209e892c979",
+"c78ed4d625236c5b",
+"005fd94b9bed703f",
+"16139799177102cb",
+"b001c0dc1455ff38",
 "0b6079cb1f44077a",
 "2a70f62ef0bcf3ad",
 "0759b3cfe96dfdef",
@@ -802,7 +812,9 @@
 "e0dacea154fe3bd9",
 "4f7e191dacfbe557"
 ],
-"pending": [],
+"pending": [
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oNkxtRmdFdl9SWWhWbWMtOWxFYXJmVkpvYnJRNUtUYkpQcG5nNHlmLVdEeVhUekE2Q29peEstZTVSM19jWnp1VG1ackNKb2NRMEFXa2NRR21zQQ?oc=5"
+],
 "posted": [
 {
 "t": 1797952815.6844833,
