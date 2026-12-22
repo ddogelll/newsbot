@@ -1,0 +1,229 @@
+import sys, time, json
+from email.utils import formatdate
+from pathlib import Path
+import pytest, yaml, requests
+sys.path.insert(0, str(Path(__file__).parent.parent))
+import bot
+CFG = KR = bot.load_cfg()
+EMPTY = {"seen_links": [], "seen_titles": []}
+BODY = ("Nvidia shares fell 3.5% on Monday after the Commerce Department said it would review export licenses. "
+        "The company expects a charge of $5.5 billion in the first quarter. Analysts at Morgan Stanley cut the "
+        "price target to $180 from $200. The Nasdaq Composite lost 1.2%. ") * 2
+GOOD = {"n": 0, "ok": True, "tag": "미국·반도체", "title": "엔비디아 3.5% 하락, 수출 허가 재검토 여파",
+        "lines": ["엔비디아 주가가 3.5% 내렸다.", "회사는 1분기 55억 달러의 비용을 예상했다."],
+        "evidence": ["Nvidia shares fell 3.5% on Monday", "a charge of $5.5 billion in the first quarter"]}
+
+def rss(items):
+    return ("<rss version='2.0'><channel>" + "".join(
+        f"<item><title>{t}</title><link>{l}</link><pubDate>{formatdate(ts)}</pubDate>{x}</item>"
+        for t, l, ts, x in items) + "</channel></rss>").encode()
+
+@pytest.mark.parametrize("line,ok", [
+    ("9,400억 달러다", True), ("9,500억 달러다", False), ("1조 2,000억 달러다", True), ("25bp 내렸다", True),
+    ("2027년 말까지다", True), ("12월에 결정한다", True), ("7% 올랐다", False), ("331-0으로 통과했다", True),
+    ("10년물 금리다", True), ("3만 5,000명이다", True), ("0.94조 달러다", True), ("3분기 실적이다", True)])
+def test_numbers(line, ok):
+    src = ("alpha beta gamma. delta epsilon zeta. $940 billion, 1.2 trillion, a quarter-point cut by end of 2027, "
+           "Dec. meeting, passed 331-0, 10-year yield, 35,000 people, third quarter")
+    p = {"tag": "미국", "title": "제목", "lines": [line, "문장이다."], "evidence": ["alpha beta gamma", "delta epsilon zeta"]}
+    assert (bot.problems(p, src) == []) is ok, bot.problems(p, src)
+
+def test_fake_evidence_link_question():
+    assert bot.problems(GOOD, BODY) == []
+    assert bot.problems({**GOOD, "evidence": ["Nvidia shares soared", GOOD["evidence"][0]]}, BODY)
+    assert bot.problems({**GOOD, "title": "왜 하락했나?"}, BODY)
+    assert bot.problems({**GOOD, "title": "@spam 참고"}, BODY)
+
+def test_word_match():
+    assert not bot.has_word("He said the chair", ["AI"]) and bot.has_word("New AI chip", ["ai"])
+    assert bot.has_word("S&P 500 slides", ["S&P"]) and bot.has_word("미 연준은", ["연준"])
+
+def test_google_feed_and_exclude():
+    now = time.time()
+    f = bot.parse_feed(rss([
+        ("Nvidia falls - Reuters", "https://news.google.com/x", now - 60, "<source url='u'>Reuters</source>"),
+        ("Nvidia stock forecast - The Motley Fool", "https://news.google.com/y", now, "<source url='u'>The Motley Fool</source>"),
+        ("Nvidia old - AP", "https://news.google.com/z", now - 9e4, "<source url='u'>AP</source>")]),
+        {"name": "Google News", "group": "해외"})
+    assert f[0]["title"] == "Nvidia falls" and f[0]["outlet"] == "Reuters"
+    assert [a["outlet"] for a in bot.prefilter(f, EMPTY, CFG, now)] == ["Reuters"]
+
+def test_sec():
+    d = {"filings": {"recent": {"form": ["4", "8-K"], "accessionNumber": ["1-1-1", "0001045810-26-000001"],
+         "acceptanceDateTime": ["2026-12-16T22:04:49.000Z"] * 2, "primaryDocument": ["a", "nvda.htm"], "items": ["", "2.02"]}}}
+    a, = bot.parse_sec(d, CFG["sec"])
+    assert a["link"].endswith("/1045810/000104581026000001/nvda.htm")
+
+def test_briefing_window():
+    at = lambda h, m: bot.datetime(2026, 12, 22, h, m, tzinfo=bot.KST).timestamp()
+    assert bot.before_briefing(at(6, 0), CFG) and bot.before_briefing(at(23, 0), CFG)
+    assert not bot.before_briefing(at(10, 0), CFG)
+
+def test_cross_check_needs_two_outlets():
+    a = {"google": True, "outlet": "Reuters", "title": "t", "desc": "", "link": "g"}
+    assert bot.build_source([a]) is None and bot.build_source([a, {**a, "outlet": "reuters"}]) is None
+    assert bot.build_source([a, {**a, "outlet": "AP"}])["main"]["link"] == "g"
+
+def test_channel():
+    assert bot.parse_channel("<div class='tgme_widget_message_text js-x'>[속보]<br/>연준</div>") == ["[속보] 연준"]
+
+class R:
+    def __init__(s, content=b"", js=None, code=200):
+        s.content, s.text, s._j, s.status_code, s.ok = content, content.decode(), js, code, code < 400
+    def json(s): return s._j
+    def raise_for_status(s):
+        if not s.ok: raise requests.HTTPError(str(s.status_code))
+
+@pytest.fixture
+def world(monkeypatch, tmp_path):
+    w = {"sent": [], "tg": "ok", "ai": 0, "drafts": [GOOD]}
+    now = time.time()
+    feed = rss([("Nvidia shares fall on export review", "https://www.cnbc.com/a", now - 300, "<description>d</description>")])
+    def get(url, **k):
+        if "cnbc.com/rs" in url: return R(feed)
+        if url == "https://www.cnbc.com/a":
+            return R(f"<html><body><article><h1>Nvidia</h1><p>{BODY}</p></article></body></html>".encode())
+        return R(code=503)
+    def post(url, json=None, **k):
+        if "telegram" in url:
+            if w["tg"] == "timeout": raise requests.ReadTimeout()
+            if w["tg"] == "bad": return R(js={"ok": False, "description": "no rights"}, code=400)
+            w["sent"].append(json["text"]); return R(js={"ok": True})
+        w["ai"] += 1
+        p = json["contents"][0]["parts"][0]["text"]
+        if "데스크" in p: out = {"issues": [{"ids": [0, 99], "region": "해외", "issue": "엔비디아 하락", "importance": 4, "market_wrap": False}]}
+        else: out = {"posts": [w["drafts"].pop(0) if len(w["drafts"]) > 1 else w["drafts"][0]]}
+        return R(js={"candidates": [{"content": {"parts": [{"text": __import__("json").dumps(out)}]}}]})
+    monkeypatch.setattr(bot.requests, "get", get); monkeypatch.setattr(bot.requests, "post", post)
+    monkeypatch.setattr(bot, "STATE", tmp_path / "state")
+    if "old" not in w: (tmp_path / "state").mkdir(); (tmp_path / "state/seen.json").write_text('{"initialized": true}')
+    monkeypatch.setenv("AI_API_KEY", "x"); monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "SECRET")
+    return w
+
+def test_live_once(world):
+    bot.run("live", CFG); n = world["ai"]; bot.run("live", CFG)
+    assert len(world["sent"]) == 1 and world["ai"] == n     # 두 번째 실행은 AI도 안 부름
+    t = world["sent"][0]; print(t)
+    assert t.startswith("<b>[미국·반도체] 엔비디아") and '<a href="https://www.cnbc.com/a">원문 보기(CNBC)</a>' in t
+
+def test_bad_draft_rewritten(world):
+    world["drafts"] = [{**GOOD, "title": "엔비디아 9% 급락"}, GOOD]
+    bot.run("live", CFG); assert len(world["sent"]) == 1 and "9%" not in world["sent"][0]
+
+def test_always_bad_never_sent(world):
+    world["drafts"] = [{**GOOD, "title": "엔비디아 9% 급락"}]
+    bot.run("live", CFG); assert world["sent"] == []
+
+def test_dry_sends_nothing(world):
+    bot.run("dry", CFG); assert world["sent"] == [] and "posted" not in (bot.STATE / "seen.json").read_text()
+
+def test_timeout_not_resent(world):
+    world["tg"] = "timeout"; bot.run("live", CFG); world["tg"] = "ok"; bot.run("live", CFG)
+    assert world["sent"] == []
+
+def test_rejected_send_retries_next_run(world, capsys):
+    world["tg"] = "bad"
+    with pytest.raises(RuntimeError): bot.run("live", CFG)
+    world["tg"] = "ok"; bot.run("live", CFG)
+    assert len(world["sent"]) == 1 and "SECRET" not in capsys.readouterr().out
+
+
+# ---------- 국내 ----------
+KBODY = ("삼성전자가 미국 고객사와 5조 2,000억원 규모의 반도체 공급 계약을 맺었다고 22일 공시했다. 계약 기간은 2030년까지다. "
+         "이는 지난해 매출의 1.7%에 해당한다. 삼성전자 주가는 장중 4.1% 올랐다. ") * 4
+KGOOD = {"n": 0, "ok": True, "tag": "국내", "title": "삼성전자, 5조2,000억원 공급 계약 <공시>",
+         "lines": ["삼성전자가 5조 2,000억원 규모의 공급 계약을 공시했다.", "주가는 장중 4.1% 올랐다."],
+         "evidence": ["5조 2,000억원 규모의 반도체 공급 계약", "삼성전자 주가는 장중 4.1% 올랐다"]}
+
+@pytest.fixture
+def kr(world, monkeypatch):
+    (bot.STATE / "seen.json").unlink()
+    now = time.time()
+    w = {**world, "items": [("코스피 상승 출발", "https://www.yna.co.kr/old", now - 600, "")], "n": 0, "chat": None, "pick": [0]}
+    def get(url, **k):
+        if "economy.xml" in url: return R(rss(w["items"]))
+        if "news.google" in url: return R(rss(w.get("google", []))) if w.get("google") else R(code=503)
+        if url.endswith("/a"): return R(f"<html><body><article><h1>x</h1><p>{KBODY}</p></article></body></html>".encode())
+        return R(code=503)
+    def post(url, json=None, **k):
+        if "telegram" in url:
+            w["sent"].append(json); return R(js={"ok": True})
+        w["n"] += 1
+        p = json["contents"][0]["parts"][0]["text"]
+        out = ({"issues": [{"ids": w["pick"], "region": "국내", "issue": "계약", "importance": 5, "market_wrap": False}]} if "데스크" in p else {"posts": [KGOOD]})
+        return R(js={"candidates": [{"content": {"parts": [{"text": __import__("json").dumps(out)}]}}]})
+    monkeypatch.setattr(bot.requests, "get", get); monkeypatch.setattr(bot.requests, "post", post)
+    w["sent"] = []
+    w["new"] = ("삼성전자 5조2천억 공급계약", "https://www.yna.co.kr/a", now - 60, "")
+    return w
+
+def test_kr_config_and_filter():
+    now = time.time()
+    assert len(KR["feeds"]) == 10 and len(KR["groups"]["국내"]["include_regex"]) > 150
+    mk = lambda t, age=0: {"title": t, "link": t, "t": now - age, "google": False, "group": "국내"}
+    ok = lambda t, age=0: bool(bot.prefilter([mk(t, age)], EMPTY, KR, now))
+    assert ok("삼성전자 대규모 수주") and ok("kospi 급락") and not ok("오늘 날씨 맑음")
+    assert not ok("[MK시그널] 삼성전자 매수") and not ok("[코스피] 장종료 2.2% 하락") and not ok("[외환] 원/달러 환율 15:30 기준가")
+    assert ok("삼성전자 수주", 5 * 3600) and not ok("삼성전자 수주", 7 * 3600)
+
+def test_kr_max_15_per_feed():
+    f = rss([(f"코스피 {i}", f"u{i}", time.time(), "") for i in range(30)])
+    assert len(bot.parse_feed(f, KR["feeds"][0])) == 15
+
+def test_kr_baseline_then_send(kr):
+    bot.run("live", KR)
+    st = json.loads((bot.STATE / "seen.json").read_text("utf-8"))
+    assert kr["sent"] == [] and kr["n"] == 0 and st["initialized"] and st["seen_links"] == ["https://www.yna.co.kr/old"]
+    kr["items"].insert(0, kr["new"]); bot.run("live", KR); bot.run("live", KR)
+    m, = kr["sent"]; print(m["text"])
+    assert m["parse_mode"] == "HTML" and m["text"].startswith("<b>[국내 속보] 삼성전자") and "&lt;공시&gt;" in m["text"]
+    assert '<a href="https://www.yna.co.kr/a">원문 보기(연합뉴스)</a> · @newspaper82' in m["text"]
+
+def test_kr_chat_id(kr, monkeypatch):
+    monkeypatch.setenv("TELEGRAM_CHAT_ID", "-1001"); bot.run("live", KR)
+    kr["items"].insert(0, kr["new"]); bot.run("live", KR); assert kr["sent"][0]["chat_id"] == "-1001"
+
+def test_kr_without_ai(kr, monkeypatch):
+    monkeypatch.delenv("AI_API_KEY"); bot.run("live", KR)
+    kr["items"][:0] = [kr["new"], ("코스피 사이드카 발동", "https://www.yna.co.kr/s", time.time(), "")]
+    bot.run("live", KR); bot.run("live", KR)
+    assert len(kr["sent"]) == 1 and "사이드카" in kr["sent"][0]["text"] and kr["n"] == 0
+
+def test_unverified_held_without_repeat_calls(kr):
+    bot.run("live", KR); g = lambda o, i: (f"삼성전자 대형 계약 {i} - {o}", f"https://news.google.com/{i}", time.time() - 60, f"<source url='u'>{o}</source>")
+    kr["google"] = [g("한경", 1)]
+    bot.run("live", KR); bot.run("live", KR); assert kr["n"] == 1 and kr["sent"] == []
+    kr["google"].append(g("서경", 2)); kr["pick"] = [0, 1]; bot.run("live", KR); assert kr["n"] >= 3
+
+def test_seen_limit(monkeypatch, tmp_path):
+    monkeypatch.setattr(bot, "STATE", tmp_path); st = bot.load_state(KR, 0)
+    for i in range(1500): bot.mark(st, {"link": str(i), "title": str(i)})
+    bot.save_state(st, KR, 0); assert len(st["seen_links"]) == 1000 and st["seen_links"][0] == "1499"
+
+def test_all_feeds_fail(kr, monkeypatch):
+    monkeypatch.setattr(bot.requests, "get", lambda *a, **k: R(code=503))
+    with pytest.raises(RuntimeError): bot.run("live", KR)
+
+def test_mixed_regions_one_ai_call(kr, monkeypatch):
+    bot.run("live", KR); old = bot.requests.get
+    ov = rss([("Nvidia shares fall on export review", "https://www.cnbc.com/b/a", time.time() - 60, "")])
+    monkeypatch.setattr(bot.requests, "get", lambda u, **k: R(ov) if "10000664" in u else
+        R(f"<html><body><article><p>{BODY}</p></article></body></html>".encode()) if "cnbc.com/b" in u else old(u, **k))
+    kr["items"].insert(0, kr["new"]); post0 = bot.requests.post
+    def post(url, json=None, **k):
+        if "telegram" in url: return post0(url, json=json, **k)
+        kr["n"] += 1; p = json["contents"][0]["parts"][0]["text"]
+        if "데스크" in p:
+            i = lambda s: int(next(l for l in p.splitlines() if s in l and l[0].isdigit()).split(".")[0])
+            out = {"issues": [{"ids": [i("삼성전자 5조")], "region": "국내", "issue": "a", "importance": 5, "market_wrap": False},
+                              {"ids": [i("Nvidia shares fall")], "region": "해외", "issue": "b", "importance": 3, "market_wrap": False}]}
+        else: out = {"posts": [KGOOD, {**GOOD, "n": 1}]}
+        return R(js={"candidates": [{"content": {"parts": [{"text": __import__("json").dumps(out)}]}}]})
+    monkeypatch.setattr(bot.requests, "post", post); bot.run("live", KR)
+    assert [m["text"][:9] for m in kr["sent"]] == ["<b>[국내 속보", "<b>[미국·반도"[:9]] and kr["n"] == 2
+
+def test_domestic_needs_higher_importance(monkeypatch):
+    a = {"title": "t", "outlet": "o", "desc": "", "link": "l"}
+    for region, n in (("국내", 0), ("해외", 1)):
+        monkeypatch.setattr(bot, "ask", lambda *_: {"issues": [{"ids": [0], "region": region, "issue": "", "importance": 3, "market_wrap": False}]})
+        assert len(bot.select([a], [], CFG)) == n

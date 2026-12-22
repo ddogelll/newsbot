@@ -1,0 +1,389 @@
+# 국내·해외 증시 속보 봇 설정. 토큰·이메일은 넣지 마세요 (공개 저장소라 누구나 봅니다).
+# 무엇을 올리고 뺄지의 기준은 prompt.txt에서 고칩니다.
+channel_handle: newspaper82
+footer: "📌 실시간 증시 브리핑·속보 👉 @newspaper82"
+model: gemini-3.5-flash-lite
+
+feed_timeout: 12          # 초
+max_posts_per_run: 3      # 한 번 실행에 최대 몇 건
+max_candidates: 60        # AI에 넘기는 최대 기사 수
+remember_days: 7          # 이미 올린 이슈를 기억하는 기간
+
+# 정기 브리핑 직전에는 단순 마감·개장 시황을 올리지 않음 (KST)
+briefing_times: ["06:05", "07:00", "09:05", "12:00", "15:35", "19:30", "23:35"]
+briefing_quiet_minutes: 40
+
+feeds:
+  - {group: 국내, name: 연합뉴스, url: "https://www.yna.co.kr/rss/economy.xml", max_items: 15}
+  - {group: 국내, name: 연합뉴스, url: "https://www.yna.co.kr/rss/market.xml", max_items: 15}
+  - {group: 국내, name: 연합뉴스, url: "https://www.yna.co.kr/rss/industry.xml", max_items: 15}
+  - {group: 국내, name: 매일경제, url: "https://www.mk.co.kr/rss/50200011/", max_items: 15}
+  - {group: 국내, name: 매일경제, url: "https://www.mk.co.kr/rss/30100041/", max_items: 15}
+  - {group: 국내, name: 구글뉴스, url: "https://news.google.com/rss/search?q=%EC%BD%94%EC%8A%A4%ED%94%BC+OR+%EC%BD%94%EC%8A%A4%EB%8B%A5+OR+%EB%82%98%EC%8A%A4%EB%8B%A5+OR+%EB%AF%B8%EA%B5%AD%EC%A6%9D%EC%8B%9C+OR+%EA%B2%BD%EC%A0%9C+%EC%86%8D%EB%B3%B4+when:1d&hl=ko&gl=KR&ceid=KR:ko", max_items: 15}
+  - {group: 해외, name: 연합뉴스, url: "https://www.yna.co.kr/rss/international.xml", need_keyword: true}
+  - {group: 해외, name: CNBC, url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664", need_keyword: false}
+  - {group: 해외, name: CNBC, url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362", need_keyword: true}
+  - {group: 해외, name: Google News, url: "https://news.google.com/rss/search?q=stock+market+OR+Federal+Reserve+OR+FOMC+OR+CPI+OR+Nasdaq+OR+Nvidia+OR+Apple+OR+Tesla+OR+Microsoft+when:1d&hl=en-US&gl=US&ceid=US:en", need_keyword: true}
+
+sec:
+  cik: "0001045810"
+  company: NVIDIA
+  forms: [8-K, 8-K/A, 10-Q, 10-Q/A, 10-K, 10-K/A]   # 임원 매도 신고(4, 144)는 제외
+
+groups:
+  국내:
+    max_age_hours: 6
+    min_importance: 4     # 1~5, 이 값 미만은 버림. 글이 너무 적으면 3으로
+    # 제목에 하나라도 있으면 통과 (정규식, 대소문자 무시)
+    include_regex:
+      - '속보'
+      - '긴급'
+      - '특징주'
+      - '사이드카'
+      - '서킷브레이커'
+      - 'FOMC'
+      - '연준'
+      - 'Fed'
+      - '기준금리'
+      - '금리'
+      - 'CPI'
+      - 'PCE'
+      - '물가'
+      - '고용'
+      - '실업률'
+      - '파월'
+      - '워시'
+      - '트럼프'
+      - 'Trump'
+      - '관세'
+      - 'tariff'
+      - '셧다운'
+      - 'shutdown'
+      - '예산안'
+      - '국방수권법'
+      - 'NDAA'
+      - '나스닥'
+      - 'Nasdaq'
+      - 'S&P'
+      - '다우'
+      - 'Dow'
+      - '코스피'
+      - 'KOSPI'
+      - '코스닥'
+      - 'KOSDAQ'
+      - '급락'
+      - '급등'
+      - '폭락'
+      - '폭등'
+      - '반등'
+      - '선물'
+      - '유가'
+      - 'WTI'
+      - 'Brent'
+      - '브렌트'
+      - '환율'
+      - '달러'
+      - '엔화'
+      - '위안화'
+      - '유로'
+      - '국채'
+      - '회사채'
+      - '국고채'
+      - '금값'
+      - '구리'
+      - '원자재'
+      - '수출'
+      - '수입'
+      - '무역수지'
+      - '반도체'
+      - 'HBM'
+      - 'D램'
+      - 'DRAM'
+      - '낸드'
+      - 'NAND'
+      - '파운드리'
+      - '어닝'
+      - 'earnings'
+      - '호실적'
+      - '어닝쇼크'
+      - '영업이익'
+      - '가이던스'
+      - 'guidance'
+      - '상장'
+      - 'IPO'
+      - '공모주'
+      - '공시'
+      - '자사주'
+      - '배당'
+      - '유상증자'
+      - '무상증자'
+      - 'M&A'
+      - '수주'
+      - '리포트'
+      - '목표가'
+      - '투자의견'
+      - '엔비디아'
+      - 'Nvidia'
+      - 'NVDA'
+      - '10-Q'
+      - '청문회'
+      - '앤트로픽'
+      - 'Anthropic'
+      - 'OpenAI'
+      - '애플'
+      - 'Apple'
+      - '마이크로소프트'
+      - 'Microsoft'
+      - '구글'
+      - 'Alphabet'
+      - '아마존'
+      - 'Amazon'
+      - '메타'
+      - 'Meta'
+      - '테슬라'
+      - 'Tesla'
+      - '브로드컴'
+      - 'Broadcom'
+      - 'TSMC'
+      - 'AMD'
+      - '인텔'
+      - 'Intel'
+      - '오라클'
+      - 'Oracle'
+      - '마이크론'
+      - 'Micron'
+      - '삼성전자'
+      - 'SK하이닉스'
+      - '삼성전기'
+      - '삼성바이오'
+      - '현대차'
+      - '기아'
+      - 'LG에너지'
+      - '에코프로'
+      - '한화'
+      - '두산에너빌리티'
+      - 'HD현대'
+      - '네이버'
+      - '카카오'
+      - '알테오젠'
+      - '조선'
+      - '방산'
+      - '원전'
+      - '전력'
+      - '2차전지'
+      - '배터리'
+      - '바이오'
+      - '제약'
+      - '자동차'
+      - '로봇'
+      - '해운'
+      - '수에즈'
+      - '파업'
+      - '노조'
+      - '한국은행'
+      - '한은'
+      - '금통위'
+      - 'BOJ'
+      - 'LPR'
+      - 'PBOC'
+      - '인민은행'
+      - 'ECB'
+      - '비트코인'
+      - 'Bitcoin'
+      - '이더리움'
+      - 'Ethereum'
+      - '이란'
+      - 'Iran'
+      - '호르무즈'
+      - '후티'
+      - 'upgrade'
+      - 'downgrade'
+      - 'price target'
+      - 'buyback'
+      - 'dividend'
+      - 'SEC'
+      - 'DOJ'
+    # 제목에 하나라도 있으면 제외 (마지막 3개는 정규장 마감 기사)
+    exclude_regex:
+      - '\[MK시그널\]'
+      - '\[경제스냅\]'
+      - '주식 초고수는 지금'
+      - '멘토링'
+      - '수상'
+      - '설명회'
+      - '사회공헌'
+      - '성폭행'
+      - '외교관'
+      - '\[코스(피|닥)\] ?장종료'
+      - '\[외환\].*(15:30|기준가)'
+      - '마감 ?종합'
+  해외:
+    max_age_hours: 3
+    min_importance: 3
+    # 제목·요약에 하나라도 있으면 통과 (영문은 단어 단위)
+    include:
+      - 증시
+      - 주가
+      - 지수
+      - 나스닥
+      - 다우
+      - S&P
+      - 닛케이
+      - 항셍
+      - 국채
+      - 금리
+      - 환율
+      - 달러
+      - 엔화
+      - 위안
+      - 유가
+      - 원유
+      - 금값
+      - 비트코인
+      - 암호화폐
+      - 가상화폐
+      - 연준
+      - 파월
+      - 일본은행
+      - 유럽중앙은행
+      - 인민은행
+      - 관세
+      - 수출통제
+      - 수출 통제
+      - 제재
+      - 규제
+      - 법안
+      - 백악관
+      - 트럼프
+      - 이란
+      - 이스라엘
+      - 호르무즈
+      - 우크라
+      - 러시아
+      - 대만
+      - 공습
+      - 미사일
+      - 공급망
+      - 희토류
+      - 반도체
+      - 엔비디아
+      - 테슬라
+      - 애플
+      - 마이크로소프트
+      - 구글
+      - 아마존
+      - 메타
+      - 오픈AI
+      - TSMC
+      - 실적
+      - stock
+      - stocks
+      - shares
+      - index
+      - futures
+      - Nasdaq
+      - Dow
+      - Nikkei
+      - Hang Seng
+      - Treasury
+      - yield
+      - yields
+      - bond
+      - bonds
+      - dollar
+      - yen
+      - yuan
+      - oil
+      - crude
+      - Brent
+      - gold
+      - bitcoin
+      - crypto
+      - Fed
+      - FOMC
+      - Federal Reserve
+      - BOJ
+      - ECB
+      - PBOC
+      - rate
+      - rates
+      - tariff
+      - tariffs
+      - export controls
+      - sanctions
+      - bill
+      - White House
+      - Trump
+      - Congress
+      - Senate
+      - Iran
+      - Israel
+      - Hormuz
+      - Ukraine
+      - Russia
+      - Taiwan
+      - strike
+      - strikes
+      - missile
+      - supply chain
+      - rare earth
+      - chip
+      - chips
+      - semiconductor
+      - AI
+      - Nvidia
+      - Tesla
+      - Apple
+      - Microsoft
+      - Google
+      - Alphabet
+      - Amazon
+      - Meta
+      - OpenAI
+      - AMD
+      - Broadcom
+      - Micron
+      - earnings
+      - guidance
+      - upgrade
+      - downgrade
+      - price target
+    # 제목·매체명에 하나라도 있으면 제외
+    exclude:
+      - Motley Fool
+      - fool.com
+      - Zacks
+      - Trefis
+      - Seeking Alpha
+      - 24/7 Wall St
+      - Better Buy
+      - stocks to buy
+      - stock to buy
+      - Should You Buy
+      - If You'd Invested
+      - If You Had Invested
+      - Prediction
+      - GlobeNewswire
+      - PR Newswire
+      - Business Wire
+      - 코스피
+      - 코스닥
+      - 한국은행
+      - 한은
+      - 사회공헌
+
+# AI_API_KEY가 없을 때만 쓰는 좁은 규칙. 맞는 기사만 제목과 링크로 발송
+no_ai_regex:
+  - '사이드카'
+  - '서킷브레이커'
+  - '기준금리.*(인상|인하|동결)'
+  - '(코스피|코스닥).*(폭락|폭등)'
+
+# 처음부터 '이미 올린 이슈'로 아는 것 (2026-12-22 09:00 KST 기준)
+already_posted:
+  - 미 하원 S.6088(대중 AI 칩 수출통제) 331-0 통과
+  - 트럼프 무연탄 100% 관세, 한국 15% 상한 유지
+  - 연준 GSIB 추가자본 2027년 말까지 동결
+  - 아마존 비버밸리 원전 20년 PPA, SMR 검토
+  - 이란의 쿠웨이트 미군 기지 미사일·드론 공격
+  - 모건스탠리 내년 AI 부채 조달 9,400억 달러 전망
