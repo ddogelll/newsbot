@@ -227,3 +227,8 @@ def test_domestic_needs_higher_importance(monkeypatch):
     for region, n in (("국내", 0), ("해외", 1)):
         monkeypatch.setattr(bot, "ask", lambda *_: {"issues": [{"ids": [0], "region": region, "issue": "", "importance": 3, "market_wrap": False}]})
         assert len(bot.select([a], [], CFG)) == n
+
+def test_plunge_needs_percent():
+    p = {**GOOD, "title": "엔비디아 급락", "lines": ["엔비디아 주가가 내렸다.", "회사는 비용을 예상했다."]}
+    assert any("등락률" in b for b in bot.problems(p, BODY))
+    assert bot.problems({**p, "title": "엔비디아 3.5% 급락"}, BODY) == []
