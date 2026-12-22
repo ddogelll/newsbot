@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261223022900009",
 "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN1VweUx3bUxyV1RlMGU4dlJ6bkVsSWlBTHQ0ajY1VDNOWXNXc0dGSldTZjBSVzdwb3kzd1I2dmtBci1uNUExZTFXcW1VQ1l3WDBhNlJfM05uaVRnc3RXZElpc0o4bTFrU1RRYXp4NkQ1cVYxQkZVbmpXN0wwbVhrcWZrRmhiamhlMVpmRHFNUnBFcmVuLW05eDg0VjR1YlBHSEFNVl9fa1lBaEEydzVR?oc=5",
 "https://www.yna.co.kr/view/AKR20261223006851072",
 "https://www.yna.co.kr/view/AKR20261223023900017",
@@ -460,6 +461,7 @@
 "https://www.yna.co.kr/view/AKR20261222175800002"
 ],
 "seen_titles": [
+"567d293b00a402cc",
 "d800dcfccc756f37",
 "b354191cb8c7b208",
 "540f5cfa2feda08c",
@@ -973,6 +975,10 @@
 {
 "t": 1797981848.0275445,
 "text": "앤스로픽 양자 연구 결과 발표에 비트코인 8% 급등 / 앤스로픽이 양자 컴퓨팅이 비트코인 네트워크 암호화에 즉각적인 위협이 되지 않는다는 연구 결과를 발표했습니다. 비트코인 가격은 코인 메트릭스 기준 8% 급등하여 4만 8,411.44달러를 기록했습니다. 스완 비트코인의 CEO 코리 클립스텐은 투자자들이 문제가 해결될 것이라는 점을 확인하면 자금을 다시 배분하기 시작할 것이라고 밝혔습니다."
+},
+{
+"t": 1797982747.2499537,
+"text": "미 정보기관, 중국 견제 위해 오픈AI 등 주요 AI 기업들과 정보 공유 / 미국 정보기관들이 중국과의 경쟁에서 우위를 점하기 위해 오픈AI, 앤트로픽 등 주요 AI 기업들과 정보를 공유하고 있습니다. 미국 중앙정보국은 중국 정부의 AI 프로그램에 관한 기밀 경제 정보를 포함한 자료를 이들 기업에 제공하고 있습니다. 국가안보국도 이달 초 AI 기업들과 협력해 암호화 연구를 발전시키고 외국 정보기관의 위협으로부터 이들을 보호하고 있다"
 }
 ]
 }
