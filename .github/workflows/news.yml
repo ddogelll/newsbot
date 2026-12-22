@@ -1,0 +1,45 @@
+name: news-watch
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # 5분마다
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check=접속 점검, dry=글만 미리보기, live=채널에 발송"
+        type: choice
+        options: [check, dry, live]
+        default: check
+permissions:
+  contents: write
+concurrency:
+  group: news-watch
+  cancel-in-progress: false
+jobs:
+  run:
+    # 자동 실행은 저장소 변수 LIVE가 true일 때만 켜짐
+    if: github.event_name == 'workflow_dispatch' || vars.LIVE == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip}
+      - run: pip install -q -r requirements.txt
+      - name: Run
+        env:
+          MODE: ${{ inputs.mode || 'live' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+        run: python bot.py "$MODE"
+      - name: Save state
+        if: always()
+        run: |
+          git add state
+          git diff --cached --quiet && exit 0
+          git config user.name "news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "state"
+          for i in 1 2 3 4 5; do git push -q && exit 0; git pull -q --rebase; sleep 2; done
+          exit 1
