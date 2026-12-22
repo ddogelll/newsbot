@@ -1,6 +1,16 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261223007000072",
+"https://www.yna.co.kr/view/AKR20261222168000002",
+"https://www.yna.co.kr/view/AKR20261223008800072",
+"https://news.google.com/rss/articles/CBMiekFVX3lxTFBTQXhhM3dYNngtX2FuUTBMbGlpRTBUWFVkNGlFbDJZLTV0WU9qaGNXcW13NnhZSzl6VDZVeG9qMHZYMElqdk5EZURpYWhlLTFBYVdJV085a3JmTTFYWTVrd014dGNXSmhMUlZqMDJwRURPeGJwaENyMHh3?oc=5",
+"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOU1NVTd6ZHhJN3NyV1lDVlBsRG4tTWdpUDJVR05sWXpob0FnNVdmc0lvRGJDV1RnQUV0TEJDdjF0UGZyNmhqY09fYnlHeDZrMzBaU2VvUDZvQV9uZTVqR01BM0dRZGVzVUpHZEFwcHZlMVNoUnFMbEpZS1VtUVNCRm1qQmg1TUlwWWRONGV4cUdTdHRHcURIZHA4Q3RKUWdUa1ZfNUpodzA?oc=5",
+"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yWHFQNlM0TFVJbC1uOVJnMy1kc0h2cnV6enVYTldBTzF4V2pfa01oMkdmeWpBdmI0RUNRX1laVjcyekt1T0pJWWI2dTRibTBvNXpmVTZYVmtEeUhfVUhCY0Y5MWJwdW8?oc=5",
+"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kdU9pd0tIazF1ck1QXy1KQzM3M1l1MTZEOXFMaXNoRDNQVFNLUFhtSDd0YUp1V2hUdVRxbnVrcWc3elBfbFMyYWtOc05ZVVV3Zm04TQ?oc=5",
+"https://www.yna.co.kr/view/AKR20261222137600008",
+"https://www.yna.co.kr/view/AKR20261222177100008",
+"https://www.yna.co.kr/view/AKR20261223008000071",
 "https://www.yna.co.kr/view/AKR20261222138552009",
 "https://www.mk.co.kr/news/stock/12240343",
 "https://www.yna.co.kr/view/AKR20261222163900002",
@@ -412,6 +422,16 @@
 "https://www.yna.co.kr/view/AKR20261222175800002"
 ],
 "seen_titles": [
+"61e71ce6b7105e6e",
+"ec18714141df5fde",
+"327c929dd204b9de",
+"a442fadf090e5380",
+"ab4e9c3a5dc7a4ca",
+"4a7c788efd81fb84",
+"87fb07672a3768e9",
+"449a80da1ac3f001",
+"acd1e1e5dbaddfc0",
+"7499a0f1c407fef6",
 "6cffd209e892c979",
 "c78ed4d625236c5b",
 "005fd94b9bed703f",
@@ -812,9 +832,7 @@
 "e0dacea154fe3bd9",
 "4f7e191dacfbe557"
 ],
-"pending": [
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oNkxtRmdFdl9SWWhWbWMtOWxFYXJmVkpvYnJRNUtUYkpQcG5nNHlmLVdEeVhUekE2Q29peEstZTVSM19jWnp1VG1ackNKb2NRMEFXa2NRR21zQQ?oc=5"
-],
+"pending": [],
 "posted": [
 {
 "t": 1797952815.6844833,
@@ -859,6 +877,18 @@
 {
 "t": 1797965933.8458378,
 "text": "가디 아이젠코트 이스라엘 총리, 트럼프 대통령과 플로리다 회동 / 가디 아이젠코트 이스라엘 신임 총리가 취임 후 처음으로 도널드 트럼프 미국 대통령과 회동을 가집니다. 이번 회동에서는 이란과 가자지구 문제 등이 주요 의제로 논의될 예정입니다. 트럼프 행정부는 최근 의회 승인 절차를 우회해 이스라엘에 약 70억 달러 규모의 무기 판매를 추진했습니다."
+},
+{
+"t": 1797974109.1499505,
+"text": "중동 무력 충돌 격화로 브렌트유 3.63% 상승 등 국제유가 급등 / 22일 중동 지역의 무력 충돌 격화로 국제유가가 3%대 급등했습니다. 런던 ICE 선물거래소에서 브렌트유는 전장보다 3.63% 오른 배럴당 93.90달러에 마감했습니다. 뉴욕상업거래소에서 서부텍사스산원유는 전장보다 3.27% 상승한 배럴당 84.34달러에 거래를 마쳤습니다."
+},
+{
+"t": 1797974109.1499505,
+"text": "정부, 서민금융 지원 재원 마련에 한국은행 발권력 활용 검토 / 정부가 서민금융 지원 확대를 위한 재원 마련 방안의 하나로 한국은행의 발권력을 활용하는 방안을 검토한 것으로 확인되었습니다. 한국은행은 법적 근거와 중앙은행의 역할 등을 고려해 부적절하다는 입장을 보인 것으로 알려졌습니다. 한은 관계자는 구체적으로 결정된 바 없으며 정부와의 협의 내용도 공개할 수 없다고 밝혔습니다."
+},
+{
+"t": 1797974109.1499505,
+"text": "미국 12월 소비자신뢰지수 92.2로 하락 / 미 경제조사단체 콘퍼런스보드는 12월 미국의 소비자신뢰지수가 92.2로 전월 대비 10.2포인트 떨어졌다고 밝혔습니다. 현재상황지수는 전월 대비 11.4포인트 하락한 119.9를 기록했습니다. 기대지수는 전월 대비 9.2포인트 내린 73.8로 집계되었습니다. 퍼거스 매코믹 콘퍼런스보드 선임 이코노미스트는 주식시장 손실과 높은 금리, 인플레이션 등이 반영됐을"
 }
 ]
 }
