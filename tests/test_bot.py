@@ -91,7 +91,7 @@ def world(monkeypatch, tmp_path):
             w["sent"].append(json["text"]); return R(js={"ok": True})
         w["ai"] += 1
         p = json["contents"][0]["parts"][0]["text"]
-        if "데스크" in p: out = {"issues": [{"ids": [0, 99], "region": "해외", "issue": "엔비디아 하락", "importance": 4, "market_wrap": False}]}
+        if "데스크" in p: out = {"issues": [{"ids": [0, 99], "region": "해외", "issue": "엔비디아 하락", "importance": 4, "market_wrap": False, "posted_match": "", "development": "새사건"}]}
         else: out = {"posts": [w["drafts"].pop(0) if len(w["drafts"]) > 1 else w["drafts"][0]]}
         return R(js={"candidates": [{"content": {"parts": [{"text": __import__("json").dumps(out)}]}}]})
     monkeypatch.setattr(bot.requests, "get", get); monkeypatch.setattr(bot.requests, "post", post)
@@ -150,7 +150,7 @@ def kr(world, monkeypatch):
             w["sent"].append(json); return R(js={"ok": True})
         w["n"] += 1
         p = json["contents"][0]["parts"][0]["text"]
-        out = ({"issues": [{"ids": w["pick"], "region": "국내", "issue": "계약", "importance": 5, "market_wrap": False}]} if "데스크" in p else {"posts": [KGOOD]})
+        out = ({"issues": [{"ids": w["pick"], "region": "국내", "issue": "계약", "importance": 5, "market_wrap": False, "posted_match": "", "development": "새사건"}]} if "데스크" in p else {"posts": [KGOOD]})
         return R(js={"candidates": [{"content": {"parts": [{"text": __import__("json").dumps(out)}]}}]})
     monkeypatch.setattr(bot.requests, "get", get); monkeypatch.setattr(bot.requests, "post", post)
     w["sent"] = []
@@ -215,8 +215,8 @@ def test_mixed_regions_one_ai_call(kr, monkeypatch):
         kr["n"] += 1; p = json["contents"][0]["parts"][0]["text"]
         if "데스크" in p:
             i = lambda s: int(next(l for l in p.splitlines() if s in l and l[0].isdigit()).split(".")[0])
-            out = {"issues": [{"ids": [i("삼성전자 5조")], "region": "국내", "issue": "a", "importance": 5, "market_wrap": False},
-                              {"ids": [i("Nvidia shares fall")], "region": "해외", "issue": "b", "importance": 3, "market_wrap": False}]}
+            out = {"issues": [{"ids": [i("삼성전자 5조")], "region": "국내", "issue": "a", "importance": 5, "market_wrap": False, "posted_match": "", "development": "새사건"},
+                              {"ids": [i("Nvidia shares fall")], "region": "해외", "issue": "b", "importance": 3, "market_wrap": False, "posted_match": "", "development": "새사건"}]}
         else: out = {"posts": [KGOOD, {**GOOD, "n": 1}]}
         return R(js={"candidates": [{"content": {"parts": [{"text": __import__("json").dumps(out)}]}}]})
     monkeypatch.setattr(bot.requests, "post", post); bot.run("live", KR)
@@ -225,10 +225,17 @@ def test_mixed_regions_one_ai_call(kr, monkeypatch):
 def test_domestic_needs_higher_importance(monkeypatch):
     a = {"title": "t", "outlet": "o", "desc": "", "link": "l"}
     for region, n in (("국내", 0), ("해외", 1)):
-        monkeypatch.setattr(bot, "ask", lambda *_: {"issues": [{"ids": [0], "region": region, "issue": "", "importance": 3, "market_wrap": False}]})
+        monkeypatch.setattr(bot, "ask", lambda *_: {"issues": [{"ids": [0], "region": region, "issue": "", "importance": 3, "market_wrap": False, "posted_match": "", "development": "새사건"}]})
         assert len(bot.select([a], [], CFG)) == n
 
 def test_plunge_needs_percent():
     p = {**GOOD, "title": "엔비디아 급락", "lines": ["엔비디아 주가가 내렸다.", "회사는 비용을 예상했다."]}
     assert any("등락률" in b for b in bot.problems(p, BODY))
     assert bot.problems({**p, "title": "엔비디아 3.5% 급락"}, BODY) == []
+
+def test_reaction_to_posted_issue_dropped(monkeypatch):
+    a = {"title": "t", "outlet": "o", "desc": "", "link": "l"}
+    for match, dev, n in (("S.6088 통과", "반응", 0), ("S.6088 통과", "새사건", 0), ("S.6088 통과", "공식진전", 1), ("", "새사건", 1), ("", "재탕", 0)):
+        monkeypatch.setattr(bot, "ask", lambda *_: {"issues": [{"ids": [0], "region": "해외", "issue": "", "importance": 5,
+            "market_wrap": False, "posted_match": match, "development": dev}]})
+        assert len(bot.select([a], [], CFG)) == n, (match, dev)

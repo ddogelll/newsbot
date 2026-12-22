@@ -197,7 +197,8 @@ def obj(**p):
     return {"type": "OBJECT", "properties": p, "required": list(p)}
 
 
-SELECT_SCHEMA = obj(issues=arr(obj(ids=arr(I), region={"type": "STRING", "enum": ["국내", "해외"]}, issue=S, importance=I, market_wrap=B)))
+SELECT_SCHEMA = obj(issues=arr(obj(ids=arr(I), region={"type": "STRING", "enum": ["국내", "해외"]}, issue=S,
+    posted_match=S, development={"type": "STRING", "enum": ["새사건", "공식진전", "반응", "재탕"]}, importance=I, market_wrap=B)))
 WRITE_SCHEMA = obj(posts=arr(obj(n=I, ok=B, tag=S, title=S, lines=arr(S), evidence=arr(S))))
 
 SELECT_PROMPT = """너는 텔레그램 채널의 국내·해외 증시 속보 데스크다. 아래 기사 목록에서 속보로 올릴 이슈만 고른다.
@@ -209,6 +210,9 @@ SELECT_PROMPT = """너는 텔레그램 채널의 국내·해외 증시 속보 �
 - 같은 사건을 다룬 기사는 번호를 한 묶음(ids)으로 모은다. 다른 사건을 섞지 않는다.
 - '이미 올린 이슈'와 같은 사건이면 새 수치나 확정 결과(표결 통과, 서명, 공식 발표, 피해 집계)가 있을 때만 고른다.
   이미 올린 사건에 주가 반응이나 각계 반응만 덧붙인 기사는 고르지 않는다.
+- posted_match: '이미 올린 이슈' 가운데 같은 사건, 같은 법안, 같은 정책을 다룬 줄을 짧게 옮긴다. 이름이 달라도 내용이 같으면 같은 사건이다. 없으면 빈 문자열.
+- development: 이미 올린 적 없으면 새사건. 올린 사건에 서명, 추가 표결, 공식 발표, 피해 집계가 새로 나왔으면 공식진전.
+  주가 하락·상승이나 정부·기업·각계의 반응이면 반응. 새 내용이 없으면 재탕.
 - issue: 사건을 한국어 한 줄로. importance: 1(낮음)~5(높음). 국내는 {kr} 이상, 해외는 {ov} 이상만 고른다.
 - region: 한국 시장·기업·정책이 중심이면 국내, 아니면 해외. 기사 매체의 국적이 아니라 사건으로 정한다.
 - market_wrap: 단순 지수 개장·마감 시황이면 true.
@@ -341,7 +345,7 @@ def problems(post, source):
 
 
 def render(post, main, region, cfg):
-    e = lambda s: html.escape(re.sub(r"\s+", " ", s).strip(), quote=False)
+    e = lambda s: html.escape(re.sub(r"\s+", " ", s).strip().replace("퍼센트", "%"), quote=False)
     tag = "국내 속보" if region == "국내" else e(post["tag"]).strip("[] ")
     body = [*[e(x) for x in post["lines"]], ""] if post["lines"] else []
     return "\n".join([f"<b>[{tag}] {e(post['title'])}</b>", "", *body,
@@ -359,6 +363,9 @@ def select(cands, posted, cfg):
     out, used = [], set()
     for x in sorted(res["issues"], key=lambda x: -x["importance"]):
         ids = [i for i in dict.fromkeys(x["ids"]) if 0 <= i < len(cands) and i not in used]
+        if x["development"] in ("반응", "재탕") or (x["posted_match"].strip() and x["development"] != "공식진전"):
+            log(f"  이미 올린 이슈라 제외: {x['issue']} (기존: {x['posted_match'][:60]})")
+            continue
         if ids and x["region"] in cfg["groups"] and x["importance"] >= cfg["groups"][x["region"]]["min_importance"]:
             used |= set(ids)
             out.append({**x, "arts": [cands[i] for i in ids]})
