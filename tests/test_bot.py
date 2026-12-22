@@ -260,3 +260,10 @@ def test_spelled_out_acronyms_rejected():
     p = lambda x: {**GOOD, "lines": [x, GOOD["lines"][1]]}
     assert any("한글로" in b for b in bot.problems(p("에스앤피가 등급을 에이에이 마이너스로 내렸습니다."), BODY))
     assert bot.problems(p("S&P가 등급을 AA-로 내렸습니다."), BODY) == []
+
+def test_no_decision_articles_dropped(monkeypatch):
+    a = {"title": "t", "outlet": "o", "desc": "", "link": "l"}
+    for issue, n in (("트럼프, 수출통제 법안 서명 고심", 0), ("트럼프, 수출통제 법안 서명", 1)):
+        monkeypatch.setattr(bot, "ask", lambda *_: {"issues": [{"ids": [0], "region": "해외", "issue": issue, "importance": 5,
+            "market_wrap": False, "posted_match": "", "development": "새사건"}]})
+        assert len(bot.select([a], [], CFG)) == n

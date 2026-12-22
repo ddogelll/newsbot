@@ -218,7 +218,8 @@ SELECT_PROMPT = """너는 텔레그램 채널의 국내·해외 증시 속보 �
 - 같은 사건을 다룬 기사는 번호를 한 묶음(ids)으로 모은다. 다른 사건을 섞지 않는다.
 - '이미 올린 이슈'와 같은 사건이면 새 수치나 확정 결과(표결 통과, 서명, 공식 발표, 피해 집계)가 있을 때만 고른다.
   이미 올린 사건에 주가 반응이나 각계 반응만 덧붙인 기사는 고르지 않는다.
-- posted_match: '이미 올린 이슈' 가운데 같은 사건, 같은 법안, 같은 정책을 다룬 줄을 짧게 옮긴다. 이름이 달라도 내용이 같으면 같은 사건이다. 없으면 빈 문자열.
+- posted_match: '이미 올린 이슈' 가운데 같은 사건, 같은 법안, 같은 정책을 다룬 줄을 짧게 옮긴다. 이름이 달라도 내용이 같으면 같은 사건이다.
+  같은 회사나 인물이라도 다른 일(예: 신용등급 하향과 경영진 인사)이면 같은 사건이 아니다. 없으면 빈 문자열.
 - development: 이미 올린 적 없으면 새사건. 올린 사건에 서명, 추가 표결, 공식 발표, 피해 집계가 새로 나왔으면 공식진전.
   주가 하락·상승이나 정부·기업·각계의 반응이면 반응. 새 내용이 없으면 재탕.
 - issue: 사건을 한국어 한 줄로. importance: 1(낮음)~5(높음). 국내는 {kr} 이상, 해외는 {ov} 이상만 고른다.
@@ -377,6 +378,9 @@ def select(cands, posted, cfg):
     out, used = [], set()
     for x in sorted(res["issues"], key=lambda x: -x["importance"]):
         ids = [i for i in dict.fromkeys(x["ids"]) if 0 <= i < len(cands) and i not in used]
+        if re.search(r"고심|촉각|딜레마|저울질|예의주시", x["issue"] + " ".join(cands[i]["title"] for i in ids)):
+            log(f"  새 결정이 없는 분석 기사라 제외: {x['issue']}")
+            continue
         if x["development"] in ("반응", "재탕") or (x["posted_match"].strip() and x["development"] != "공식진전"):
             log(f"  이미 올린 이슈라 제외: {x['issue']} (기존: {x['posted_match'][:60]})")
             continue
