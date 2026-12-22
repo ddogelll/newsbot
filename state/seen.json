@@ -1,6 +1,16 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261223001251071",
+"https://news.google.com/rss/articles/CBMiswFBVV95cUxOTTNic2dncmVwTVFUa2VtTzc1bWdMOVdUd0JUVGNZVjdpVTdRMkxaYVNLMGhnQUxmOW5wdTNkc1FaVXowUHR3amNtam5wZFBTOE5CSERINFd1bFJoZUtKQ194M0RPQWRjWi1QbmZIVlh2bjBGZjNnaG54ako5M0lnNFpOSFdubEZ3SlRKZ3B3UVNwaF9vaUdLYXJtX2Jlal9PWkxrZkMzMlZyZkVoUXVrSG9CWQ?oc=5",
+"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHp4ZXg1M0sxZjhxVFdNZzNsTHBuUTlSZGhWQjVhdW1RdENmSE9nZ2Q4UnkyMGduc3NpYXVEeVY0SVhxMVRDUDNvLUl1QXJoem9TZ0VSRGVTenkxQnd0MFJmaFFVV1RFWjB4dy1rOEM4SHZNTktnUnZYdFFsZ2VPLVZOcl9Galh3Qk82M0hrS2ZkMVFUbmhzdEo3N1llQlB3V0hucWcyQS1pZlZqOHlENjRDQ2llVjNpNEhj?oc=5",
+"https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZVBrMW5fNzRoYVFvenRMbTNORUpZRmdVM1BHalZJd0xxMFV0ejFFLUNCRmFIYnNETXY0ZkFUNkxjQjFRcXNxM05VUDZGYU10RW1ycEJ0Yk1UVzVCTWxzZnpMbE5wQzh3RHppZTV3Y2ZLcjlSSEswZWtOVzJmY01CU3VQbWhlZDRVOHl6SU5Tb1FvVzhEQ1JOdlpiV0dvNjlrTzMzN3hXT0dNMlJyX1lEbndNRFZEQXp5N2xOb1d1Y05Kc1V0VVUyamZmRUUxOGFqNjh0aGlWUXM1cFNWN0RqZ0I4c0dKRmFKd0dsZzUtUWh3Q28?oc=5",
+"https://www.mk.co.kr/news/stock/12240909",
+"https://www.mk.co.kr/news/business/12240910",
+"https://www.yna.co.kr/view/AKR20261223019100009",
+"https://www.yna.co.kr/view/AKR20261223020900009",
+"https://www.yna.co.kr/view/AKR20261222037000017",
+"https://www.yna.co.kr/view/AKR20261223015800008",
 "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNUVLdEhsMGMyYlRZU3VrSG5xZC1vS1U4MXJyZ2FFUG1oaXA5MzZOaWpTc2Q0aVF6eVlacjRRa2FFV3hVWlRhTUE2V2hRalVQX3l0cFJVb0gxQkVLdFBzVngwTmNJUU9qMml0X0p3czZORktBVWNLZGtnUVVrbV9jWEJhZjF0aWNieE5UYUItakhVSGFZNnRsZm4tbjFrZkw0anhNTnMxWQ?oc=5",
 "https://www.yna.co.kr/view/AKR20261222166100371",
 "https://www.yna.co.kr/view/AKR20261223011900071",
@@ -438,6 +448,16 @@
 "https://www.yna.co.kr/view/AKR20261222175800002"
 ],
 "seen_titles": [
+"006ea681067366fd",
+"e70cc2fb623d6991",
+"9c0776967f82c74b",
+"4d83548ca10fad76",
+"1db02961511211e0",
+"302d2c0eb02ff3f7",
+"96eb9cbfe2c888b6",
+"17acb58d32a50882",
+"a23df23b895951fa",
+"afff8d5fc4d84e12",
 "969b344158761653",
 "b74b2772d45da23a",
 "e0eeb52608cec9cd",
@@ -864,7 +884,9 @@
 "e0dacea154fe3bd9",
 "4f7e191dacfbe557"
 ],
-"pending": [],
+"pending": [
+"https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5"
+],
 "posted": [
 {
 "t": 1797952815.6844833,
@@ -921,6 +943,10 @@
 {
 "t": 1797974109.1499505,
 "text": "미국 12월 소비자신뢰지수 92.2로 하락 / 미 경제조사단체 콘퍼런스보드는 12월 미국의 소비자신뢰지수가 92.2로 전월 대비 10.2포인트 떨어졌다고 밝혔습니다. 현재상황지수는 전월 대비 11.4포인트 하락한 119.9를 기록했습니다. 기대지수는 전월 대비 9.2포인트 내린 73.8로 집계되었습니다. 퍼거스 매코믹 콘퍼런스보드 선임 이코노미스트는 주식시장 손실과 높은 금리, 인플레이션 등이 반영됐을"
+},
+{
+"t": 1797981409.6339514,
+"text": "도널드 트럼프 미국 대통령, 대중 반도체 수출통제 법안 서명에 두고보자며 고심 표명 / 도널드 트럼프 미국 대통령은 대중 반도체 수출통제 강화 법안의 서명 여부에 대해 두고 보자며 명확한 답을 유보했습니다. 트럼프 대통령은 해당 법안이 발효되면 미국의 반도체산업에 타격이 있을 수 있다고 언급했습니다. 상·하원에서 만장일치로 처리된 대중 수출통제 법안은 의회의 압박과 중국의 경고 사이에서 딜레마를 낳고 있습니다."
 }
 ]
 }
