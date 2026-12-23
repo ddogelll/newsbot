@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fSWdVTDRvaDhaekt1eU1MRm9YZlpFX0k2V2VBdnVwd2FhUTVSVUVpR1poZllrbmFIME01eTVuRmRmX2NzMnZaR0tCalQxUkpJVC1zZTRhWFVvTlRXd3cxM1l3?oc=5",
+"https://www.mk.co.kr/news/stock/12241304",
 "https://www.yna.co.kr/view/AKR20261223135900704",
 "https://www.yna.co.kr/view/AKR20261223136000002",
 "https://www.yna.co.kr/view/AKR20261223137900003",
@@ -650,6 +652,8 @@
 "https://www.yna.co.kr/view/AKR20261222175800002"
 ],
 "seen_titles": [
+"a970dc6fa34776fb",
+"3b9d15b83089a99e",
 "a3b1e263ff6de74b",
 "b63947d6667a177e",
 "6f819661c952e682",
@@ -1288,7 +1292,9 @@
 "e0dacea154fe3bd9",
 "4f7e191dacfbe557"
 ],
-"pending": [],
+"pending": [
+"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KbFh3UlZJdjJhcHAwNkN2QTRLemR2YTNINTE1dGpCRFVkeENXdkVxMUd2UkVDOERHdTZneU1qQ2NKNV9seWg0YVFBZ3A2TWp2VFRyTmZn?oc=5"
+],
 "posted": [
 {
 "t": 1797952815.6844833,
