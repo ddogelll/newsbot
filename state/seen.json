@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261224010400071",
+"https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BY2d2Q2tIWkRIQU01QmJkYzlnZWFSSnJYVEhEZEhaYVczeEF3SkpRTVp1TWhhalRNc3JRRnprN0hiNk83SmtnT1ZYeTlQa0diRndOYm9vZkVDZw?oc=5",
 "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcTFZTTZBenVaUGZhUkRBN2I2cV9BVTBTNWR6WmpiYnV5Umc4YV9IYVlUbERCYlF1a2pjLUgwdnQtcGpuSXl2WGU4dVNhLVd2eGNRVmpMYXNNUXpaaXItaHFJdzhhblIxdmdWRWNWRUQta0FpRE1qUFhQenIzSlI1VzZCcG5kbzk1TzNWRjdUSkxFSGpBVkE1Szl5QWNEYVlBbWcwUFQtNnN6LXFkTHp5LURpMmlJbWdmZXJMamxxWWhtYkE2bVh4bHBlR3RPY3I3VE9RZmdKcUwzdw?oc=5",
 "https://www.mk.co.kr/news/economy/12241839",
@@ -852,6 +854,8 @@
 "https://www.yna.co.kr/view/AKR20261222175800002"
 ],
 "seen_titles": [
+"9ce06240b22a18ca",
+"005ec44ae36b7718",
 "1b3d1a11bc485ea8",
 "8c3615cd148b5145",
 "79e368effd7bb1d1",
@@ -1861,6 +1865,10 @@
 {
 "t": 1798061343.8841317,
 "text": "스페이스X, 내년 엔비디아 칩 334조원어치 구매 전망 / 일론 머스크가 이끄는 스페이스X가 내년 2천500억달러어치의 엔비디아 칩을 살 것으로 전망됩니다. 스페이스X의 주가는 3.0% 오른 154.9달러로 마감해 두 달 만의 최고 종가를 기록했습니다. 엔비디아 주가도 반도체주 전반의 강세 속에 4.4% 상승한 140.8달러에 마감했습니다."
+},
+{
+"t": 1798062550.7318017,
+"text": "미국과 중국, AI 칩 수출통제 법안 심사 속 무역휴전 6개월 연장 합의 / 미국과 중국이 무역휴전 기간을 7월 10일까지 6개월 연장하기로 합의했습니다. 이번 합의는 도널드 트럼프 대통령이 첨단 AI 칩 수출통제를 강화하는 초당적 법안을 심사하는 가운데 이루어졌습니다. 미국 재무장관 스콧 베센트와 미국 무역대표부 대표 제이미슨 그리어는 공동 성명을 통해 이번 조치가 경제의 불필요한 혼란을 피하기 위한 것이라고 밝혔습니다."
 }
 ]
 }
