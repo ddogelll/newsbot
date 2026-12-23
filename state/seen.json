@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261224018051003",
+"https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
 "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS0F4WTQxUWNKUnhaUDFwOWtqbUpMRHN0N3NwR3BrR0dQNGxWWHhQc2R4c3ZmdXQxQWJJbWN1bGFBQUE1aFlXZXpqTHBZWkFSQnJvNk1EMkZ5Y216VWYzR1RLSVl2cEdfQllmZkVPc0lWaGY1U0pyaVpuM2JqMDBCM1g0WDZvQjFzVlNjSEl5R2ZNTV9lQzJYV1R5UFJWU2JPa2JDYg?oc=5",
 "https://www.mk.co.kr/news/stock/12241903",
 "https://www.yna.co.kr/view/AKR20261224021100008",
@@ -884,6 +886,8 @@
 "https://www.yna.co.kr/view/AKR20261222175800002"
 ],
 "seen_titles": [
+"56ff1dae10ede9ec",
+"cc9f8f14d0266c3e",
 "46631988401ad057",
 "053df0b0449df5bc",
 "31ab6093a5df0525",
@@ -1933,6 +1937,10 @@
 {
 "t": 1798064964.645358,
 "text": "스페이스X, 우크라이나의 대러시아 장거리 드론 공격용 스타링크 차단 인정 / 스페이스X는 23일 홈페이지 게시물을 통해 우크라이나의 대러시아 장거리 드론 공격에 쓰이던 위성인터넷 서비스를 고의로 차단했다는 사실을 인정했습니다. 회사 측은 우크라이나와 미국 정부가 항공 용도로 서비스를 구매하지 않았으며 시속 80마일보다 빠르게 움직이는 단말기의 접속을 차단했다고 설명했습니다. 미국이 지원한 계약에 등록된 우크라이나 단말기에 대한 제한"
+},
+{
+"t": 1798068267.0084186,
+"text": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억원 출자 결정 / 에스케이하이닉스가 내년 인공지능과 반도체 펀드에 100억달러, 우리 금액으로 약 13조4천억원을 출자하기로 결정했습니다. 이번 출자는 외부 펀드를 설립해 간접투자 방식으로 진행되며, 내년 1년간 출자금을 분기별로 나눠 현금으로 납입할 예정입니다. 에스케이하이닉스는 이번 출자와 관계없이 기존의 설비투자와 주주환원 정책을 그대로 유지할 방침입니다."
 }
 ]
 }
