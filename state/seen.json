@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261223171500083",
+"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzNm4tSG1XbzZKOVFudF9jbzRuNHdpTmlxUUtiVTMzWm1OQk5rY3ByTlFCOTNzM2RCeGhwelFhMU1wa3F2TDN0X1hQc2dsc1NrTFZicUJsWQ?oc=5",
 "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TdTRIdjNiU3lCLWFTZ1NORC1PUEdJZTZidDc5ODVMVzJMQld6YS1PcEpDYzkyOWtJaDk3UHRkWTBLTFZCdTNxbVpFNktkaDV4SG5ibGlscEp6UQ?oc=5",
 "https://www.yna.co.kr/view/AKR20261223057752017",
@@ -711,6 +713,8 @@
 "https://www.yna.co.kr/view/AKR20261222175800002"
 ],
 "seen_titles": [
+"a78bbe4de21954de",
+"7c88146e40b68d0e",
 "ada70b24b1890601",
 "8c9c1374a0faebf5",
 "02ca15f5c78a1a91",
@@ -1559,6 +1563,10 @@
 {
 "t": 1798021152.1132438,
 "text": "트럼프 대통령, 대중 AI 칩 수출통제 법안이 대규모 무역 전쟁을 유발할 수 있다고 경고 / 도널드 트럼프 미국 대통령은 중국을 향한 첨단 AI 칩 수출 제한을 담은 새로운 법안이 대규모 무역 전쟁을 일으킬 수 있다고 경고했습니다. 미국 의회는 이번 주에 반도체 및 관련 장비의 수출 통제를 강화하는 법안을 통과시켰습니다. 트럼프 대통령은 해당 법안이 미국 반도체 부문을 타격하고 주가를 하락시킬 수 있다고 밝혔습니다."
+},
+{
+"t": 1798021451.4900255,
+"text": "중국, 미국의 반도체 규제 대응해 희토류 수출통제 보복 검토 / 중국이 미국의 첨단 AI 반도체 접근 차단 입법에 대한 보복 조치로 광범위한 희토류 수출 제한 조치를 검토 중이라고 로이터통신이 보도했습니다. 한 소식통은 중국이 자국산 희토류를 포함하고 있는 외국산 반도체 제조 장비로 통제 범위를 확대할지 여부를 고려 중이라고 전했습니다. 미국과 중국의 무역휴전 시한은 내년 1월 10일 만료되며 양국은 아직 휴전 기간의 "
 }
 ]
 }
