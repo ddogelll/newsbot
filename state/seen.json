@@ -1,6 +1,13 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261223055900017",
+"https://www.yna.co.kr/view/AKR20261223048000009",
+"https://www.yna.co.kr/view/AKR20261222163500017",
+"https://news.google.com/rss/articles/CBMiigFBVV95cUxNb05uYWdYZFI2TFowTXNYNmxya0JFZ041WUFEdzI3WXF6OXdMQUk3ajdzYlh6RnRKcHlrYVo1eGl0R3I4SXdpaXBycGV4Ym83R1dSSzFnYTFORDNEblY4cWdRMDBDOFhsYThodWc3MlVwZkNwRjAzMjRBV3dYVDFBdDNiS29WazBnMVE?oc=5",
+"https://www.yna.co.kr/view/AKR20261223054000004",
+"https://www.yna.co.kr/view/AKR20261223058000104",
+"https://www.yna.co.kr/view/AKR20261223004851108",
 "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EamxGVmhPV0dza0lQQWNmWTBtTlUxTHIyVUpxT0tjNzNPZEJlWmxFS1EtZVl6cVFTYV9GMml4X09xSzJvbmpxWWdJaXBPVDZObVkzc0hqYWo2SHhnLUE?oc=5",
 "https://www.yna.co.kr/view/AKR20261223051600071",
 "https://www.yna.co.kr/view/AKR20261223052900009",
@@ -527,6 +534,13 @@
 "https://www.yna.co.kr/view/AKR20261222175800002"
 ],
 "seen_titles": [
+"a0f7ec1540a3ac99",
+"746efacf654d9e84",
+"1db1ceaa71207d50",
+"addd99e63bb185c6",
+"3fc9dba6262db618",
+"87f3124fdc5efd09",
+"e14bd7b46cc7841b",
 "fc2f26968d8c9795",
 "607f895b7eca4b77",
 "60dc1d999ce9c37d",
@@ -1123,6 +1137,18 @@
 {
 "t": 1797988151.0736988,
 "text": "한국은행과 농협중앙회 등 174개 공공기관 지방 이전 확정 / 정부는 23일 정부서울청사에서 한성숙 국무총리 주재로 합동 브리핑을 열고 제2차 공공기관 지방이전 계획을 발표했습니다. 이번 계획에 따라 한국은행과 농협중앙회, KOTRA 등 174개 기관이 서울을 떠나 지방으로 이전합니다. 정부는 174개 기관 이전에 따라 약 3.5만 명의 종사자가 지방으로 이전할 것으로 전망했습니다."
+},
+{
+"t": 1797989646.7433155,
+"text": "정부, 금융권을 시작으로 의료와 국방 등 산업 분야별 국산 AI 반도체 도입 확대 추진 / 정부가 금융권을 시작으로 의료와 국방 등 산업 분야별 국산 인공지능(AI) 반도체 도입 확대를 추진합니다. 과기정통부는 23일 금융 분야 간담회를 개최했으며 BNK금융과 KB금융 등 금융사 11곳과 반도체 기업 5곳이 참석했습니다. 과기정통부는 내년에 AI반도체와 서버, 소프트웨어, 서비스를 통합해 산업 현장에 적용하는 풀스택 레퍼런스 사업을 새롭게 추진할"
+},
+{
+"t": 1797989646.7433155,
+"text": "인텔, 엔비디아 부진 속 중국서 새로운 AI 칩 대규모 구매약정 확보 / 인텔이 중국에서 자사의 새로운 인공지능(AI) 칩인 크레센트 아일랜드에 대한 대규모 구매약정을 확보했습니다. 바이트댄스와 알리바바, 텐센트 등 중국 클라우드 서비스 업체 3개 기업은 크레센트 아일랜드 칩 200만 개 이상을 구매하기로 약정했습니다. 미 의회가 21일 새 반도체 수출통제 법안을 통과시켜 도널드 트럼프 대통령에게 넘기면서 이번 인텔의 기회에도 "
+},
+{
+"t": 1797989646.7433155,
+"text": "코오롱생명과학 충주공장, 미국 FDA 실사 지적사항 없이 통과 / 코오롱생명과학은 충주공장이 미국 식품의약국(FDA) 실사를 지적사항 없이 통과했다고 23일 밝혔습니다. 충주공장은 고지혈증 치료제 원료 피타바스타틴 칼슘에 대한 FDA 허가 전 실사를 마쳤습니다."
 }
 ]
 }
