@@ -1,6 +1,9 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261223161700079",
+"https://www.yna.co.kr/view/AKR20261223161400104",
+"https://www.yna.co.kr/view/AKR20261223117851002",
 "https://www.yna.co.kr/view/AKR20261223161100017",
 "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
 "https://www.yna.co.kr/view/AKR20261223080951030",
@@ -692,6 +695,9 @@
 "https://www.yna.co.kr/view/AKR20261222175800002"
 ],
 "seen_titles": [
+"28fd99ec27f0516f",
+"bc443fbaff121d3c",
+"e3ddba74a3a65b1c",
 "93d89dd79570f0fa",
 "25eaaecee494c55a",
 "e6c3414f1e080f1d",
@@ -1513,6 +1519,10 @@
 {
 "t": 1798013945.6133611,
 "text": "국고채 3년물 금리 8개월 만에 최저치 기록 / 서울 채권시장에서 3년 만기 국고채 금리는 전 거래일보다 1.2bp 내린 연 3.463%에 장을 마감했습니다. 미래대응기금에 대한 수급 기대감 등이 작용하면서 국고채 금리는 혼조세를 나타냈습니다."
+},
+{
+"t": 1798016647.4961576,
+"text": "이스라엘 총리와 미국 대통령, 이란 핵무기 저지 공동 실무그룹 신설 합의 / 가디 아이젠코트 이스라엘 총리가 도널드 트럼프 미국 대통령과의 첫 정상회담에서 이란의 핵 및 비재래식 무기 개발을 저지하기 위한 공동 전략 실무그룹을 신설하기로 합의했습니다. 아이젠코트 총리는 약 440㎏의 고농축 우라늄을 보유한 이란을 경제적 압박만으로는 멈출 수 없다고 밝혔습니다. 트럼프 대통령이 예고한 내년 이스라엘에 대한 군사원조의 전격 중단 가능성"
 }
 ]
 }
