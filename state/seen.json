@@ -1,6 +1,12 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261223102500056",
+"https://www.yna.co.kr/view/AKR20261223141900008",
+"https://www.yna.co.kr/view/AKR20261223144200008",
+"https://www.yna.co.kr/view/AKR20261223144300008",
+"https://www.yna.co.kr/view/AKR20261223144100008",
+"https://www.yna.co.kr/view/AKR20261223139400057",
 "https://www.yna.co.kr/view/AKR20261223142800704",
 "https://www.yna.co.kr/view/AKR20261223137100009",
 "https://www.yna.co.kr/view/AKR20261223132551008",
@@ -660,6 +666,12 @@
 "https://www.yna.co.kr/view/AKR20261222175800002"
 ],
 "seen_titles": [
+"4955015b20e0ebdc",
+"df374bb2538f2391",
+"a3368376265d027e",
+"9019a9f617f4eca2",
+"c77eab9d6ca45b2c",
+"2a38e249950f7baa",
 "a15cf1f4535c755c",
 "d82f7ae92a4c6358",
 "360d0a5fc170b997",
@@ -1309,8 +1321,7 @@
 "4f7e191dacfbe557"
 ],
 "pending": [
-"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KbFh3UlZJdjJhcHAwNkN2QTRLemR2YTNINTE1dGpCRFVkeENXdkVxMUd2UkVDOERHdTZneU1qQ2NKNV9seWg0YVFBZ3A2TWp2VFRyTmZn?oc=5",
-"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KRnpGSHBqMlRsTHV4ZlFoOUVTVWlIVEJldU9hSXhxQnE1VFZ0dXJBWk0tX1BpbkFkQjhjWTZCc1FvZHFBdkttaC1kWDJMTlVJMzhxekZXZnRuMzlVcU9hSdIBeEFVX3lxTE92bXlrVmlKZWJ3YmZqRTNWdUhaZzgtdVlka0JCZDE2T0JNcGFtcEJkd21TbEg3WEhlOU5kVk1ucWF5VWVkbjN5N2FpX2tRT2lPSmFiR0hJZTc2TGxKTllvWnlyWHJLa1BqaXN1VWVrdnJZdDRMMnRlag?oc=5"
+"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KbFh3UlZJdjJhcHAwNkN2QTRLemR2YTNINTE1dGpCRFVkeENXdkVxMUd2UkVDOERHdTZneU1qQ2NKNV9seWg0YVFBZ3A2TWp2VFRyTmZn?oc=5"
 ],
 "posted": [
 {
@@ -1440,6 +1451,10 @@
 {
 "t": 1798007008.0927818,
 "text": "한국수력원자력, 체코 두코바니 원전 기자재 조달 및 200개 품목 순차 입찰 착수 / 한국수력원자력은 체코 두코바니 신규원전 보조기기 최초 입찰 사전공고를 시작했다고 밝혔습니다. 이번 입찰 대상은 원전 격납건물 내부 수소 농도를 측정하는 수소 감지기입니다. 보조기기 조달 대상은 기계, 전기, 계측, 배관 등 8개 분야 약 200개 품목이며 2030년 3월까지 순차적으로 입찰을 추진합니다."
+},
+{
+"t": 1798011545.6690822,
+"text": "한화시스템, 2032년까지 제주 우주산업에 1조원대 투자 / 한화시스템이 2032년까지 제주에서 인공위성 생산시설과 지상국 확충 등 1조원대 투자에 나섭니다. 제주도와 한화시스템은 23일 서귀포시 하원테크노캠퍼스 내 한화 제주우주센터에서 투자협약을 체결했습니다. 내년부터 2032년까지 위성 제조부터 관제, 데이터 활용까지 우주산업 전반의 기반을 제주에 구축하는 내용입니다."
 }
 ]
 }
