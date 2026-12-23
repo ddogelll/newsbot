@@ -267,3 +267,12 @@ def test_no_decision_articles_dropped(monkeypatch):
         monkeypatch.setattr(bot, "ask", lambda *_: {"issues": [{"ids": [0], "region": "해외", "issue": issue, "importance": 5,
             "market_wrap": False, "posted_match": "", "development": "새사건"}]})
         assert len(bot.select([a], [], CFG)) == n
+
+def test_photo_card(monkeypatch):
+    import api
+    got = []
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "x")
+    monkeypatch.setattr(api.requests, "post", lambda u, json=None, **k: got.append(json["link_preview_options"]) or R(js={"ok": True}))
+    for link in ("https://www.yna.co.kr/a", "https://news.google.com/a", ""): api.send("t", CFG, link)
+    api.send("t", {**CFG, "photo_card": False}, "https://www.yna.co.kr/a")
+    assert got == [{"url": "https://www.yna.co.kr/a", "prefer_large_media": True}] + [{"is_disabled": True}] * 3

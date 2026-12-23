@@ -458,7 +458,7 @@ def run(mode, cfg, now=None):
             return
         text = render(post, main, region, cfg)
         if mode == "live":
-            log("발송:", send(text, cfg), "|", post["title"])
+            log("발송:", send(text, cfg, main["link"]), "|", post["title"])
             st["posted"].append({"t": now, "text": f"{post['title']} / " + " ".join(post["lines"])[:200]})
         else:
             log("\n----- 미리보기 -----\n" + text + "\n")

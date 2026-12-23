@@ -4,6 +4,7 @@ channel_handle: newspaper82
 footer: "📌 실시간 증시 브리핑·속보 👉 @newspaper82"
 model: gemini-3.5-flash-lite
 
+photo_card: true          # 글 아래에 기사 사진 카드 붙이기 (끄려면 false)
 feed_timeout: 12          # 초
 max_posts_per_run: 3      # 한 번 실행에 최대 몇 건
 max_candidates: 60        # AI에 넘기는 최대 기사 수

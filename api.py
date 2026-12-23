@@ -28,15 +28,18 @@ def ask(cfg, prompt, schema):
     raise RuntimeError(f"Gemini 호출 실패: {err}")
 
 
-def send(text, cfg):
+def send(text, cfg, link=""):
     """sent / unknown(응답만 못 받음, 중복을 막으려 발송된 것으로 간주) / 예외."""
     token = os.environ["TELEGRAM_BOT_TOKEN"]
+    # 기사 사진 카드. 구글뉴스 링크는 기사 사진 대신 구글 화면이 나와서 끈다
+    card = cfg.get("photo_card") and link and "news.google.com" not in link
+    preview = {"url": link, "prefer_large_media": True} if card else {"is_disabled": True}
     for _ in range(3):
         try:
             r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=30, json={
                 "chat_id": os.environ.get("TELEGRAM_CHAT_ID") or "@" + cfg["channel_handle"], "text": text,
                 "parse_mode": "HTML",
-                "link_preview_options": {"is_disabled": True}})
+                "link_preview_options": preview})
         except requests.ConnectTimeout:
             continue
         except requests.RequestException:      # 오류문에 토큰이 든 주소가 있어 출력하지 않는다
