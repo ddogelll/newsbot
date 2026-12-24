@@ -175,12 +175,21 @@ def prefilter(items, st, cfg, now):
     return out[:cfg["max_candidates"]]
 
 
+# 새 숫자나 진행 단계가 제목에 나오면 비슷한 제목이라도 새 소식일 수 있다
+STEP = r"\d[\d,.]*|서명|거부|통과|가결|부결|발효|철회|취소|타결|결렬|합의|상원|하원|인상|인하|동결"
+
+
 def already_sent(title, texts):
-    """제목의 두 글자 조각 80% 이상이 기존 글 앞부분에 있으면 같은 글로 본다."""
+    """제목의 두 글자 조각 80% 이상이 기존 글 앞부분에 있으면 같은 글로 본다.
+    70~80%면 새 숫자나 진행 단계가 없을 때만 같은 글로 본다."""
     grams = lambda t: {t[i:i + 2] for i in range(len(t) - 1)}
     norm = lambda t: re.sub(r"\W+", "", t.lower())
     g = grams(norm(title))
-    return bool(g) and any(len(g & grams(norm(t[:len(title) + 60]))) / len(g) >= 0.8 for t in texts)
+    for head in (t[:len(title) + 60] for t in texts):
+        same = len(g & grams(norm(head))) / len(g) if g else 0
+        if same >= 0.8 or same >= 0.7 and not set(re.findall(STEP, title)) - set(re.findall(STEP, head)):
+            return True
+    return False
 
 
 def before_briefing(now, cfg):
@@ -205,8 +214,10 @@ def obj(**p):
     return {"type": "OBJECT", "properties": p, "required": list(p)}
 
 
+# 속보로 올리기에 약한 기사의 종류. '없음'이 아니면 코드가 제외한다
+WEAK = ["없음", "지역협약", "사옥부지", "입찰절차", "중소형주", "비판의견", "사생활", "단순시황"]
 SELECT_SCHEMA = obj(issues=arr(obj(ids=arr(I), region={"type": "STRING", "enum": ["국내", "해외"]}, issue=S,
-    posted_match=S, development={"type": "STRING", "enum": ["새사건", "공식진전", "반응", "재탕"]}, importance=I, market_wrap=B)))
+    posted_match=S, development={"type": "STRING", "enum": ["새사건", "공식진전", "반응", "재탕"]}, weak={"type": "STRING", "enum": WEAK}, importance=I, market_wrap=B)))
 WRITE_SCHEMA = obj(posts=arr(obj(n=I, ok=B, tag=S, title=S, lines=arr(S), evidence=arr(S))))
 
 SELECT_PROMPT = """너는 텔레그램 채널의 국내·해외 증시 속보 데스크다. 아래 기사 목록에서 속보로 올릴 이슈만 고른다.
@@ -222,6 +233,14 @@ SELECT_PROMPT = """너는 텔레그램 채널의 국내·해외 증시 속보 �
   같은 회사나 인물이라도 다른 일(예: 신용등급 하향과 경영진 인사)이면 같은 사건이 아니다. 없으면 빈 문자열.
 - development: 이미 올린 적 없으면 새사건. 올린 사건에 서명, 추가 표결, 공식 발표, 피해 집계가 새로 나왔으면 공식진전.
   주가 하락·상승이나 정부·기업·각계의 반응이면 반응. 새 내용이 없으면 재탕.
+- weak: 아래에 해당하면 그 종류를, 아니면 없음을 적는다. 애매하면 없음.
+  지역협약: 지자체·공공기관이 낀 업무협약(MOU), 투자협약, 금융지원 협약. 대형 상장사가 금액을 확정해 공시한 투자는 없음.
+  사옥부지: 사옥이나 부동산 매입·매각. 공장·데이터센터 투자는 없음.
+  입찰절차: 입찰 공고, 사업 착수, 간담회처럼 계약이 확정되지 않은 절차. 수주 확정과 계약 체결은 없음.
+  중소형주: 국내 중소형주 한 곳의 허가, 실사 통과, 수주 같은 개별 소식.
+  비판의견: 전직 인사, 전문가, 노조의 비판이나 주장. 현직 대통령, 장관, 중앙은행 총재의 발언은 없음.
+  사생활: 기업인의 연애나 가족사. 지분이나 경영권이 걸린 판결은 없음.
+  단순시황: 주가지수가 2% 미만으로 움직인 개장·장중·마감 시황. 사이드카, 서킷브레이커는 없음.
 - issue: 사건을 한국어 한 줄로. importance: 1(낮음)~5(높음). 국내는 {kr} 이상, 해외는 {ov} 이상만 고른다.
 - region: 한국 시장·기업·정책이 중심이면 국내, 아니면 해외. 기사 매체의 국적이 아니라 사건으로 정한다.
 - market_wrap: 단순 지수 개장·마감 시황이면 true.
@@ -245,6 +264,7 @@ WRITE_PROMPT = """너는 정통 경제 매체의 속보 기자다. 아래 이슈
 - 급락·급등·폭락·폭등은 등락률을 함께 쓸 때만 쓴다. 그 밖에는 하락·상승으로 쓴다.
 - 발언과 주장은 누가 했는지 밝히고, 자료의 강도를 넘는 표현(강력히, 일제히 등)을 덧붙이지 않는다.
 - 영문 약어, 등급, 기호는 한글로 풀지 말고 그대로 쓴다: S&P, AI, AA-, %, bp. (에스앤피, 에이아이, 에이에이 마이너스, 퍼센트로 쓰지 않는다)
+- 회사 이름은 자료에 적힌 대로 쓴다: SK하이닉스, LG전자, KB금융. (에스케이하이닉스로 쓰지 않는다)
 - 인물의 직함(위원장, 간사, 내정자, 전직 등)과 시제는 자료에 적힌 그대로 옮긴다. 예정된 직함을 현직처럼 쓰지 않는다.
 - 법안은 현재 단계(상원 통과, 하원 통과, 서명 대기, 발효)를 정확히 쓴다.
 - 과장, 홍보, 매수·매도 권유, 질문형 소제목, 이모지, 링크, @계정은 쓰지 않는다.
@@ -368,6 +388,17 @@ def render(post, main, region, cfg):
                       cfg["footer"]])
 
 
+NAMES = {"에스케이": "SK", "엘지": "LG", "케이비금융": "KB금융", "에스앤피": "S&P", "에이아이": "AI",
+         "에이에이 마이너스": "AA-", "에이에이 플러스": "AA+"}
+
+
+def fix_names(s):
+    """AI가 한글로 풀어 쓴 회사명·약어를 원래 표기로 되돌린다."""
+    for k, v in NAMES.items():
+        s = s.replace(k, v)
+    return s
+
+
 # ---------- 전체 흐름 ----------
 def select(cands, posted, cfg):
     arts = "\n".join(f"{i}. [{a['outlet']}] {a['title']} | {a['desc'][:250]}" for i, a in enumerate(cands))
@@ -378,8 +409,12 @@ def select(cands, posted, cfg):
     out, used = [], set()
     for x in sorted(res["issues"], key=lambda x: -x["importance"]):
         ids = [i for i in dict.fromkeys(x["ids"]) if 0 <= i < len(cands) and i not in used]
-        if re.search(r"고심|촉각|딜레마|저울질|예의주시", x["issue"] + " ".join(cands[i]["title"] for i in ids)):
+        # '상고심', '광고심의'처럼 다른 낱말 속의 글자는 보지 않는다
+        if re.search(r"(?<![가-힣])고심|촉각(?! ?센서)|딜레마|저울질|예의주시", " ".join([x["issue"], *(cands[i]["title"] for i in ids)])):
             log(f"  새 결정이 없는 분석 기사라 제외: {x['issue']}")
+            continue
+        if x.get("weak", "없음") != "없음":
+            log(f"  약한 기사라 제외({x['weak']}): {x['issue']}")
             continue
         if x["development"] in ("반응", "재탕") or (x["posted_match"].strip() and x["development"] != "공식진전"):
             log(f"  이미 올린 이슈라 제외: {x['issue']} (기존: {x['posted_match'][:60]})")
@@ -405,6 +440,7 @@ def write(issues, cfg):
             if not p["ok"]:
                 log(f"  자료 부족으로 제외: {todo.pop(p['n'])['issue']}")
                 continue
+            p = {**p, "tag": fix_names(p["tag"]), "title": fix_names(p["title"]), "lines": [fix_names(s) for s in p["lines"]]}
             bad = problems(p, todo[p["n"]]["source"]["text"])
             if bad:
                 notes.append(f"이슈 {p['n']}: " + "; ".join(bad))

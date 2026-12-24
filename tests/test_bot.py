@@ -276,3 +276,34 @@ def test_photo_card(monkeypatch):
     for link in ("https://www.yna.co.kr/a", "https://news.google.com/a", ""): api.send("t", CFG, link)
     api.send("t", {**CFG, "photo_card": False}, "https://www.yna.co.kr/a")
     assert got == [{"url": "https://www.yna.co.kr/a", "prefer_large_media": True}] + [{"is_disabled": True}] * 3
+
+
+# ---------- 12/24 수정 ----------
+def pick(monkeypatch, issue, **k):
+    a = {"title": issue, "outlet": "o", "desc": "", "link": "l"}
+    monkeypatch.setattr(bot, "ask", lambda *_: {"issues": [{"ids": [0], "region": "국내", "issue": issue, "importance": 5,
+        "market_wrap": False, "posted_match": "", "development": "새사건", **k}]})
+    return len(bot.select([a], [], CFG))
+
+@pytest.mark.parametrize("issue,n", [
+    ("대법원, 이혼 소송 상고심에서 재산분할 9440억 원 확정", 1), ("재항고심서 삼성전자 승소", 1), ("방미심위 광고심의 규정 개정", 1),
+    ("트럼프, 법안 서명 고심", 0), ("트럼프 '고심' 깊어져", 0), ("반도체 업계 촉각", 0), ("금리 인상 두고 딜레마", 0)])
+def test_analysis_words_only_as_words(monkeypatch, issue, n):
+    assert pick(monkeypatch, issue) == n
+
+def test_weak_kinds_dropped(monkeypatch):
+    assert pick(monkeypatch, "삼성전자 대형 수주", weak="없음") == 1
+    for w in bot.WEAK[1:]:
+        assert pick(monkeypatch, "인천시·수은 협약", weak=w) == 0
+
+def test_company_names_fixed_not_rejected(monkeypatch):
+    p = {**GOOD, "title": "에스케이하이닉스 3.5% 하락", "lines": ["에스케이하이닉스가 3.5% 내렸습니다.", "에스앤피가 에이아이 기업 등급을 에이에이 마이너스로 내렸습니다."]}
+    monkeypatch.setattr(bot, "ask", lambda *_: {"posts": [p]})
+    d = bot.write([{"issue": "i", "source": {"text": BODY}}], CFG)[0]
+    assert d["title"] == "SK하이닉스 3.5% 하락" and d["lines"] == ["SK하이닉스가 3.5% 내렸습니다.", "S&P가 AI 기업 등급을 AA-로 내렸습니다."]
+
+def test_near_duplicate_title():
+    old = ["한국은행과 농협중앙회 등 174개 공공기관 지방 이전 확정 / 정부는 23일 정부서울청사에서 합동 브리핑을 열었습니다."]
+    assert bot.already_sent("한국은행과 농협중앙회 등 174개 공공기관 내년 하반기 지방 이전 확정", old)
+    assert not bot.already_sent("한국은행과 농협중앙회 등 174개 공공기관 지방 이전 계획 전면 철회", old)
+    assert not bot.already_sent("한국은행과 농협중앙회 등 180개 공공기관 내년 하반기 지방 이전 확정", old)
