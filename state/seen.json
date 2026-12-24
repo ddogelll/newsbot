@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261224148400079",
 "https://www.yna.co.kr/view/AKR20261224146100053",
 "https://www.yna.co.kr/view/AKR20261224144400009",
 "https://www.yna.co.kr/view/AKR20261224144500083",
@@ -999,10 +1000,10 @@
 "https://www.mk.co.kr/news/stock/12240470",
 "https://www.mk.co.kr/news/stock/12240563",
 "https://www.mk.co.kr/news/stock/12240562",
-"https://www.mk.co.kr/news/stock/12240589",
-"https://www.mk.co.kr/news/stock/12240616"
+"https://www.mk.co.kr/news/stock/12240589"
 ],
 "seen_titles": [
+"7dc79d2d38f97aa1",
 "9173d3874f91206c",
 "e23cadf1200d8f3b",
 "3d573a845f83bd21",
@@ -2001,8 +2002,7 @@
 "b4e97e4b22c46e0e",
 "84eeaaecb991465a",
 "d085ede2b2f7b3d0",
-"c932a08a3e19faf2",
-"2043118e582972ed"
+"c932a08a3e19faf2"
 ],
 "pending": [],
 "posted": [
@@ -2209,6 +2209,10 @@
 {
 "t": 1798094047.7094543,
 "text": "인천시, 한국수출입은행과 3조원 규모 전략산업 금융지원 협약 체결 / 인천시는 24일 한국수출입은행과 인천 전략산업 생태계 육성을 위한 금융 지원 업무협약을 맺었습니다. 수출입은행은 3년간 3조원 이상의 자금을 인천 전략산업 육성에 공급할 예정입니다. 공급 대상은 인천에서 생산시설을 운영하거나 신·증설 투자를 계획 중인 기업입니다."
+},
+{
+"t": 1798100367.3122911,
+"text": "이란 혁명수비대, 호르무즈 해협서 미군 무인수상정 파괴 주장 / 이란 이슬람혁명수비대는 호르무즈 해협에서 미군의 자율운항 무인수상정 GARC 1척을 파괴했다고 밝혔습니다. 이번 파괴로 자신들이 파괴하거나 나포한 미국 무인정이 네 척으로 늘었다고 주장했습니다. 또한 이날 새벽 미군의 60번째 MQ-9 드론도 파괴됐다고 덧붙였습니다."
 }
 ]
 }
