@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GWmRSTl82Wl9JSHdMUDY5dzVOYkJSTlRiZmtRUncyLUozSGROT3ZYYnVMbkxHLTNGbUpsekFndHdYT1d3Nm9yNU9KUTlPTzRRdTVRcQ?oc=5",
 "https://www.yna.co.kr/view/AKR20261224142400008",
 "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13aTVLV1pLX2ZfQ0RqTHM5TnhlcG54OWZRYktpc1ZZeHdkLS1RTnNHcGw0em9QREJGYWN2UE9jdExmdzZnVjUwMC1sZjEyVWxUV3RFcE9oajQ3Yk1YMnFRcA?oc=5",
 "https://www.yna.co.kr/view/AKR20261224139400008",
@@ -999,10 +1000,10 @@
 "https://www.mk.co.kr/news/stock/12240615",
 "https://www.mk.co.kr/news/stock/12240618",
 "https://www.mk.co.kr/news/stock/12240619",
-"https://www.mk.co.kr/news/stock/12240620",
-"https://www.mk.co.kr/news/stock/12240669"
+"https://www.mk.co.kr/news/stock/12240620"
 ],
 "seen_titles": [
+"b543a55618e969cc",
 "1f469054bb513e5e",
 "06a76c6ddde13156",
 "cd3981ec48974dfe",
@@ -2001,8 +2002,7 @@
 "00697a2198769804",
 "6ddd5a11507ca907",
 "b52243dd536b4f62",
-"6c987b00b8dc7233",
-"4ea391512cfdb6a1"
+"6c987b00b8dc7233"
 ],
 "pending": [],
 "posted": [
