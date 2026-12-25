@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261225044500073",
 "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xNTRLVEdQbnBNV0lmUkJFbVIwMldfUVhpS1RIb0NYOXVONjQ4RTMxR3R3SHFFbE54T2hnZXJsbDF6eFVkVzZ0Y3htbXhrQ3VEMGVweERfbjA5amdDZm9oQlpKVWpiVC1JRFFv0gFmQVVfeXFMTTE2OTRLeXZzenVBUXM5SElkaThYcW41R2dxQklLR3kwUWVVOHRob0l5QW56MEgwS2hka212VC1aZFRGTXBVMC1rdTgzRzRpcy1hUmdZWnluay01cmFVWm1HZW02Q3dR?oc=5",
 "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NX0FrTFRYUmlNVmxTSldpMVp3TUIzUDZPSXV4dDlIdE9ITk1DdEdNcHlSRWt4bEtzVHpRWHJMZzZmTFM0T1dVcklqNF9keHZjeEpjSEt3?oc=5",
 "https://www.yna.co.kr/view/AKR20261225040900089",
@@ -999,10 +1000,10 @@
 "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
 "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
 "https://www.cnbc.com/video/2026/12/22/abu-dhabi-wants-to-build-a-fintech-hub-can-it-find-the-talent.html",
-"https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
-"https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+"https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html"
 ],
 "seen_titles": [
+"b3ae0ac0b8e81e52",
 "2792e68d70f574ad",
 "1ed430ec311ed511",
 "79d8dafe80a1ba5d",
@@ -2001,12 +2002,9 @@
 "f693cc08c74f8d72",
 "2c3a6826a2ee486e",
 "01b8c99f55eda2a2",
-"5ee05f31f2d10044",
-"831e51c5b21594e7"
+"5ee05f31f2d10044"
 ],
-"pending": [
-"https://news.google.com/rss/articles/CBMiaEFVX3lxTE92NTk3OWlTT2pRQlBNVm1DbUM1REE3cHdhT21Nc2xId3dKdHUwcGVFWG91VHZacHE4MlhLVkhaUnV5ZVBpYUcybEhkNHZEaTZOM0tEVFlEbGRoaVplV2F5TmZWS0xDd29Z?oc=5"
-],
+"pending": [],
 "posted": [
 {
 "t": 1797952815.6844833,
