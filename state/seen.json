@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiakFVX3lxTE5qR2hIOE1QREFjM1lxOUZQcHJabUJaZEhQN0FBM3dqbmdmVGVjdVQteHUwWm9zT1BzWXBXZzFsdzN3RHkzZUxGWVB5YWY1WmF3ZmZpMDZONmpLVFFzblBxbWFGaFEyNG0xNVE?oc=5",
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iNzJoRmhRQnNIUkFvbTNUMGg3UGxXaDRtMDBoYktBZ2x3ckFkWDZlVjc1eEpNbjdvYXg0YmRsREF3amRwN1ZTb0tNejdoLXJHRGNhREhELVduZw?oc=5",
 "https://www.mk.co.kr/news/stock/12242958",
 "https://www.mk.co.kr/news/stock/12242960",
 "https://www.mk.co.kr/news/economy/12242995",
@@ -998,11 +1000,11 @@
 "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
 "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
 "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-"https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-"https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-"https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html"
+"https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
 ],
 "seen_titles": [
+"dfe624a0a5443ef6",
+"69ef0fccd5e61f9b",
 "6b38a8c136b7f3e0",
 "57ef1b99f01c1cb1",
 "bdfb1ecccdac837f",
@@ -2000,9 +2002,7 @@
 "36acc198084ea148",
 "58657e57d49d2b95",
 "1e5d7151677c46f0",
-"2721349e05c38e31",
-"a5b97395099f8405",
-"215c3202f9a4afa6"
+"2721349e05c38e31"
 ],
 "pending": [],
 "posted": [
