@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMizAFBVV95cUxOaEI2YlFILWxqdnNqOV9WQjRJWTRra0pPQ2hXa044NGVzdjFGQTlwMDlqaVhoWHJEWXVEdzdCX1FsakxyZ1V1b2d3N3lRN3V0RWZud0xDTzlsdFBxeXN1WFpsTERQOXk0UUhMa0Uwa2dkXzZLTEdEWnF3b2ZGNEt1NWx6OHMxQUwzV1U2UmUxUTRsdWdhVDV5Qi1aZE0xLUF6OHF6TXJZZnNTaU1ZdTk1NEtVbFNoZGNPTG1wOGFwMUFvRUlFWi1LTmtUN1A?oc=5",
 "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qR2hIOE1QREFjM1lxOUZQcHJabUJaZEhQN0FBM3dqbmdmVGVjdVQteHUwWm9zT1BzWXBXZzFsdzN3RHkzZUxGWVB5YWY1WmF3ZmZpMDZONmpLVFFzblBxbWFGaFEyNG0xNVE?oc=5",
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iNzJoRmhRQnNIUkFvbTNUMGg3UGxXaDRtMDBoYktBZ2x3ckFkWDZlVjc1eEpNbjdvYXg0YmRsREF3amRwN1ZTb0tNejdoLXJHRGNhREhELVduZw?oc=5",
 "https://www.mk.co.kr/news/stock/12242958",
@@ -999,10 +1000,10 @@
 "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
 "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
 "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-"https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-"https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+"https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html"
 ],
 "seen_titles": [
+"f2334df057544d51",
 "dfe624a0a5443ef6",
 "69ef0fccd5e61f9b",
 "6b38a8c136b7f3e0",
@@ -2001,10 +2002,11 @@
 "2dc5f91fe899597a",
 "36acc198084ea148",
 "58657e57d49d2b95",
-"1e5d7151677c46f0",
-"2721349e05c38e31"
+"1e5d7151677c46f0"
 ],
-"pending": [],
+"pending": [
+"https://news.google.com/rss/articles/CBMiaEFVX3lxTE92NTk3OWlTT2pRQlBNVm1DbUM1REE3cHdhT21Nc2xId3dKdHUwcGVFWG91VHZacHE4MlhLVkhaUnV5ZVBpYUcybEhkNHZEaTZOM0tEVFlEbGRoaVplV2F5TmZWS0xDd29Z?oc=5"
+],
 "posted": [
 {
 "t": 1797952815.6844833,
