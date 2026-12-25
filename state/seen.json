@@ -1,6 +1,10 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261225050200109",
+"https://www.yna.co.kr/view/AKR20261225044551073",
+"https://www.mk.co.kr/news/economy/12243020",
+"https://www.mk.co.kr/news/economy/12243035",
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lV3VFTjVyOTVsaTlJbDMxWGdvMUE3Q3lXSWxvM1llVmtDdkJpR1dxeVZuZDA1LVJiY3VHRlM1M2pNc1JyU1RmbDVTbWpIb2swLVlNUHpCeFJCelNFcHRfTENWWGZQX3h1WVpDbFA2ZnhsRU14bzJlSnJR?oc=5",
 "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaEI2YlFILWxqdnNqOV9WQjRJWTRra0pPQ2hXa044NGVzdjFGQTlwMDlqaVhoWHJEWXVEdzdCX1FsakxyZ1V1b2d3N3lRN3V0RWZud0xDTzlsdFBxeXN1WFpsTERQOXk0UUhMa0Uwa2dkXzZLTEdEWnF3b2ZGNEt1NWx6OHMxQUwzV1U2UmUxUTRsdWdhVDV5Qi1aZE0xLUF6OHF6TXJZZnNTaU1ZdTk1NEtVbFNoZGNPTG1wOGFwMUFvRUlFWi1LTmtUN1A?oc=5",
 "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qR2hIOE1QREFjM1lxOUZQcHJabUJaZEhQN0FBM3dqbmdmVGVjdVQteHUwWm9zT1BzWXBXZzFsdzN3RHkzZUxGWVB5YWY1WmF3ZmZpMDZONmpLVFFzblBxbWFGaFEyNG0xNVE?oc=5",
@@ -996,13 +1000,13 @@
 "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDUyVGI5TDhJUGJJOWFUVE9Ma1EzbnlZcXBjMGtacFdNZngxYVFGUnZwYWlzVTlna2MtZkxvNzE2aTZabmVRbW9LQlZJdjR6MHFTdzl5NnF1NFVoMmNfcE5PYXRWYTl1TnVVeHlIamlxOEpuTVMwSTZ6bGp0ZFBmMldfVTlPQlU2VXkxZ25qUzVER2N2SWwwUXpTTkFOOHRvUHgxRTBRTWRqTHhsMmpJLTNfaGJVY3JCc3NHampOdw?oc=5",
 "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
 "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-"https://www.cnbc.com/2026/12/21/santa-rally-vs-death-cross-market-pattern.html",
-"https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-"https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-"https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-"https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html"
+"https://www.cnbc.com/2026/12/21/santa-rally-vs-death-cross-market-pattern.html"
 ],
 "seen_titles": [
+"a632a117f4b845f1",
+"72d6d26b38491b79",
+"d33071e8fd1cab29",
+"b6f2ab88d97707cf",
 "6c6d5d0a783333a8",
 "f2334df057544d51",
 "dfe624a0a5443ef6",
@@ -1998,11 +2002,7 @@
 "afb964fe37a07118",
 "2ca1a95211f7b9b8",
 "9dcb21ba22ad638e",
-"3dc7a181c20d24b1",
-"14c5d9601802e20e",
-"2dc5f91fe899597a",
-"36acc198084ea148",
-"58657e57d49d2b95"
+"3dc7a181c20d24b1"
 ],
 "pending": [],
 "posted": [
@@ -2225,6 +2225,14 @@
 {
 "t": 1798179548.4646256,
 "text": "중국 반도체 장비업체 위량성, 부품 부족으로 올해 액침식 DUV 장비 5대 생산 전망 / 중국 내 주요 심자외선 DUV 노광장비 제조사인 위량성이 렌즈와 이미지센서 등 핵심 부품 부족으로 올해 액침식 DUV 장비 생산이 5대에 그칠 전망입니다. 이는 앞서 파이낸셜타임스가 보도했던 올해 생산 목표치 12대에 미달하는 수준입니다. 미국 의회는 중국 반도체 산업을 겨냥한 수출통제 현대화법을 통과시켰습니다."
+},
+{
+"t": 1798187943.2713513,
+"text": "일본 정부, 반도체·AI 등 17개 성장전략 사업에 5년간 민관 160조엔 투자 계획 확정 / 일본 정부가 향후 5년간 반도체와 AI를 포함한 17개 성장 전략 사업에 민관을 합쳐 약 160조엔을 투입하는 계획을 확정했습니다. 반도체 분야에는 5년간 민관을 합쳐 총 39조4천억엔이 투입되며 2030년까지 국내 생산 반도체 매출액을 15조엔으로 확대할 예정입니다. 일본 정부는 이번 성장 투자가 2027년도 GDP 가운데 설비투자 증가율을 1.7%포인트"
+},
+{
+"t": 1798187943.2713513,
+"text": "우크라이나 공격으로 파손된 크림대교 복구 완료 후 차량 통행 일부 재개 / 우크라이나의 공격으로 파손되었던 크림대교가 복구되어 차량 통행이 일부 재개되었습니다. 러시아 교통부는 크림대교에서 차량 통행이 제한적으로 이뤄지고 있다고 밝혔습니다. 다만 트럭과 전기차, 하이브리드 차량의 통행은 여전히 금지되는 상태입니다. 통행이 허용된 승용차들은 크림대교의 철도 구간을 이용해 파손된 구역을 우회하고 있습니다."
 }
 ]
 }
