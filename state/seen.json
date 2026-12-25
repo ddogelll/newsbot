@@ -1,6 +1,11 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.mk.co.kr/news/stock/12242958",
+"https://www.mk.co.kr/news/stock/12242960",
+"https://www.mk.co.kr/news/economy/12242995",
+"https://www.mk.co.kr/news/economy/12242997",
+"https://www.mk.co.kr/news/economy/12243001",
 "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNenBTcG1uMXctMHhpbUg2azczV3hhd19LRmEtYllTOV92Vk5hS0VhOGRERW5qNEd5VUR6WkljOUFweHRrTmwwUXpUMFFoa0lEdG9paDYxTjNyNmJ3NG9GWg?oc=5",
 "https://www.yna.co.kr/view/AKR20261225049300089",
 "https://www.yna.co.kr/view/AKR20261225047800001",
@@ -995,14 +1000,14 @@
 "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
 "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
 "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-"https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-"https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-"https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-"https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-"https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-"https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html"
+"https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html"
 ],
 "seen_titles": [
+"6b38a8c136b7f3e0",
+"57ef1b99f01c1cb1",
+"bdfb1ecccdac837f",
+"30d312ca16d40a05",
+"b2e1404d305ba62e",
 "e7d8e9c426f01d48",
 "4f85ea3673abf27c",
 "8ba56886c4ddb4b4",
@@ -1997,12 +2002,7 @@
 "1e5d7151677c46f0",
 "2721349e05c38e31",
 "a5b97395099f8405",
-"215c3202f9a4afa6",
-"090fdb7fe74c90d3",
-"b6f86752b129e051",
-"58a03c255272e424",
-"94b093f17db9c0f9",
-"7a397f7300154ed2"
+"215c3202f9a4afa6"
 ],
 "pending": [],
 "posted": [
