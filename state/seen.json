@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNenBTcG1uMXctMHhpbUg2azczV3hhd19LRmEtYllTOV92Vk5hS0VhOGRERW5qNEd5VUR6WkljOUFweHRrTmwwUXpUMFFoa0lEdG9paDYxTjNyNmJ3NG9GWg?oc=5",
+"https://www.yna.co.kr/view/AKR20261225049300089",
 "https://www.yna.co.kr/view/AKR20261225047800001",
 "https://www.yna.co.kr/view/AKR20261225047100084",
 "https://www.yna.co.kr/view/AKR20261225044500073",
@@ -998,11 +1000,11 @@
 "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
 "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
 "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-"https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
-"https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-"https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
+"https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html"
 ],
 "seen_titles": [
+"e7d8e9c426f01d48",
+"4f85ea3673abf27c",
 "8ba56886c4ddb4b4",
 "cdbb96135cfa7b53",
 "b3ae0ac0b8e81e52",
@@ -2000,9 +2002,7 @@
 "b6f86752b129e051",
 "58a03c255272e424",
 "94b093f17db9c0f9",
-"7a397f7300154ed2",
-"f693cc08c74f8d72",
-"2c3a6826a2ee486e"
+"7a397f7300154ed2"
 ],
 "pending": [],
 "posted": [
