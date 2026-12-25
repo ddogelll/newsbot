@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261225040900089",
 "https://news.google.com/rss/articles/CBMijgFBVV95cUxQME9vdXJVanJCbGo2cTA2OV83OENjUS1VMXVFenUwaktGNTdZdUlYWF9pUW5zdmYzRFR4aG9Ia3pHN3VHN2t3ZUdCMm94QldIU09zVDY1MjZRQ01sRC1IYk5SeVJjSDNZdmFZM2FQZDhwT3p5elRjazRuWll0MGhmS2NpSkJmZHN3NTJVTWt3?oc=5",
 "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jT2JQRWRnMkczbXJHODNEZ3Y4YWxlY0QwN0hhb2dRNGZGVkVfQ0NGZUpPZlB5ZzE2TVptakZJMlZhSm9ES3c4NHRYN3o1TzgtOWNkTFRR?oc=5",
 "https://www.yna.co.kr/view/AKR20261225038051002",
@@ -999,10 +1000,10 @@
 "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
 "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
 "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-"https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-"https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+"https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
 ],
 "seen_titles": [
+"79d8dafe80a1ba5d",
 "13d77ca732396a3d",
 "f53ab1abf8fe9e46",
 "387fe66af69f3a86",
@@ -2001,8 +2002,7 @@
 "5ee05f31f2d10044",
 "831e51c5b21594e7",
 "6da5720042597bb9",
-"99322ee69f721b27",
-"381eee30bc29113b"
+"99322ee69f721b27"
 ],
 "pending": [],
 "posted": [
@@ -2221,6 +2221,10 @@
 {
 "t": 1798178348.3672366,
 "text": "관세청 여행자 세관신고 웹 해킹으로 86만명 개인정보 유출 추정 / 관세청의 여행자 휴대품 세관신고 웹이 해킹되어 약 86만명의 개인정보가 유출된 것으로 추정됩니다. 인공지능(AI)을 활용한 해킹 정황이 확인되어 성명과 생년월일, 여권번호 일부 등이 노출되었습니다. 관세청은 비정상적 접근을 확인하고 즉시 긴급 차단 등 보안 조치를 실시했으며 정확한 피해 규모를 조사하고 있습니다."
+},
+{
+"t": 1798179548.4646256,
+"text": "중국 반도체 장비업체 위량성, 부품 부족으로 올해 액침식 DUV 장비 5대 생산 전망 / 중국 내 주요 심자외선 DUV 노광장비 제조사인 위량성이 렌즈와 이미지센서 등 핵심 부품 부족으로 올해 액침식 DUV 장비 생산이 5대에 그칠 전망입니다. 이는 앞서 파이낸셜타임스가 보도했던 올해 생산 목표치 12대에 미달하는 수준입니다. 미국 의회는 중국 반도체 산업을 겨냥한 수출통제 현대화법을 통과시켰습니다."
 }
 ]
 }
