@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261226009600009",
 "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMHFQcUhiMTFuMy1QV2FzMnlIaFFHWkI0VTRhWHFwMU15TXVibDRHUTBIM0RFWXhpVGVKRjV4Q05HaGd4VzNad2hJRGVPRGVMNWtTa21fb1JFOW9XOFZ6alZ1V2hxRU53SXRHX1pOeUZXZw?oc=5",
 "https://www.yna.co.kr/view/AKR20261225019100008",
 "https://www.mk.co.kr/news/stock/12243092",
@@ -999,10 +1000,10 @@
 "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2NMYjZQY0k5MEhXVlo2aTRYdHFZX1FIM1c5SGVkVF9lZ2JFaEZMcXV3eF80bWZNX09hUnFzQS1HVjRyZ0VrQmNsX2IxZTdWT24tRlpMbkNMNmhmMHpjVmljR1VJYlNWaEJPRnRUZmhHYkgtcmgyUS01a2s2cVJ3RlFESWpnTEtBVkdmX0hGS1dCOUJKUGVWaFJYTmJxZ0pUeVpkaDBPMXF3VERFZjh2VFZ1WUdiek0?oc=5",
 "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fT0tqcUJhSmJEM2hISnIzeTNoRlRnbnpYU2tTQy1tVmZ2MURPMVhmcVhjVGJTdmRKaEFFU0tIckx6eGNCbzNZLVA4SGRROU5sQldZQlpIZWRTcWZ4ckVONHRQRE9rUXZyTWFfWFZlMHp6YlcwS3lYOHlwQQ?oc=5",
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tTVhjNzQxVTFyYlpBQVhKV3VGd1VoSXRUT3ZhOVU3VzdwT0Via1pwbG9IT1lveG1GZDJwZ0ZGOE1OSUNqUG1fTXVvM29MNlVuRnpLSG0zY0xCYlVSdFQ3V1gxVmMtNDB0LWptZ3VUck51cWhaWGFJSWF3?oc=5",
-"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN2FVSXZmNEJsbmVuZWVnQVotNGpoMkVEZ0wzVWpRSW5kMm9IendZLXJXV3BwdTJtOFNZeDNXRGNiX296cVZKUzZjOXFzN3NyMkp6bDlNQnhOLTdralBVVXRvaDBxOTk5RU84cmVOcXVhSlAycnVzZktUOWdOVXdwa0FQVHFNZGNHRWd0SFNlZzl1NHV4TXBhc09TV2NwbHN5NlRmZTlfaE9hRGIydHNZVzJyb3I2MkVwbWxnWlhtUWo3WGF5SWpUR0ZEVEdtanJxWldfWDQtZw?oc=5",
-"https://news.google.com/rss/articles/CBMimgFBVV95cUxQT1YxNWtSMjFVVUJqX1JIZFBoMnNHdzFqa1RRRlE5cWx4bXNJeDZsOVV6eFVNZmYzV0lzT0lNYk04a2NIRFdEQm45cFQySGQzRWw4T2xrN2V0R1lLbE5NcmRJTGJXWEhQaVJXaVdNY0lsVkJfTWZNLWZ1ZHpISmV5ajFIQlhLenBtQXJya0RvSldWaG4xa0s5OEhB?oc=5"
+"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN2FVSXZmNEJsbmVuZWVnQVotNGpoMkVEZ0wzVWpRSW5kMm9IendZLXJXV3BwdTJtOFNZeDNXRGNiX296cVZKUzZjOXFzN3NyMkp6bDlNQnhOLTdralBVVXRvaDBxOTk5RU84cmVOcXVhSlAycnVzZktUOWdOVXdwa0FQVHFNZGNHRWd0SFNlZzl1NHV4TXBhc09TV2NwbHN5NlRmZTlfaE9hRGIydHNZVzJyb3I2MkVwbWxnWlhtUWo3WGF5SWpUR0ZEVEdtanJxWldfWDQtZw?oc=5"
 ],
 "seen_titles": [
+"e3cefc7d8b727f11",
 "d4587c1f0c25d84c",
 "081c194f922d234a",
 "92ba3d29629a82cf",
@@ -2001,8 +2002,7 @@
 "799a21ac6eadbfa4",
 "f4cb044646138d7c",
 "2bb020e33ee6557e",
-"be35958fea86f040",
-"1b59e6b439b2e01f"
+"be35958fea86f040"
 ],
 "pending": [],
 "posted": [
@@ -2237,6 +2237,10 @@
 {
 "t": 1798196047.5145972,
 "text": "네이버클라우드 공공기관용 클라우드 서비스 해킹으로 관리자 정보 유출 / 네이버클라우드의 공공기관용 클라우드 서비스에서 침해사고가 발생해 일부 고객사의 관리자 정보가 유출되었습니다. 이번 사고로 관리형 쿠버네티스 서비스(NKS) 구성에 필요한 관리자 계정의 이메일 주소와 전화번호 일부가 유출되었습니다. 네이버클라우드는 외부 접근을 차단하고 관계 기관에 신고했으며 정확한 침해 경로를 조사 중입니다."
+},
+{
+"t": 1798239547.0977454,
+"text": "러시아, 성탄절 휴전 종료 직후 우크라이나 수도 키이우 미사일 공격 / 러시아와 우크라이나의 48시간 성탄절 휴전이 종료된 지 약 1시간 만에 우크라이나 수도 키이우에 미사일 공격이 가해졌습니다. AFP에 따르면 26일 0시께 키이우에서 미사일 경보가 울린 뒤 최소 두 차례의 폭발음이 들렸습니다. 휴전 종료 시점은 키이우 시간 기준 25일 오후 11시 1분이었습니다."
 }
 ]
 }
