@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261226045600017",
 "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
 "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjc2Vzg4NkdVTFNCclFXSlMtZ0gtbHJzNlY1aExrR0dKZUJlSkpSVGdCRU5PNHZBd2FxbW1Dd1JWd2pHNEJvQzZONXJPVUFXVFltOTRLbW5WcWhqdTA3SGo1cXZJVlRPeVlOM2k3MW5YWUZqWjRnZnc3TXc2aTZpejVqc2FrbWFvWHNOYWx3?oc=5",
 "https://www.yna.co.kr/view/AKR20261226044200002",
@@ -999,10 +1000,10 @@
 "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
 "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
 "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
-"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
-"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm"
 ],
 "seen_titles": [
+"cd7bbdec8b3eb0b7",
 "89a1fb1d44f5c50e",
 "6f1f37b44f901357",
 "2f8d58d314033368",
@@ -2001,8 +2002,7 @@
 "5cbbc51934eae653",
 "23c78f2de635c259",
 "c9807aee53fe92f6",
-"83a609e6a57b3fb7",
-"7e74d1920b06eefb"
+"83a609e6a57b3fb7"
 ],
 "pending": [],
 "posted": [
