@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMieEFVX3lxTFBWRk1TTnJRc2V5R0FGRnZtajdZY3lpN0lQTlAtc0s1blI1bmJjVTdyRzB0YnJ2RDI0UzBZTmRLNEd1SnNkdWVOMm9NR3gxVkh6aUVucDAxaC1Kb1lpb19CVE1aTUtSM0NNZDNDeUhVekxKNXZkQlRDWA?oc=5",
+"https://news.google.com/rss/articles/CBMitwFBVV95cUxPZl9md1VUeFp2ZDRXaTRsQ09BOUNJYUNtemEteDQ5dzFJeGFDZjZjWXE1QnA4M3phV21zdEFZdDlPRVl5a29pZ3dkMm9wU0p3ZERfa3d3VnRtWjZpLWt1VWwtcjB2b05GUnplNkp5Q3RhRG5HdXE3bklDd2RFbUxWa3VxMXJXTjZEQXR4Um1ybzNpVllnLVpMbGdSaDF2emRBdUZyeHM4N2ZHcDAzemlkMDBpeE9hMDg?oc=5",
 "https://www.yna.co.kr/view/AKR20261226045600017",
 "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
 "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjc2Vzg4NkdVTFNCclFXSlMtZ0gtbHJzNlY1aExrR0dKZUJlSkpSVGdCRU5PNHZBd2FxbW1Dd1JWd2pHNEJvQzZONXJPVUFXVFltOTRLbW5WcWhqdTA3SGo1cXZJVlRPeVlOM2k3MW5YWUZqWjRnZnc3TXc2aTZpejVqc2FrbWFvWHNOYWx3?oc=5",
@@ -998,11 +1000,11 @@
 "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm",
 "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm",
 "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
-"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
-"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
-"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm"
+"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
 ],
 "seen_titles": [
+"c10c41a840427ce2",
+"f73880c65cd5bbdb",
 "cd7bbdec8b3eb0b7",
 "89a1fb1d44f5c50e",
 "6f1f37b44f901357",
@@ -2000,9 +2002,7 @@
 "6851e16a288cef90",
 "94bad171867ab8cd",
 "5cbbc51934eae653",
-"23c78f2de635c259",
-"c9807aee53fe92f6",
-"83a609e6a57b3fb7"
+"23c78f2de635c259"
 ],
 "pending": [],
 "posted": [
