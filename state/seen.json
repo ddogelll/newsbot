@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
+"https://www.yna.co.kr/view/AKR20261227001200072",
 "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sdnR3ZVdlLWpiU01yMWVPSzlsaTRYckFlNGNHUE1GRWF5a2loUGNfQVAzeVMzUnk5aVk4XzhZdXplLUM4NGhkTVJySDZrVjRWNFY4UkdiZmlhNnM5Y0ZheDVwc1VDUQ?oc=5",
 "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGo5SS1VSl9RNk5EQ1MtdlBlZTdkc0E3dXpIb2liNy1UUjExSkx4NlZKZHF5aVRqWEJRQWtRcnM0bldlaVp3Q0dIZWRmSUlORV9mbVM3eUs4V2NMSEhlSzh5RUxCRW9vc25LYmFXMkRDTGlaYzFnQUVxOEltRERyNGVSakZuMzdUOU5nVXVtMTZTbGd2STVzVG9mNHFBdw?oc=5",
 "https://www.yna.co.kr/view/AKR20261227000700071",
@@ -998,11 +1000,11 @@
 "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTDdaNGN2Qk9EX3IxSVkyWnJFUnQ5R0xCZTZFT0ZSM2hZVGc2Z0NHaU5iT1BCUnRicmVQQ2o1YnhUb3I5eFItaklIX3JJUWp5dkVHMWVueW9CbjNOalMzYUo0cWxPRHFHYkZfMENxS2ZmSW1JeVdEQm9hNzZPNWtSLXI3dllxQm94NWIxbXBkeWdTXzRNVm42Z3g5VnRabjFfWlE?oc=5",
 "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSktJOXM1ZlM4ekdrRkIwZWZ2LU1sYlc4RjhueGNMaW9peEhEVDB5ZHVCYm5Xbk1LcC1sY3dSeUtOQjhLVmtURFdhOVNVN09yNkpJRlE4WlJaSmh1LXFyaklwMzZvWTJubC1nM0NrcThwZHVhTjJ0VnBVUTNjSXhiQUozT3ZtVzZkemw3UFBkMi05ZU1Y?oc=5",
 "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1c1OXdldVhCaE9CRDdZblprMXRZd0JDdTJ4QVp1bjN1RmNUdHNsWGNsQU5jeHdYcUIxQ3hVT09Ic3BXX0x4Wm9VNkc0SF96SGVaTXNHdlBxNjItNUpycXhnVXI0WGsxSUhDYmNTbHg1aUtkOURVaEhUdnZOTk41OS1zbTFUSXJiMTNqVWFudnNnMW1ISGw3M0Y1ODViMVExanNfZDdhMEdZOVE3VWtGYWJ6eHROLVdWd3c?oc=5",
-"https://www.yna.co.kr/view/AKR20261223002100072",
-"https://www.yna.co.kr/view/AKR20261223002000071",
-"https://www.yna.co.kr/view/AKR20261223001500109"
+"https://www.yna.co.kr/view/AKR20261223002100072"
 ],
 "seen_titles": [
+"d46656a38dbf7ea9",
+"970f3cae6b1da4c6",
 "b50210fadb1542d4",
 "adb5f8590901fbba",
 "4869811ef8d048d8",
@@ -2000,9 +2002,7 @@
 "94f8c1e3c651d598",
 "9608f4ca7df79aea",
 "1f0acae93e00f234",
-"db2836fd62870064",
-"699605b21d871b03",
-"48deaebfca021689"
+"db2836fd62870064"
 ],
 "pending": [],
 "posted": [
