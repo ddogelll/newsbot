@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261227012100003",
+"https://news.google.com/rss/articles/CBMiWEFVX3lxTE41emptOHlQSGNTYXVXMkVHTFVhbUFWTl9WUnVySEZ5ZS1aRWRXTWt2c2VoSFFUQWhsRHBiRkdmRDRqeFRNdVRxZzlYS0g2ZFFweHFrMUZoaUrSAV5BVV95cUxNaDVkLTd4aWZhMUZnalhiMUg5R3hJRXhRM3NSU1JzODZjVjJDQlZtY3pTaHZXdXVQRDVwTmlUQzN1V015UDdzelp5VjBTN0h6LU9HaWNLOHRJTmdlTXhB?oc=5",
 "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMkoxNWx0bDBkNHU3R2dOY0hfWjF5YUV2MlJPODQ1NFJldlVUMTB2dk95UkF6TzZHVVNPZGtpOFpxUEUwaWFCQTd2X25JeWVOd29OTVRWMV9wNk5OOWlEZEhFX3VaT0pQaWtDQ1gzTXE1Vm5UTWZXX0JaSWxKcmx6d29wUEtqYnZQYTVEbHZoLVFHSEowWHpodm4tT0RBdDFjSE0yV0pLVy1DTkE3eGhCTzZaajM2eEptcTNYSDkxaw?oc=5",
 "https://www.yna.co.kr/view/AKR20261227008300009",
 "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VcGtRbW1KQUxpU0FpVm8zRURnRXZHTFBaZnJZMEZhcVpGOTc2ZXVTZmJlMEpjcGRkREZsc2FjNGx1eENwaXliSnMwOTR3djhrWEJicmpDWkZDZHNBSHY4ZtIBZkFVX3lxTE84NzNyOTNLMUtqME1ZNlBfcTB3R0Vvekl3eVBzQTVvWHBpNkl4MkdmbU5yNUtvWVgzUmR1TmRVbmRDcEV3eTBaemVJWjA2X052MERRS0k0d1UtN0JlcmxpLUdwZXZPQQ?oc=5",
@@ -998,11 +1000,11 @@
 "https://www.yna.co.kr/view/AKR20261223009800072",
 "https://www.yna.co.kr/view/AKR20261223010900009",
 "https://www.mk.co.kr/news/economy/12240877",
-"https://www.yna.co.kr/view/AKR20261223007000072",
-"https://www.yna.co.kr/view/AKR20261222168000002",
-"https://www.yna.co.kr/view/AKR20261223008800072"
+"https://www.yna.co.kr/view/AKR20261223007000072"
 ],
 "seen_titles": [
+"285b0cc32a38810d",
+"5947a045ae1aa447",
 "dedf010d00350634",
 "e6db534bb8ff10ae",
 "747a983da9f14130",
@@ -2000,9 +2002,7 @@
 "6937bda61813c7aa",
 "491cc2a1e19f6541",
 "d9190a8ffb9f8100",
-"61e71ce6b7105e6e",
-"ec18714141df5fde",
-"327c929dd204b9de"
+"61e71ce6b7105e6e"
 ],
 "pending": [],
 "posted": [
@@ -2253,6 +2253,10 @@
 {
 "t": 1798322046.6667693,
 "text": "이스라엘군, 레바논 베이루트 인근 헤즈볼라 고위 인사 공습 / 이스라엘군이 레바논 수도 베이루트 인근에서 헤즈볼라의 군사조직 고위 인사를 겨냥한 공습을 감행했습니다. 레바논의 미들이스트 항공은 도로 봉쇄로 인해 27일로 예정된 항공편 30편 이상의 운항을 취소했습니다."
+},
+{
+"t": 1798328347.6386604,
+"text": "SK하이닉스, 7세대 HBM4E 개발 완료 및 양산 개시 / SK하이닉스는 7세대 고대역폭메모리인 HBM4E 제품 개발을 완료하고 양산을 시작한다고 27일 밝혔습니다. 이번에 양산하는 제품은 핀당 16Gbps 이상의 데이터 처리 속도를 구현하고 전력 효율을 20% 이상 개선했습니다. 김주선 SK하이닉스 AI 인프라 총괄 사장은 이번 조기 양산을 통해 다수의 글로벌 고객사에 대량으로 제공하고 고객별 시스템에 최적화하는"
 }
 ]
 }
