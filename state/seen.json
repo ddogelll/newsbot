@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wVVNZcW1NeVl3TDh6dzVsNHNMMldQY0U1Ym9GaXNDanotcVRNTzlLNU5TTjNEXzNZcEhFa193YnJhbXphR0hLMENpajBqQQ?oc=5",
+"https://www.yna.co.kr/view/AKR20261227023000054",
 "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX0gxSjgtWlJvU0lPcXI3SzVQUlpmb3gwc0tDbkhjUzR6SkpLREVSbVRhcDZXVV9WYXV3emtPeG9lLTJvWUNEdXhOZ1o3aFRaWDJvRjB1YWN0NkdvdXF2el9RSmtKcnNnbVdKU25RaHFIWGlfNUJJcDdYQTRRakJpSzNyaTdUajJqWk5McnpuSWs?oc=5",
 "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05b0ZkeFNWQVZTSy1ZazFKclhzNk1fdVByVTZtdGRiTUhlUU9aWTR5NVl6emxaQ01Oc3lkUnJRQmJTQm45X0dyMDhUVVhqZw?oc=5",
 "https://www.mk.co.kr/news/economy/12243476",
@@ -998,11 +1000,11 @@
 "https://www.mk.co.kr/news/stock/12240909",
 "https://www.mk.co.kr/news/business/12240910",
 "https://www.yna.co.kr/view/AKR20261223019100009",
-"https://www.yna.co.kr/view/AKR20261223020900009",
-"https://www.yna.co.kr/view/AKR20261222037000017",
-"https://www.yna.co.kr/view/AKR20261223015800008"
+"https://www.yna.co.kr/view/AKR20261223020900009"
 ],
 "seen_titles": [
+"e982f1e4f0a10880",
+"beb77af0cc0d0221",
 "97afe098c5dc0c03",
 "38caf5ad6ac6cc85",
 "1cc9ef8346b48c5b",
@@ -2000,13 +2002,9 @@
 "1db02961511211e0",
 "302d2c0eb02ff3f7",
 "96eb9cbfe2c888b6",
-"17acb58d32a50882",
-"a23df23b895951fa",
-"afff8d5fc4d84e12"
+"17acb58d32a50882"
 ],
-"pending": [
-"https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wVVNZcW1NeVl3TDh6dzVsNHNMMldQY0U1Ym9GaXNDanotcVRNTzlLNU5TTjNEXzNZcEhFa193YnJhbXphR0hLMENpajBqQQ?oc=5"
-],
+"pending": [],
 "posted": [
 {
 "t": 1797952815.6844833,
