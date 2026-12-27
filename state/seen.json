@@ -1,6 +1,11 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmODNSN00yQTNLVk9hV3VHMmIwM09lM0RETzJaanlBalJvdXJCb1ZvTkMxS2tFOFRCc0pUQXR4cVJNSG1PMlVZbGhFa3BFOVNsREVHd0JWR0RwYmZUNFE1Tw?oc=5",
+"https://www.yna.co.kr/view/AKR20261227045700009",
+"https://www.mk.co.kr/news/stock/12243661",
+"https://www.mk.co.kr/news/stock/12243662",
 "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05MnFiem4wTHZiMklySEpneldFZWktY3NPQUVDYTF6SndVYzZ0UHBnMXVFaUlTdG9zaURrZXRGT0k3RlU1MnNxMkVISGtOQ1RPamxoQ0RUOA?oc=5",
 "https://www.mk.co.kr/news/stock/12243636",
 "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QelZ5dXNXeVIzc291akRHdmdJaV9VVDlVY2c1MTByT2xpUmxnb0phelF1NVJHaWoyYl9Tc0JZY1BwT0IyS0V5NUtMZ2YtelFXeW5Vd1ZpQ2dPMC1LX2ptd1UtZDM5WlZ5?oc=5",
@@ -995,14 +1000,14 @@
 "https://www.yna.co.kr/view/AKR20261223031300009",
 "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
 "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-"https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-"https://www.yna.co.kr/view/AKR20261223033700009",
-"https://www.yna.co.kr/view/AKR20261223037600008",
-"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JN1NGaGtHaFdsR2VkeEUtXzdWbmw0OXBua2RKUU5IYUNvNm5zZklhTkluakxTSWlSYnEzSWxHeVFmdlJWSEpFU2YzTzVxbk8wTjk4TQ?oc=5",
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBia2ZmTGJ3TDVoOFByQmUxV0l0SE15SDFXRHBnYzZ5U0lCNUlvbDJIT0RQZ3c4eFJ1TDAwQmZ4Y0FTV3JTeEFhVFNBa1FUSF9OaFgwRnRDM0d1QQ?oc=5",
-"https://www.yna.co.kr/view/AKR20261223035300008"
+"https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html"
 ],
 "seen_titles": [
+"075a75a5f940730e",
+"f696a003931ef8cc",
+"b84ae23f33dcdcb5",
+"6936763079190e29",
+"1bf42d6ee067d118",
 "882707a7c7286ab4",
 "c9855e869167bf3f",
 "6413cc853f1cc4da",
@@ -1997,12 +2002,7 @@
 "3878a1512526d583",
 "a0627c7633c6e927",
 "ffb75c9fdc72e666",
-"22eebff7ceea6919",
-"f72713053bddf50f",
-"c97ed611cd889000",
-"360972d9b5909840",
-"46e1e8d2897d3717",
-"9cdaf1c299e5bf1e"
+"22eebff7ceea6919"
 ],
 "pending": [],
 "posted": [
@@ -2261,6 +2261,10 @@
 {
 "t": 1798344849.346431,
 "text": "네이버클라우드 공공 클라우드 해킹으로 고객사 200여 곳 영향 / 네이버클라우드의 공공기관용 클라우드 서비스 침해사고로 고객사 200여 곳이 영향을 받았습니다. 해당 고객사의 관리 계정에서 이메일 주소와 전화번호 일부가 유출된 것으로 확인되었습니다. 네이버클라우드는 성명불상의 외부 공격자를 상대로 형사고소를 추진하고 보안 조치를 확대했습니다."
+},
+{
+"t": 1798358346.9356027,
+"text": "이스라엘군 공습으로 헤즈볼라 군사조직 고위 지휘관 사망 / 이스라엘군의 공습으로 헤즈볼라 군사조직 고위 지휘관 아부 이사가 사망했습니다. 이번 공습은 베이루트 인근 산악 지역인 마운트 레바논에서 발생했습니다. 헤즈볼라는 아부 이사의 장례식 행렬을 준비하기 위해 공항 외부에서 진행하던 연좌 농성을 중단했습니다."
 }
 ]
 }
