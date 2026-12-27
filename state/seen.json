@@ -1,6 +1,9 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MUktyS0MtYWRKLWtUUHBBcVVlaEVHdnpHcFN0LW5CaFREUm1SbHl6a08xb3daMEs5LUVSX0VpbmV2WTZqX185eldBRkktbTYtR3JHQURB?oc=5",
+"https://www.yna.co.kr/view/AKR20261228008200071",
+"https://www.yna.co.kr/view/AKR20261228006800099",
 "https://www.yna.co.kr/view/AKR20261228007700071",
 "https://www.yna.co.kr/view/AKR20261228006600071",
 "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrSUx4VXpNTVg5UG9FQk1HVHEySFVxRlUwZmRSYm1hT3E0cVJoWnpVMnV0cTBEQzVWQmtwckZtM2V1d3lfcE10UUt2NGcwejZSU3RVaFZJVE1BNFpZV1F6RTNLLU9INFA2X290bUNOTFhILWhlem9GTkNzVdIBgAFBVV95cUxNNWhsZktlR0hNT3dXLXpNS0EwMFNTemtTamxqWVVBZnVZZFdQbDREbHJoa29RTFd4ZnBBY0hNRnhUMUhWZ3phbmZlTWRyVk9Rc1JlbUFsdm8xQkJZalNvN09mWmg1Ymc4TjJNeGpVZEJ2TGQxdk9henZrUFR3NEl2Yw?oc=5",
@@ -997,12 +1000,12 @@
 "https://www.yna.co.kr/view/AKR20261223085200002",
 "https://www.yna.co.kr/view/AKR20261223086100003",
 "https://www.yna.co.kr/view/AKR20261223075400005",
-"https://www.mk.co.kr/news/stock/12241120",
-"https://www.yna.co.kr/view/AKR20261223081000063",
-"https://www.yna.co.kr/view/AKR20261223080900030",
-"https://www.yna.co.kr/view/AKR20261223079800008"
+"https://www.mk.co.kr/news/stock/12241120"
 ],
 "seen_titles": [
+"1be0654fa7a244c0",
+"d94a28227a54da94",
+"6e13ade6965d6890",
 "654dd5c155a9c2be",
 "945398d4e5ed41e2",
 "75269ac4afc31f97",
@@ -1999,14 +2002,9 @@
 "9b37f61e090bb718",
 "34acb1b0cf8a1999",
 "64a16d9e21f97feb",
-"ac9f841aa46701f8",
-"3cd2986f84d6ef57",
-"bb6749e9fd72e84b",
-"a0b85fe7fe7fbfed"
+"ac9f841aa46701f8"
 ],
-"pending": [
-"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MUktyS0MtYWRKLWtUUHBBcVVlaEVHdnpHcFN0LW5CaFREUm1SbHl6a08xb3daMEs5LUVSX0VpbmV2WTZqX185eldBRkktbTYtR3JHQURB?oc=5"
-],
+"pending": [],
 "posted": [
 {
 "t": 1797952815.6844833,
@@ -2287,6 +2285,10 @@
 {
 "t": 1798406948.2141275,
 "text": "미국 부통령과 재무장관, 이란에 직접 협상 제안 서한 전달 / 미국의 JD 밴스 부통령과 스콧 베선트 재무장관이 이달 초 이란에 군사적 긴장 고조를 막기 위한 직접 협상을 제안하는 서한을 보냈습니다. 이들은 중재자를 거치지 않고 수일 내 직접 접촉이 이뤄져야 한다고 촉구했습니다. 이란 측은 미국의 직접 대화 요청에 아직 답변하지 않고 무응답으로 일관했습니다."
+},
+{
+"t": 1798408448.0306633,
+"text": "도널드 트럼프 미국 대통령이 대중 반도체 수출통제법 발효 허용과 거부권 불행사 입장을 밝혔습니다. / 도널드 트럼프 미국 대통령이 대중 반도체 수출통제법 발효는 허용하겠다는 뜻을 밝혔습니다. 해당 법안과 관련하여 거부권을 행사하지 않겠다는 입장을 표명했습니다."
 }
 ]
 }
