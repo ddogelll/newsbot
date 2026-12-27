@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261227055200001",
+"https://www.yna.co.kr/view/AKR20261227055900083",
 "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVVQtMEJiSlV2MklSY1h3ME5lcGVrNmJ4QkFGZHhPTjNqckVnR2tDeE0wdlB1YlRSdFBBOUQxT2d6YUNZZ1ItbWR0Tkk2eS1ucFJ6akd1VVVsSEtIdVBBTU9LcTJUaUs0akdnUzNhVjFJa2Mwam5yckVUQTlUTnRoNGVtS0FpbnliZ3JjWnBVVVQ2a09wUWdQYlBpX01qTGpnckE?oc=5",
 "https://www.yna.co.kr/view/AKR20261227055000001",
 "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5",
@@ -998,11 +1000,11 @@
 "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3AtYXRWbHVmSEktQkotLTdQX0RFdVU4WVlhR0lNWm01VDkyV293c0N2WURzVFZSRlROeW1mTzFvWXU2M0J3c3lsVS0wM2JrZUpVMEJuMUdKcWI4VFp0aTRhMzhHTG56R0s2dmlNU19WWU4xS0xDdDRwTWhxcXI2QV9vNzlyZw?oc=5",
 "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnBpS1pCNF9zcnQ5aU1GeHlrdTNOZlg3M2RXLTZDcEFSdmRpQkdDaGxJVWFCLVhmU1A4VXVUSmFyaWhtdU1lT00yTWNqajRlWHlmbmczcXQwV28zZVFlWWY1TWZqT3kxNEtMY3BNRTVoQ0lqT1pnV0dlTERncG9wVDhFVjhobXFlVWtoZVpvM24?oc=5",
 "https://www.yna.co.kr/view/AKR20261223043500009",
-"https://www.yna.co.kr/view/AKR20261223040500003",
-"https://www.yna.co.kr/view/AKR20261223041700008",
-"https://www.yna.co.kr/view/AKR20261223040800002"
+"https://www.yna.co.kr/view/AKR20261223040500003"
 ],
 "seen_titles": [
+"a275c12342a46e1d",
+"6aa627d94d3d2ad7",
 "74af1080f926b4ad",
 "e9beaf3743e8a704",
 "a3a678007ed3ff04",
@@ -2000,9 +2002,7 @@
 "71c6a5b79e1038db",
 "a79d05614decefd8",
 "cd2401761a8c0dac",
-"c38790d9188c64d4",
-"11310057e063be11",
-"a502b4f5582f0ab8"
+"c38790d9188c64d4"
 ],
 "pending": [],
 "posted": [
@@ -2265,6 +2265,10 @@
 {
 "t": 1798358346.9356027,
 "text": "이스라엘군 공습으로 헤즈볼라 군사조직 고위 지휘관 사망 / 이스라엘군의 공습으로 헤즈볼라 군사조직 고위 지휘관 아부 이사가 사망했습니다. 이번 공습은 베이루트 인근 산악 지역인 마운트 레바논에서 발생했습니다. 헤즈볼라는 아부 이사의 장례식 행렬을 준비하기 위해 공항 외부에서 진행하던 연좌 농성을 중단했습니다."
+},
+{
+"t": 1798366744.4066622,
+"text": "삼성전자 DS부문, 협력사 해킹 여파로 임직원 개인정보 유출 발생 / 삼성전자 디바이스솔루션(DS) 부문 협력사의 해킹 여파로 임직원 개인정보가 유출되었습니다. 이번 사고로 임직원 이름 및 휴대전화 번호 145건을 비롯해 총 1천여 건의 정보가 탈취되었습니다. 개인정보보호위원회는 23일 조사에 착수하여 정확한 유출 경위와 규모를 확인하고 있습니다."
 }
 ]
 }
