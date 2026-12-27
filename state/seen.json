@@ -1,6 +1,9 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMidEFVX3lxTFA3OTNRWktlcThKUXU0Wk9FY3p1NUlUU0JtaFBXdEpKTThsMzRkdnhnU3UycVBvZ1pIbEhyUEFnTUZaYnVQNGFMeWxZdHUtV3NMUjBJUGZYM2Q0MmtrdXBLTHJRaGpqV1h6M2NtRElkRk03U2hU?oc=5",
+"https://news.google.com/rss/articles/CBMiakFVX3lxTFA0RFY3RlFzVHl0SjFZenFQbjZ2b1U0VHVRT3NzS2Jha2h0b2JfVzRqNl96Z3F0YkF0bWFFdDVhbUl6RkhwOEZKQWhpV3pqaVRCb1JwUVJMUWtFX05KYVpxcF9KcktwR3IyWkE?oc=5",
+"https://www.yna.co.kr/view/AKR20261228008700071",
 "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MUktyS0MtYWRKLWtUUHBBcVVlaEVHdnpHcFN0LW5CaFREUm1SbHl6a08xb3daMEs5LUVSX0VpbmV2WTZqX185eldBRkktbTYtR3JHQURB?oc=5",
 "https://www.yna.co.kr/view/AKR20261228008200071",
 "https://www.yna.co.kr/view/AKR20261228006800099",
@@ -997,12 +1000,12 @@
 "https://www.yna.co.kr/view/AKR20261223085900008",
 "https://www.yna.co.kr/view/AKR20261223086200008",
 "https://www.yna.co.kr/view/AKR20261223082700054",
-"https://www.yna.co.kr/view/AKR20261223085200002",
-"https://www.yna.co.kr/view/AKR20261223086100003",
-"https://www.yna.co.kr/view/AKR20261223075400005",
-"https://www.mk.co.kr/news/stock/12241120"
+"https://www.yna.co.kr/view/AKR20261223085200002"
 ],
 "seen_titles": [
+"65ccfe286f6827ce",
+"37849c3dfa514088",
+"75829c360d7614af",
 "1be0654fa7a244c0",
 "d94a28227a54da94",
 "6e13ade6965d6890",
@@ -1999,14 +2002,9 @@
 "b25abf3729c93bd6",
 "adb350d6d06fd316",
 "cdfbf12650ba2e1e",
-"9b37f61e090bb718",
-"34acb1b0cf8a1999",
-"64a16d9e21f97feb",
-"ac9f841aa46701f8"
+"9b37f61e090bb718"
 ],
-"pending": [
-"https://news.google.com/rss/articles/CBMidEFVX3lxTFA3OTNRWktlcThKUXU0Wk9FY3p1NUlUU0JtaFBXdEpKTThsMzRkdnhnU3UycVBvZ1pIbEhyUEFnTUZaYnVQNGFMeWxZdHUtV3NMUjBJUGZYM2Q0MmtrdXBLTHJRaGpqV1h6M2NtRElkRk03U2hU?oc=5"
-],
+"pending": [],
 "posted": [
 {
 "t": 1797952815.6844833,
@@ -2291,6 +2289,10 @@
 {
 "t": 1798408448.0306633,
 "text": "도널드 트럼프 미국 대통령이 대중 반도체 수출통제법 발효 허용과 거부권 불행사 입장을 밝혔습니다. / 도널드 트럼프 미국 대통령이 대중 반도체 수출통제법 발효는 허용하겠다는 뜻을 밝혔습니다. 해당 법안과 관련하여 거부권을 행사하지 않겠다는 입장을 표명했습니다."
+},
+{
+"t": 1798409048.3268104,
+"text": "도널드 트럼프 미국 대통령, 대중 반도체 수출통제법 서명 불참 및 발효 허용 / 도널드 트럼프 미국 대통령은 미 연방의회를 만장일치로 통과한 대중국 반도체 수출통제 강화법에 서명하지 않겠다고 밝혔습니다. 트럼프 대통령은 해당 법안이 불필요하며 중국과의 관계에 심각한 타격을 준다고 주장했습니다. 다만 트럼프 대통령은 법안이 진행되도록 허용하겠다고 밝혀 거부권을 행사하지 않을 것임을 시사했습니다."
 }
 ]
 }
