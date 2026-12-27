@@ -1,6 +1,9 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261227029200017",
+"https://news.google.com/rss/articles/CBMiVkFVX3lxTE15N0ZyeTFqTzVxUGF1bkYwSEFvclJzTHUwMldDTmFRa3hjMWlKaEFOQllSMUtMVmFhSjF0UF9TYVVTSS12bDlQVFRZaHJfN0NCQ2ZYS2d3?oc=5",
+"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BcWI4UGtmWVp4RjVxenV6SXBtcTBsOEl5VXlEcUdDcTM0VTlSWjgtZTBHa1g1QUw4UGZDeUN5MWdGbFVwUm9Sd0FIX3dQZTlTa0ZlS2RR?oc=5",
 "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsMmxLMTUzUDY3Y1pGdlVlb1BVYVlXMkhERWxsTDZCZm13TDMxbzVRcjd2UnNKY2hXTk1aekY2bmhBay1rRzZKVHRCb2NCYmRkRlkwZEV0S2FYT0E?oc=5",
 "https://news.google.com/rss/articles/CBMidkFVX3lxTE5la0dEMklPbjE1bEo3OFdDVDRTZ0NkS1VpbnIteV9TdXZOUjlWNE4ydUdVcXVaQzBBWEh5d093NzN6UWpPVkI4SGI4OXNDaXhJNnAyNXdsQUcwSThGTXlpV3FpdGZCV0VtWkpjVEphZlk2TE1oZEE?oc=5",
 "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVWhEZm53S0Q4M0hud1dMaF9ZeG9aLWtyYUROemFWSXBaVEMtcnR6cGJQRUI4dmZtb3c5SnhUTWFiZ3dtX3hDWTVORXcycHFfeGZQd3lkMkIxV1NJVl9lcWdyTlpEdGNVZzk3ZG5QRFhFc0loeC1YbVYtUjRqRXlqYlBFZkpnRjd4bDB3VzlVeDRNbVJEeTJ3b1JoeGt4cTZ0Q3ZSckFSOTBsMjhOQUNMOFd2UnpXWE9xVEJlMjBSVUZFU3VONHNEc21PUXZ6Z1NpWmIyVURJc1ZZZjEwREJEeA?oc=5",
@@ -997,12 +1000,12 @@
 "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2h5UVVDX01vN1pSTkNXSy1iUS1KXzFBRFZlZVFQUW9LOUFCZXFyN0ZWelZ5TTFDUXNZSHlhYVdjNWpJbGI2dWNaLXlpMFh0OEZCaWtZTDgxdWdxa0szNURQVmNfbzNlNjk5VFRQZW5PQkdtVVFTa1ZGWHNiRWtTa3dTR2pycXZzZUdPeA?oc=5",
 "https://www.yna.co.kr/view/AKR20261223024400017",
 "https://www.yna.co.kr/view/AKR20261223022900009",
-"https://news.google.com/rss/articles/CBMirwFBVV95cUxPN1VweUx3bUxyV1RlMGU4dlJ6bkVsSWlBTHQ0ajY1VDNOWXNXc0dGSldTZjBSVzdwb3kzd1I2dmtBci1uNUExZTFXcW1VQ1l3WDBhNlJfM05uaVRnc3RXZElpc0o4bTFrU1RRYXp4NkQ1cVYxQkZVbmpXN0wwbVhrcWZrRmhiamhlMVpmRHFNUnBFcmVuLW05eDg0VjR1YlBHSEFNVl9fa1lBaEEydzVR?oc=5",
-"https://www.yna.co.kr/view/AKR20261223006851072",
-"https://www.yna.co.kr/view/AKR20261223023900017",
-"https://www.mk.co.kr/news/stock/12240923"
+"https://news.google.com/rss/articles/CBMirwFBVV95cUxPN1VweUx3bUxyV1RlMGU4dlJ6bkVsSWlBTHQ0ajY1VDNOWXNXc0dGSldTZjBSVzdwb3kzd1I2dmtBci1uNUExZTFXcW1VQ1l3WDBhNlJfM05uaVRnc3RXZElpc0o4bTFrU1RRYXp4NkQ1cVYxQkZVbmpXN0wwbVhrcWZrRmhiamhlMVpmRHFNUnBFcmVuLW05eDg0VjR1YlBHSEFNVl9fa1lBaEEydzVR?oc=5"
 ],
 "seen_titles": [
+"a54a9c56327434a6",
+"7dbc9f36ec2af594",
+"95da35e98d1af24d",
 "ddc697bb21e6f051",
 "456e1283952a4467",
 "a6b251dbd26acdda",
@@ -1999,10 +2002,7 @@
 "fce36db60d27770a",
 "4f2158fa24538034",
 "567d293b00a402cc",
-"d800dcfccc756f37",
-"b354191cb8c7b208",
-"540f5cfa2feda08c",
-"80bd97c8d6a5bef7"
+"d800dcfccc756f37"
 ],
 "pending": [],
 "posted": [
@@ -2257,6 +2257,10 @@
 {
 "t": 1798328347.6386604,
 "text": "SK하이닉스, 7세대 HBM4E 개발 완료 및 양산 개시 / SK하이닉스는 7세대 고대역폭메모리인 HBM4E 제품 개발을 완료하고 양산을 시작한다고 27일 밝혔습니다. 이번에 양산하는 제품은 핀당 16Gbps 이상의 데이터 처리 속도를 구현하고 전력 효율을 20% 이상 개선했습니다. 김주선 SK하이닉스 AI 인프라 총괄 사장은 이번 조기 양산을 통해 다수의 글로벌 고객사에 대량으로 제공하고 고객별 시스템에 최적화하는"
+},
+{
+"t": 1798344849.346431,
+"text": "네이버클라우드 공공 클라우드 해킹으로 고객사 200여 곳 영향 / 네이버클라우드의 공공기관용 클라우드 서비스 침해사고로 고객사 200여 곳이 영향을 받았습니다. 해당 고객사의 관리 계정에서 이메일 주소와 전화번호 일부가 유출된 것으로 확인되었습니다. 네이버클라우드는 성명불상의 외부 공격자를 상대로 형사고소를 추진하고 보안 조치를 확대했습니다."
 }
 ]
 }
