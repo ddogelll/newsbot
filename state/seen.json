@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261227063200108",
 "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUlRvSTZkbXFJdlBuTVlsMmhGRFpDXzRhbTZvZFp5TDd5d29zM0NHOTdTWWpHOURtakJMdEI4N2MyZHBzallSLXlVRGRXZWVMb3F0XzlfcHYzbnJKdkZnQUljeVBfb3hHZWJVWlNfbUdldFBIbE50eWJpb3RvQ3JMRVpaTklzNkMzN2hVZHE4b3FBYkZHUjZYTFN3a3ZfdUYySkpvMV9DXzNvZw?oc=5",
 "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFeUhGY2NkeGx3V3ZxMzFLMkdqSmpIZTRGRVMxM2J2d0N6bURISHg0bWJXeDNNbC1Fam1jOHo4S3ZxUlNYamdYSWx1X18wOElUVV9qa1FBbV9lVi1mbUozbGxCdGQ?oc=5",
 "https://www.yna.co.kr/view/AKR20261227055951083",
@@ -999,10 +1000,10 @@
 "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhvNXZfVl9jVnV5TURPaTNCY3JzV2hObkZwTjJqeTdUYXFneklPbGROS0NDT2VjVkwyU1E1UGt6cTZSZlpja291QXFDSFJHTXZKcDRER3BNZnpJdVNYRWxJTmg0amYxTUJJOVBDZjZZTUpRZnB2MlUwQi1aWXl6cVQ2MFkwRVowRHZCVi1ENkJueE5RLVFxR2hhU0FtNUJZSXo0Q0pjeTNrV29xOGVpWENIcV9oTFE?oc=5",
 "https://www.yna.co.kr/view/AKR20261223053000001",
 "https://www.yna.co.kr/view/AKR20261223052500063",
-"https://www.yna.co.kr/view/AKR20261223051100001",
-"https://www.yna.co.kr/view/AKR20261223052000001"
+"https://www.yna.co.kr/view/AKR20261223051100001"
 ],
 "seen_titles": [
+"fe303398888a70ae",
 "0eecf46d9680662c",
 "7b96df030891aee0",
 "aaa31e2babe5e0b7",
@@ -2001,8 +2002,7 @@
 "9ed9dd9a4e374ebb",
 "f26832de3e195ed2",
 "71d3284a70648aeb",
-"07da5f79b00b7d8a",
-"b1123cc122e5e4fa"
+"07da5f79b00b7d8a"
 ],
 "pending": [],
 "posted": [
@@ -2273,6 +2273,10 @@
 {
 "t": 1798370322.572932,
 "text": "러시아·우크라이나 성탄 휴전 종료 후 공방 재개 / 러시아와 우크라이나의 첫 성탄 휴전이 끝난 후 양측의 공방이 다시 불붙었습니다. 볼로디미르 젤렌스키 우크라이나 대통령은 러시아가 연말 대규모 공격을 준비하고 있다고 경고했습니다. 우크라이나군 총참모부는 러시아군이 휴전 기간 7천383차례 휴전을 위반했다고 밝혔습니다. 러시아 국방부는 우크라이나군이 모두 5천924차례 휴전을 위반했다고 주장했습니다."
+},
+{
+"t": 1798378745.1782968,
+"text": "우크라이나, 자국산 미사일만으로 러시아 본토 군수공장 첫 타격 / 우크라이나가 자국산 미사일만으로 처음 러시아 본토의 군수공장을 타격했다고 볼로디미르 젤렌스키 대통령이 밝혔습니다. 이번 공격의 표적은 러시아 브랸스크주의 엘렉트로데탈 공장이며 이스칸데르와 킨잘 미사일의 핵심 부품을 생산하는 곳입니다. 러시아 측은 카라체프가 미사일 공격을 받아 남성 3명이 다치고 주택 15채와 학교 2곳, 유치원 2곳 등이 일부 파손됐다고 "
 }
 ]
 }
