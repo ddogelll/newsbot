@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261228006600071",
 "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrSUx4VXpNTVg5UG9FQk1HVHEySFVxRlUwZmRSYm1hT3E0cVJoWnpVMnV0cTBEQzVWQmtwckZtM2V1d3lfcE10UUt2NGcwejZSU3RVaFZJVE1BNFpZV1F6RTNLLU9INFA2X290bUNOTFhILWhlem9GTkNzVdIBgAFBVV95cUxNNWhsZktlR0hNT3dXLXpNS0EwMFNTemtTamxqWVVBZnVZZFdQbDREbHJoa29RTFd4ZnBBY0hNRnhUMUhWZ3phbmZlTWRyVk9Rc1JlbUFsdm8xQkJZalNvN09mWmg1Ymc4TjJNeGpVZEJ2TGQxdk9henZrUFR3NEl2Yw?oc=5",
 "https://www.mk.co.kr/news/stock/12243821",
 "https://www.mk.co.kr/news/stock/12243822",
@@ -999,10 +1000,10 @@
 "https://www.yna.co.kr/view/AKR20261223081000063",
 "https://www.yna.co.kr/view/AKR20261223080900030",
 "https://www.yna.co.kr/view/AKR20261223079800008",
-"https://www.yna.co.kr/view/AKR20261223075700053",
-"https://news.google.com/rss/articles/CBMihgFBVV95cUxOTzZJODNUYVJ1ZkFNMkJBMzNpamUycFJESFd3S083S3djc1ZxQy1CVVpqaHBNYjhIanNKTjlwRmpCNzBwR3hDcEZTcndDell5bDVwdkFXalVscGg5NndSMWJjNTRyMEdvZlhmcGFqdlozVjJiZHp1NTZqUENwdU1LLVF5RjBpUQ?oc=5"
+"https://www.yna.co.kr/view/AKR20261223075700053"
 ],
 "seen_titles": [
+"945398d4e5ed41e2",
 "75269ac4afc31f97",
 "58fd02547e46e557",
 "4700af637436027e",
@@ -2001,8 +2002,7 @@
 "3cd2986f84d6ef57",
 "bb6749e9fd72e84b",
 "a0b85fe7fe7fbfed",
-"f678e4a8061a21ee",
-"a3981059c2d8915a"
+"f678e4a8061a21ee"
 ],
 "pending": [],
 "posted": [
@@ -2281,6 +2281,10 @@
 {
 "t": 1798402746.5275774,
 "text": "예멘 후티 반군, 사우디 리야드 발전소 및 제다 송전시설 공격 / 예멘의 친이란 후티 반군은 사우디아라비아 수도 리야드의 발전소를 공격했다고 밝혔습니다. 후티 반군은 홍해 연안 도시 제다의 송전 시설도 공격했다고 말했습니다. 사우디 주도 연합군은 후티 반군이 제다의 전력 변압기를 공격했다고 밝혔습니다."
+},
+{
+"t": 1798406948.2141275,
+"text": "미국 부통령과 재무장관, 이란에 직접 협상 제안 서한 전달 / 미국의 JD 밴스 부통령과 스콧 베선트 재무장관이 이달 초 이란에 군사적 긴장 고조를 막기 위한 직접 협상을 제안하는 서한을 보냈습니다. 이들은 중재자를 거치지 않고 수일 내 직접 접촉이 이뤄져야 한다고 촉구했습니다. 이란 측은 미국의 직접 대화 요청에 아직 답변하지 않고 무응답으로 일관했습니다."
 }
 ]
 }
