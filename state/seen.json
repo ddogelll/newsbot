@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
 "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03OHlKdjBrcjNxaDZwS3NiLXhBcDlidkktdjhSYXRPUEdyN3RXcWJhVTBFREFjQzlZSWw4NVl2UmhJN2RKeE9ESFVoV2p0OHFYTXc1THpFZw?oc=5",
 "https://www.yna.co.kr/view/AKR20261228083200083",
 "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTXRsU0l6Ulp5djZKdEliZmpaRWljZ0ZwVUVtRjNxXzFxTThLeW83YTJ5akhxZzJUSXlydmp5bzMzeEMzT3UzX3RGN1NqRkt5cnY0WHpGLU9ieVBtQkNrMzJZU1JEZ1JFSExqTDVkMVlxQURnZ015d05GTzdVR25YNWtMZFBXX3AtcjNLSWVxaXdjREt0YkI5ZWJHSGU3OXlIcDh4akRjN3VIQk9rUzhEUGM0RHdJQUxRN3JvLUo1eU9QOWZNcjBzbXhwQW1Ud2lKOU9mMG5wVWs5X3JFbXfSAd4BQVVfeXFMT010bFNJelJaeXY2SnRJYmZqWkVpY2dGcFVFbUYzcV8xcU04S3lvN2EyeWpIcWcyVEl5cnZqeW8zM3hDM091M190RjdTakZLeXJ2NFh6Ri1PYnlQbUJDazMyWVNSRGdSRUhMakw1ZDFZcUFEZ2dNeXdORk83VUduWDVrTGRQV19wLXIzS0llcWl3Y0RLdGJCOWViR0hlNzl5SHA4eGpEYzd1SEJPa1M4RFBjNER3SUFMUTdyby1KNXlPUDlmTXIwc214cEFtVHdpSjlPZjBucFVrOV9yRW13?oc=5",
@@ -999,10 +1000,10 @@
 "https://www.yna.co.kr/view/AKR20261223169700003",
 "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRlI2Z2V1QUR3M2JRczJZbEp6Zk1PZzZpWExlYUdVQXZPZmN3VC1fNThkWGs4aUlRZXB3NER5ejhYSURkaWRiTzNSREhBR3R5YlMzUUJqNzlqYmhsVHB6aHV1ZTFoeHlJUWFrSlA3NkJRdHc4UndKdWlSMk5NU2JWcUVoLXBkMlZIS3NwcnAzS0pDRU0welRrQ3BFMUZqUy13U1Z1QTRUTW5YdkZ6NGJCN2NGeklnRjJuOWdTTm1kM1k1dXp1OW5XeGI0cF8wZWk5N2tSRzNvWl94ejVRSHZXVXRfU2YyeUtiUWhLYUNCY1QzQQ?oc=5",
 "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTnJXZXFlY2MwZnY3VjM0ZTlramREOE5YcnhIQ2IyLTBqWHloS01Ca0YxR0hkRk5wUnRwQTlOMFE5M0FhQll5elMzYlZCOTRqa1lLbnJ1Qi0tZFBZZFk3THNQdFlERnhaV1V3WGpieHpIcDd5cGkzUG5KWjV0VW1qS05mVU9xa1dMcUpRVFM3WnZnRXpYSG80MU55azJXZEZ2Sk1zelFMMUF2d2c?oc=5",
-"https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeGNSaFB3VjVjb3hhb0VxV0hfUkh6T0xlWFF1blNWdHoySFZFaEh6Rl9FdnZDTGtPdFdDaVhNRmdWclI1TldLbGllVG5zX0tZbzkzMkxuMi1jY0d6VlZ1eGh0U1U0WGdibDYyMU5rekwwRFZVQURjTF9KQjU0enAzUGFZRjNaR0ZMX2RudFJtTTRfbjhIQ1JCZnBxeXdPVkNMaE5HNHRTeGJmdzZiLXBrVGhyWno0NFJtT0c5aHh3V091ZmNrdmcxZWR1YWJPb1NHVjdLTVJzTDNYQkFmSnc?oc=5"
+"https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html"
 ],
 "seen_titles": [
+"0384d2ff0ee9ccdd",
 "db3233078fe4507d",
 "8a1dd78220ec6290",
 "8db5f6b7ded10a0e",
@@ -2001,8 +2002,7 @@
 "a6d4b9d6f5e89e55",
 "e39941b262062bce",
 "3fee952e75c5d959",
-"a4d3c0c7afd09f70",
-"ced23dfd80524eae"
+"a4d3c0c7afd09f70"
 ],
 "pending": [],
 "posted": [
@@ -2301,6 +2301,10 @@
 {
 "t": 1798419844.2612524,
 "text": "도널드 트럼프 미국 대통령, 대중국 반도체 수출통제법 서명 거부 및 자동 발효 방침 밝혀 / 도널드 트럼프 미국 대통령이 연방 상·하원을 만장일치로 통과한 칩통제법에 서명하지 않겠다는 입장을 밝혔습니다. 서명은 하지 않되 거부권도 행사하지 않음으로써 해당 법안이 자동 발효되도록 두겠다는 방침입니다. 트럼프 대통령은 칩통제법이 국가안보에 해로우며 3차 세계대전과 중국의 대만 공격을 초래할 수 있다는 입장을 표명했습니다."
+},
+{
+"t": 1798430951.2448442,
+"text": "싱가포르 검찰, 1억 6,200만 달러 규모 엔비디아 서버 이전 공모 혐의로 메가스피드 기소 / 싱가포르 검찰이 1억 6,200만 달러 규모의 범죄 수익에 연루된 엔비디아 서버 이전 공모 혐의로 메가스피드를 기소했습니다. 메가스피드는 1억 6,184만 달러 상당의 서버 576대 이전을 공모한 혐의로 두 건의 기소를 당했습니다. 메가스피드는 이전 의혹을 부인하며 자신들을 대변해 행동할 권한을 부여한 적이 없다고 밝혔습니다."
 }
 ]
 }
