@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcUcycXdsd1cydWd1M1lKTElNUHV6QlZaeEZ6bjVrdDY1MmNLU3dMS2pCZ3JtMFBFWlQwREhocEFoV0tzMllHOFJHNkJNN0lfS3NHdThzXzYwc2I5OUV4Yl9UdTZfa3RER0dUTmptdHBuWmtuXzhQdnRTaE5rVkRWZ1hLbWotOHp1TnIzQzVJV3ZxSWNCWndsMmVyYW9EYjhhYWI5VUpEaGU3VEFncHlldU5qYXI0MWFsMTdJ?oc=5",
+"https://news.google.com/rss/articles/CBMihgFBVV95cUxOWWlrU2F0bG9mT2pFVGprb19SbFFNLUpoejVlNVlKdXNlbzRIQjEydU55OTV0M25RTExFT0c4cjUzSEtBMU15N1M5LXcwbmRVZllRa2djRTRUb3Z0VW13WDJpb3lINmF4LUxnUlNZcFlBZmNzZmRtUU0xSU43dlBPMHRIMm1xdw?oc=5",
 "https://www.yna.co.kr/view/AKR20261229005651085",
 "https://www.yna.co.kr/view/AKR20261229024200009",
 "https://www.yna.co.kr/view/AKR20261228150100030",
@@ -998,11 +1000,11 @@
 "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GWmRSTl82Wl9JSHdMUDY5dzVOYkJSTlRiZmtRUncyLUozSGROT3ZYYnVMbkxHLTNGbUpsekFndHdYT1d3Nm9yNU9KUTlPTzRRdTVRcQ?oc=5",
 "https://www.yna.co.kr/view/AKR20261224142400008",
 "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13aTVLV1pLX2ZfQ0RqTHM5TnhlcG54OWZRYktpc1ZZeHdkLS1RTnNHcGw0em9QREJGYWN2UE9jdExmdzZnVjUwMC1sZjEyVWxUV3RFcE9oajQ3Yk1YMnFRcA?oc=5",
-"https://www.yna.co.kr/view/AKR20261224139400008",
-"https://www.yna.co.kr/view/AKR20261224139600008",
-"https://www.yna.co.kr/view/AKR20261224139500008"
+"https://www.yna.co.kr/view/AKR20261224139400008"
 ],
 "seen_titles": [
+"da1fcac2f6c4d936",
+"b1889ebff0700bbb",
 "e76a145f065aadff",
 "9713263f23017a1d",
 "feea00b1d185d331",
@@ -2000,9 +2002,7 @@
 "b543a55618e969cc",
 "1f469054bb513e5e",
 "06a76c6ddde13156",
-"cd3981ec48974dfe",
-"15c77dbeb27414d6",
-"175107df47007737"
+"cd3981ec48974dfe"
 ],
 "pending": [],
 "posted": [
