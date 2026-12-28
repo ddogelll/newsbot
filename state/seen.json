@@ -1,6 +1,9 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261228100500002",
+"https://www.yna.co.kr/view/AKR20261228097300017",
+"https://www.yna.co.kr/view/AKR20261228100700530",
 "https://www.yna.co.kr/view/AKR20261228094200017",
 "https://www.yna.co.kr/view/AKR20261228098100009",
 "https://www.yna.co.kr/view/AKR20261228095000004",
@@ -997,12 +1000,12 @@
 "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOdnV5cWpHN3BQc2dKUUVNOVJ5RDl5Vl9LdnNNcU4wTzhMR2tQbEx1dzVWZEo4M3dWZF9NWk1xNVQtOC1BelZmM0YyLVpLUUJZd1Q0ajVvRXEwWEJDN2U4bWp3TUhQcGNmcWF0SWFaTEVmVG44U3JNcGVuWEVyOWpyUWpCTGRuMExZZDNRUWZXVFZVSjZTSW1keFV5M3N1czNJUGtaWndwcW00bmJWTGViMFlYQkxwdzdGLU9oSzNqSFlMQzlJRTBaeGgxLXpTd1NrNzFHaHp3MndUVmpwMWVISmkyZEtjbnhnUFk1c2lsT090MkpvRjJGX2NHNFJlZE1jNXAwSDRwQ3l1dFozZUN4XzdNbzIwVERQWFdTZk1qWGpFVV81Umxqa2Nvcw?oc=5",
 "https://www.yna.co.kr/view/AKR20261223173300002",
 "https://www.yna.co.kr/view/AKR20261223171400009",
-"https://news.google.com/rss/articles/CBMipAFBVV95cUxOeTIyN2YzVklEYVE3enRyY3RCNklvcVdOaWxZcVNzSkVNMWVYXzktVGIwXzg1cXVRNnk3Wk4yX3BsYzFPN3M2RTJheDFHQUNJV2hxOHViU3RlSFNISFcxc3JmdmhibzVOdXI0azhLUFlMbF9ZWlg4cWRMd2Z4T0dSb3N3THlwRXpINlFQVExoWndJM2cxRml5THJvMDk5TmpJdkpzVQ?oc=5",
-"https://www.yna.co.kr/view/AKR20261223171500083",
-"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzNm4tSG1XbzZKOVFudF9jbzRuNHdpTmlxUUtiVTMzWm1OQk5rY3ByTlFCOTNzM2RCeGhwelFhMU1wa3F2TDN0X1hQc2dsc1NrTFZicUJsWQ?oc=5",
-"https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+"https://news.google.com/rss/articles/CBMipAFBVV95cUxOeTIyN2YzVklEYVE3enRyY3RCNklvcVdOaWxZcVNzSkVNMWVYXzktVGIwXzg1cXVRNnk3Wk4yX3BsYzFPN3M2RTJheDFHQUNJV2hxOHViU3RlSFNISFcxc3JmdmhibzVOdXI0azhLUFlMbF9ZWlg4cWRMd2Z4T0dSb3N3THlwRXpINlFQVExoWndJM2cxRml5THJvMDk5TmpJdkpzVQ?oc=5"
 ],
 "seen_titles": [
+"7df03436a03e1378",
+"2e3bdaf017f7eb80",
+"dbd2e7a57299812e",
 "e9d174f8abc1d400",
 "acdd1f354924f750",
 "4f14b18da7d6f3b5",
@@ -1999,10 +2002,7 @@
 "3fa36491e2f79aeb",
 "1c3005809756f04a",
 "5c2b515e6fbccd8c",
-"2400d441b979789e",
-"a78bbe4de21954de",
-"7c88146e40b68d0e",
-"ada70b24b1890601"
+"2400d441b979789e"
 ],
 "pending": [],
 "posted": [
@@ -2309,6 +2309,10 @@
 {
 "t": 1798431548.953204,
 "text": "중국, AI 종합법 제정 착수 및 등급별 관리 체계 구축 / 중국이 인공지능 산업 발전 촉진과 안전 위험 관리를 위한 AI 종합법 제정에 본격적으로 나섰습니다. 중화인민공화국 AI법 초안이 제14기 전국인민대표대회 상무위원회 제26차 회의에 상정되어 첫 심의에 들어갔습니다. 총 6장 81개 조항으로 구성된 초안은 AI 발전과 거버넌스, 국제협력 등을 규정하고 법적 책임을 명시했습니다."
+},
+{
+"t": 1798435762.5058334,
+"text": "외환당국과 국민연금 650억달러 외환 스와프 거래 1년 연장 합의 / 외환당국은 국민연금공단과 650억달러 한도의 외환 스와프 거래를 1년 연장하기로 합의했습니다. 이번 연장으로 올해 연말까지였던 스와프 약정은 내년 말까지 유지됩니다. 외환당국은 이번 거래가 변동성 확대 시 외환시장 안정과 국민연금의 환위험 관리에 도움이 될 것으로 기대하고 있습니다."
 }
 ]
 }
