@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261228128300002",
 "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvcURDNW9BMGt2ZEE5NDliYnZkQTV5VHg2ajE5Z2VLd1VMN0Utd05FWWtNV1dlQzVHLVdSb1ZTbmprUHdNall2dGpPTWlVdDRnMHfSAVNBVV95cUxNemRWa1VqamJiVzlvSnFTRjJVLVlvTzMyQ0ROeWctaEV3b0daRzRoUF9wS1Bqa1VLa2xBM19BNklqWWU1a0VBRXBrZ21nVERvdzVBdw?oc=5",
 "https://www.yna.co.kr/view/AKR20261228119651008",
 "https://www.yna.co.kr/view/AKR20261228130400008",
@@ -999,10 +1000,10 @@
 "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
 "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDhWU0NoVUtRLWxOT3JZalJPT3dlcl90ZnpxVEkzck55dHhpczRPNllvMk95Qngwb2hIelF0LVpxeGQyU09DMnMyMDZlQlNSaHo1YzM0RVItRlVaeXhaMXUwMWx3TTZubkhjZ3N2cEFtQmZMNHBtbXluMDhlem82bU1rcUR1RXBOS3duLWJKbVdRZTJPdUl4WDN4R2I4MU9qZjdRdks0R2hLY1p5MTBMSnNR?oc=5",
 "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XTWZsRXpiLTJDemVlMnlPZmw5SElzYWJuZEpSd2RqaWRmeWgzWmFjdG5mVUtiR3UwaFJRN0hIb0VCWm85WXZpTzhnVWZXbVVOYVRUcmJ5dW5VTnBPTnVMWjlTdEo1OV8tWW11bw?oc=5",
-"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGYXZFRnFTMTdxakExaTV1TzlVbDRCQ2lBQkV4VXo4UjZGcjVBQm5SYm0xZV9zRkx2YkdLVjloYzVGd0Y3WEU2d1RxUzNacEl2SkZkOA?oc=5",
-"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRm9MWkQ2Yk5ablRrRWhQdlVYU3pWTDZ6SGtOeGdaR3oxWldreDRuNVpQUFRCd2dNZFZRNVdDaWZsUmJXbmZXX1ZkVS00OU9peDMzRzEtVmNEMFpxSlRiUVFnZ29EQ09VVXZsSHNUcmpnTWVFYzF4d3BoaWNTWUhBazh5eE1QbXRUUF9xdTZRRGUxM09oUVVGNXFJekxsYURGbkJtU2lIQ1dUSVpOR19oRUw4T2IzcjAzV2dTdXNNdC0tS1JGZG9ybmFmYl8zZ1dZRmY0MnJjMkIyQQ?oc=5"
+"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGYXZFRnFTMTdxakExaTV1TzlVbDRCQ2lBQkV4VXo4UjZGcjVBQm5SYm0xZV9zRkx2YkdLVjloYzVGd0Y3WEU2d1RxUzNacEl2SkZkOA?oc=5"
 ],
 "seen_titles": [
+"9a97735a60ac22e7",
 "0cc55d9227356c44",
 "a9cb39488c39fc24",
 "b334388ca50f105d",
@@ -2001,10 +2002,11 @@
 "052eec0c5af05e2c",
 "3a6e93488966b0c9",
 "db4847b3ccc52131",
-"cb92f28878ea13d4",
-"0f809109c2be65e3"
+"cb92f28878ea13d4"
 ],
-"pending": [],
+"pending": [
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGbndhNWJ2ajRaLTdLNWQ0V3RHYmxwMUp0dmszNWFMYjUwVHVNak9IcFpuZnRoOU5PWmxybTc3RFRjM1M0V19ta3k3WmZybnpvdjdBbWxXd2k2Z9IBX0FVX3lxTE1URGhzbjhuZEQtSGdBMzVkX29paVdudHRuSmR0TEhPQTRVNzh5S2MxN193ZjRjcU9pQWRQUGItbm52emswUDNocmpIQWxsWFlXcDY4YnVBd1dzMl8xR3B3?oc=5"
+],
 "posted": [
 {
 "t": 1797952815.6844833,
