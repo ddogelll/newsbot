@@ -1,6 +1,11 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261228144600073",
+"https://www.yna.co.kr/view/AKR20261228127252009",
+"https://www.yna.co.kr/view/AKR20261228105551056",
+"https://www.mk.co.kr/news/stock/12244432",
+"https://www.mk.co.kr/news/stock/12244434",
 "https://www.mk.co.kr/news/economy/12244409",
 "https://www.yna.co.kr/view/AKR20261228142900083",
 "https://www.mk.co.kr/news/stock/12244385",
@@ -995,14 +1000,14 @@
 "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
 "https://www.yna.co.kr/view/AKR20261224002800071",
 "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-"https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcmllLVdvbUVyQW92cGVfVjllRl9OVkM1QkdRRVUyaEloVV96MjVKNG9FODNUOExmQW9JLVllbExFRFBROURBTkV1VU11czVqQUo4dEc3SEhaWFltUmd1VEZiTzd3MGFNYWkycGlsLXg4bWZTU2J6SXAtSVVMN0FsMmoxOXNROHdyUFZGekZZeDZYVG9ZMmNVazVVNGNELURXdlRqc1gxLU9ibWxwcXZ0RTZrWXFtSTFzT1ZMNmRkaFhoU2tIZWRiazJveElCT1Y3U1MtdWtPN2Eyc3hmaEJQaUlGYW1YUFYxTWt6dEJtRQ?oc=5",
-"https://news.google.com/rss/articles/CBMieEFVX3lxTE9MM2xnd2FnN2JpNnQySF9uRzhzcjJYTjJ2S29FOU9RdjgyMkZDdGg4bVN1dzZFcGM2MnQ2aGRUQ3pUVFoyb1ZNUjdibHByUlgyUGY1MEN2cTZWc1d0THB0TS16OEg1MEVrbTIySXhFU0hDXzNOZWh5bw?oc=5",
-"https://www.yna.co.kr/view/AKR20261224002600079",
-"https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-"https://www.yna.co.kr/view/AKR20261224001900071",
-"https://news.google.com/rss/articles/CBMipwFBVV95cUxQSHlOM1J4UVBKRFMyUlpRbjJRVl9kSnc3bnc0SnZFYWtsQ2NBVGpVWnI1TGdVSFZsZzlhYklpWGFGV1N4NDI3OS1HNld2bmRiQzdfcmM0djVuaWhPeWxfdlVWcDhwUzlsRFlKRHBMakgyMkZ6OVFlLTgwTEdIazJfdkFBTnY0YXY3U2ZKN0l1Tm5sVTZXUS1Od2xkZDBKLXhvZ2JwY3FYNA?oc=5"
+"https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcmllLVdvbUVyQW92cGVfVjllRl9OVkM1QkdRRVUyaEloVV96MjVKNG9FODNUOExmQW9JLVllbExFRFBROURBTkV1VU11czVqQUo4dEc3SEhaWFltUmd1VEZiTzd3MGFNYWkycGlsLXg4bWZTU2J6SXAtSVVMN0FsMmoxOXNROHdyUFZGekZZeDZYVG9ZMmNVazVVNGNELURXdlRqc1gxLU9ibWxwcXZ0RTZrWXFtSTFzT1ZMNmRkaFhoU2tIZWRiazJveElCT1Y3U1MtdWtPN2Eyc3hmaEJQaUlGYW1YUFYxTWt6dEJtRQ?oc=5"
 ],
 "seen_titles": [
+"437e407b63a1a029",
+"60a27df3608c6f4b",
+"2caa572d73dd844e",
+"091d378d4dd2be6f",
+"a16903fffe428675",
 "2934f55ba82edf01",
 "cbe3c36b25cefd0e",
 "09df946955e29dcc",
@@ -1997,12 +2002,7 @@
 "c294579e1559c121",
 "a2c9ebac37af2b19",
 "1a8f15f6df0a5a3f",
-"96e4533b974a81dd",
-"162cf8bb1e0afaab",
-"cd0b110c6624968f",
-"9aaac37532620db1",
-"234b68a061f606c6",
-"efc4f5403be101dd"
+"96e4533b974a81dd"
 ],
 "pending": [],
 "posted": [
@@ -2333,6 +2333,10 @@
 {
 "t": 1798445643.2132795,
 "text": "미국 국방장관, 쿠바 공습 F-35 투입 및 추가 보복 시 압도적 무력 대응 경고 / 원·달러 환율이 미국의 쿠바 공습 소식에 1340원 선을 넘었습니다. 피트 헤그세스 미국 국방장관은 쿠바 공습에 F-35 전투기가 투입되었다고 밝혔습니다. 헤그세스 장관은 쿠바가 보복할 경우 압도적인 무력으로 대응하겠다고 경고했습니다."
+},
+{
+"t": 1798447746.1795483,
+"text": "미국의 쿠바 공습 영향으로 엔/달러 환율 162엔 후반대 기록 / 엔/달러 환율이 미국의 쿠바 공습 소식이 전해지면서 5개월 만에 가장 높은 수준으로 상승했습니다. 장이 마감되는 오후 5시 기준 엔/달러 환율은 달러당 162.68~162.69엔을 기록했습니다. 도널드 트럼프 대통령은 쿠바의 공격용 드론과 미사일 프로그램을 제거하기 위해 미군이 쿠바에 대한 정밀 타격을 단행했다고 밝혔습니다."
 }
 ]
 }
