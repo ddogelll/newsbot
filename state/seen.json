@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261228173800087",
+"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPTzB1MDlQTTNwZDBvMml5X2JKY3NuQWNjZ2FqTzRSNlF0Snd1YUw4VENjX1BsWll4aTJod2FPZkV6c1lUMk9xX2NFSlhBY3Y3NXFTOTcwX3M2VkNDUkUxStIBeEFVX3lxTFBBdHlHSXVXZzVNam9kaDJicFVVX19oZEZhSHpnX0tNZXdXczZUV0NGeWo1NHM0cFJxMGJQQnlPYnlpLV9vV1VhdDYxanhFbUtNMFlOTHZsMWNKNXpMX0c4aGV4b1ppVVlETXRiXzJ0ZmQzMGZTajE2bA?oc=5",
 "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZmpWY2RZVEpCeDlITXFOYWdMM3NEMjVYcXdOWWJwUVhfWS1jeXN2TDdZanVtWS1YQUhJQzA3RGtDQTRkWENHYVgtdW42a3NBRGliOEkyU3BsTjc4b2IyX0cyQmJaRmRUcjN1TWI5Nk5YNmIxWFFCWmhlUWFEUGNvcU5aUEw1SzZMYy12Y0FDd3A0UlhxYy1xZFppZk1hNzVRcjZCWGljVTFCVV9QWHVqeV9ubWFBMlhfUDdjNUkxMVd5eUxyc1JJYktGdkZYYUtMb29QMnVjUlBBazIyYmdHcnVtdEE2OEEtZ2JwaGxMbUNzZ0g2WGVwako2dXU?oc=5",
 "https://www.yna.co.kr/view/AKR20261228173400071",
 "https://www.yna.co.kr/view/AKR20261228173600072",
@@ -998,11 +1000,11 @@
 "https://www.yna.co.kr/view/AKR20261224031200017",
 "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGczVnVxLWxKQ1VYN0pzWVFsaGRleUNJajRETmI0SDRiYzRsVXYtc01MRk1QWEkyd3ZkcTJ1enpOYnVkUl9nRXVvLWlaUmdSZVFNSGQ3ZmRQZjdIanBOaTBiV2x4NzlJVFVtclpBTDdJcXNYdUJxTndyN1FvdXVJSA?oc=5",
 "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGItelNfcTNrYXpXY01tcHlGYmZaVW4zMWpRV1lQdk5QRVdhVFBEQy13RDUzRHlwZTVRVzB4SVBIMXBpU2hhTWtCYUhqX1NlaHRhT2xVaVFlbkpSdFozNTVVZEQwSnZuTGJEaDNhOFF3VTNNWkxDV2xvZnNfQlR6UVQ0a3ZKbGRubktXSzhGdnBwV3VDMnJaN0k3XzhNcUZ2V1ZtSkxUallYdUFDQTFFYw?oc=5",
-"https://www.yna.co.kr/view/AKR20261224029200004",
-"https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-"https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWxPNVRSeWRYVUo4c3VwVzQ0TTBacG9MRHR1WFdDakllNERiWWxaczFvZW1jRDlQS1ZUTHJrNWFvMXExYXR3elVzOGFQZS0tQkl2VzZKd01SbGRMcWs3bWpCeWt0XzlteHg1QzY0cnk0a0JheXYtekM4V0JSaWpMc081bnhxaTdSeHBJMHE4UWFDVXhqMHV3?oc=5"
+"https://www.yna.co.kr/view/AKR20261224029200004"
 ],
 "seen_titles": [
+"f858accb3845295f",
+"eb31d7fa632ff8a6",
 "f6593308398fe344",
 "704bd0e7dc20592d",
 "8134824b85bc6d0e",
@@ -2000,9 +2002,7 @@
 "af678ba92ab83780",
 "1176b515a3cfa83a",
 "9d4eaa5665349f16",
-"0657c87081a964df",
-"db5cde15101b90fa",
-"af2f7bd8a1a72e99"
+"0657c87081a964df"
 ],
 "pending": [],
 "posted": [
@@ -2345,6 +2345,10 @@
 {
 "t": 1798448826.1342173,
 "text": "도널드 트럼프 미국 대통령, 쿠바 표적에 폭탄 32발 투하 / 도널드 트럼프 미국 대통령이 쿠바 표적에 폭탄 32발을 투하했다고 밝혔습니다. 해당 내용은 연합뉴스 속보를 통해 전해졌습니다."
+},
+{
+"t": 1798469050.415594,
+"text": "쿠바 정부, 미국의 아바나 군사 시설 공습 반발해 단교 선언 / 쿠바 정부가 미국의 아바나 군사 시설 공습에 반발하여 미국과 외교 관계 단절을 선언했습니다. 브루노 로드리게스 쿠바 외교장관은 아바나 주재 미국 외교관들에게 추방 명령을 내릴 것이라고 밝혔습니다. 로드리게스 장관은 공습 현장에 어떠한 공격용 군사 물자도 없었다고 반박했습니다."
 }
 ]
 }
