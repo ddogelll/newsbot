@@ -1,6 +1,9 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMibEFVX3lxTE43R3Rscm45M19vMWZFR29kWnZSN3BQM2FBRlJUUmk2WFFtRkZwY0lIZTlYZTFvSzJMT01qSmM3WnFUMlFkUm9YUFJ6LXJsdVVYQjREbEtWcFdWNlhtVnNpRk9weDZoNlIzYW9xZg?oc=5",
+"https://www.yna.co.kr/view/AKR20261228118500063",
+"https://www.yna.co.kr/view/AKR20261228125400054",
 "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96dFJwbVZOM0xzRGQwaVU3U2d1RVAwUVFLcl8tQU5Zd2pxTnNkSDNkVFc3Z1hicDE1dzktQ21OZ0dqbGVkTmw0b251dVItcFFqd1E?oc=5",
 "https://www.yna.co.kr/view/AKR20261228135100002",
 "https://www.yna.co.kr/view/AKR20261228132951008",
@@ -997,12 +1000,12 @@
 "https://www.yna.co.kr/view/AKR20261223180551082",
 "https://www.yna.co.kr/view/AKR20261224000700071",
 "https://www.cnbc.com/2026/12/23/-investors-who-lost-faith-in-the-bull-this-year-paid-the-price.html",
-"https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVExaDNPc0JwbXlWSFliUVJ4RTVSSXNjQ0dXOU9UWWF6MTZvRWtXcGdDR19PVHBUU3NoVE1DNVlzQ0JMeTI4LVp1TTJBU0xXVUtPRjNJb3JJaTRfbkMyZFVpT1c5SnNvZ3loUEg5UHNiNG5RYnIwclBmaTFwWkJ0X3hQLWJYVm82OGJHU0trOERWQm5IV0hz?oc=5",
-"https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-"https://news.google.com/rss/articles/CBMingFBVV95cUxOTF9FVEJiNjFOV0tybEhTVmpzdHJ6bFlqS2tmdmdkelU1V3pUZ1h4T0FkSmV4WEI4WDk0eVdGZlBHRG90dHpRZk1mbkQzSVVkS0dCMWpPSkgzbkxGUnVhbFBKX09wZ1NuYUNqRnB2TUVQY181TVhFXzZuUmhOLVU4LXJHNWxKd1pDNFhYQ25rcVZwZmlRUWRRbFNKVWNmdw?oc=5",
-"https://www.yna.co.kr/view/AKR20261224001200071"
+"https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVExaDNPc0JwbXlWSFliUVJ4RTVSSXNjQ0dXOU9UWWF6MTZvRWtXcGdDR19PVHBUU3NoVE1DNVlzQ0JMeTI4LVp1TTJBU0xXVUtPRjNJb3JJaTRfbkMyZFVpT1c5SnNvZ3loUEg5UHNiNG5RYnIwclBmaTFwWkJ0X3hQLWJYVm82OGJHU0trOERWQm5IV0hz?oc=5"
 ],
 "seen_titles": [
+"15712d3c1983166d",
+"f4e6238f784d82e5",
+"89a244287521d82a",
 "6704ce855789b975",
 "ac557e83a7a6d6bb",
 "e7b2632061848833",
@@ -1999,12 +2002,11 @@
 "29b0e48a36905147",
 "c588fd66f4ac43fe",
 "81541ae040057ad2",
-"9b2db825fd8e0682",
-"45b4fdb3a3cf813e",
-"87542b8d70df435f",
-"17fd962e7bcb3d64"
+"9b2db825fd8e0682"
 ],
-"pending": [],
+"pending": [
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QZU16cnFOeEplbmZyX3JSWi1aVzhpNlRmdllma3ZZRFJ4UzA1emRvanFjTDROWVd5UlJUT190Y3Q5T0Q4a2IyQVFNN3lmVENuQ19xOHAtSmJSQdIBX0FVX3lxTE1YcFk2amk3WjY4dWl0RjlKV0U4aHRqU1R1X0JRRXRIeXJPTEZzdUZra0RibHZSYlRIWFJ6ZWtUSTJROUZNZTVIUEg2Y3UwcEQ3b2dGYllqU1lobW91TmNn?oc=5"
+],
 "posted": [
 {
 "t": 1797952815.6844833,
