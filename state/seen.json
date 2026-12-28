@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261229023800009",
 "https://www.yna.co.kr/view/AKR20261229023900008",
 "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmpPckFyWEhCQWY0M2djczNKcnFkWFYzcE1aMjhwOWx6SUQ2bVFocVhNTnhlak92RkFiZThoS3FHVWlwUm5BMXJpNDZ0TUpSWmlRVkN1Y3R0M2FZU3dBcDRDMkQxTkw0UjdwZzA2SjFEdXg3cmh3NENjU0hWQTZ1QmZtOTlacGJzQzBOWmlibG1PeWx5UEhkQVg5ZDBlVDNxbXUwOF92T202M3k1b1E2M292UlN6OUF5YjFIY0pR?oc=5",
 "https://www.yna.co.kr/view/AKR20261229024000008",
@@ -999,10 +1000,10 @@
 "https://www.yna.co.kr/view/AKR20261224123251008",
 "https://www.yna.co.kr/view/AKR20261224035951008",
 "https://www.mk.co.kr/news/stock/12242371",
-"https://www.yna.co.kr/view/AKR20261224130300017",
-"https://www.yna.co.kr/view/AKR20261224126500009"
+"https://www.yna.co.kr/view/AKR20261224130300017"
 ],
 "seen_titles": [
+"a26bea2ada7755c0",
 "48463e445e2a36a4",
 "0232bff018bb093b",
 "e1d04f6ee71e929c",
@@ -2001,8 +2002,7 @@
 "50885b846704260f",
 "e03062f40816e157",
 "e7e580a1172dfa7c",
-"e79fd031cb0a2f83",
-"30d7a792fb794e08"
+"e79fd031cb0a2f83"
 ],
 "pending": [],
 "posted": [
@@ -2353,6 +2353,10 @@
 {
 "t": 1798470248.6341407,
 "text": "뉴욕증시, 미국의 쿠바 공격과 반도체 규제 소식에 하락 출발 / 뉴욕증시의 3대 주가지수는 미국의 쿠바 공격과 반도체 수출 규제 법안 소식에 하락 출발했습니다. 도널드 트럼프 미국 대통령은 미군과 미 남부사령부가 쿠바의 공격용 드론 및 미사일 프로그램을 무력화하기 위해 정밀타격을 가했다고 밝혔습니다. 미국 의회가 제안한 중국의 AI 반도체 접근을 제한하는 법안과 관련한 우려도 고조됐습니다."
+},
+{
+"t": 1798500849.9108567,
+"text": "도널드 트럼프 미국 대통령, 연준을 미국의 가장 크고 위험한 적이라고 비난 / 도널드 트럼프 미국 대통령은 연방준비제도를 미국의 가장 크고 위험한 적이라고 비난했습니다. 트럼프 대통령은 연준이 미국의 부를 파괴하고 있으며 기준금리 인하를 재차 촉구했습니다. 이번 주장은 연준이 지난 9일 기준금리를 0.25%p 인상한 지 약 3주 만에 나왔습니다."
 }
 ]
 }
