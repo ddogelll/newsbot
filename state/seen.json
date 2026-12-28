@@ -1,6 +1,12 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261228036600071",
+"https://www.mk.co.kr/news/economy/12243923",
+"https://www.yna.co.kr/view/AKR20261228049500008",
+"https://www.yna.co.kr/view/AKR20261228037900017",
+"https://www.yna.co.kr/view/AKR20261228048700052",
+"https://www.yna.co.kr/view/AKR20261228043600017",
 "https://www.yna.co.kr/view/AKR20261228032251008",
 "https://www.yna.co.kr/view/AKR20261228035300017",
 "https://www.yna.co.kr/view/AKR20261228041000008",
@@ -994,15 +1000,15 @@
 "https://www.yna.co.kr/view/AKR20261223136000002",
 "https://www.yna.co.kr/view/AKR20261223137900003",
 "https://www.yna.co.kr/view/AKR20261223037651008",
-"https://www.mk.co.kr/news/stock/12241296",
-"https://www.yna.co.kr/view/AKR20261223134100017",
-"https://www.yna.co.kr/view/AKR20261223132600083",
-"https://www.yna.co.kr/view/AKR20261223048951008",
-"https://www.yna.co.kr/view/AKR20261223136400051",
-"https://www.yna.co.kr/view/AKR20261223134900008",
-"https://www.yna.co.kr/view/AKR20261223134800008"
+"https://www.mk.co.kr/news/stock/12241296"
 ],
 "seen_titles": [
+"d26ec13a68e5b580",
+"680b24c1b6f120bb",
+"f0ed567febd8d252",
+"602abec3639cd354",
+"141a8670d097131e",
+"280b92ccb4198456",
 "e5a9ed2fb6e2bc0a",
 "59b9add7e408557c",
 "03b637c8bae1a737",
@@ -1996,13 +2002,7 @@
 "b63947d6667a177e",
 "6f819661c952e682",
 "b1447bf91e805b37",
-"a5d245a6e82120d4",
-"46c08569cde370a7",
-"78cf6b2b24e9732d",
-"00954fd86587d988",
-"9251dd4880c829c9",
-"54205eb44b935581",
-"481a1dc65072490f"
+"a5d245a6e82120d4"
 ],
 "pending": [],
 "posted": [
@@ -2297,6 +2297,10 @@
 {
 "t": 1798415044.6094656,
 "text": "방위사업청, 현대로템과 해병대용 K2 전차 양산 계약 체결 / 방위사업청은 현대로템과 해병대용 K2 전차 양산 계약을 체결했습니다. 정부는 내년도 예산으로 약 116억원을 편성해 2030년까지 전력화를 추진할 계획입니다. 고형석 방사청 기동사업부장은 최상의 품질을 갖춘 전차를 적기에 전력화하겠다고 밝혔습니다."
+},
+{
+"t": 1798419844.2612524,
+"text": "도널드 트럼프 미국 대통령, 대중국 반도체 수출통제법 서명 거부 및 자동 발효 방침 밝혀 / 도널드 트럼프 미국 대통령이 연방 상·하원을 만장일치로 통과한 칩통제법에 서명하지 않겠다는 입장을 밝혔습니다. 서명은 하지 않되 거부권도 행사하지 않음으로써 해당 법안이 자동 발효되도록 두겠다는 방침입니다. 트럼프 대통령은 칩통제법이 국가안보에 해로우며 3차 세계대전과 중국의 대만 공격을 초래할 수 있다는 입장을 표명했습니다."
 }
 ]
 }
