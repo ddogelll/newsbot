@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261228084100083",
 "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
 "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03OHlKdjBrcjNxaDZwS3NiLXhBcDlidkktdjhSYXRPUEdyN3RXcWJhVTBFREFjQzlZSWw4NVl2UmhJN2RKeE9ESFVoV2p0OHFYTXc1THpFZw?oc=5",
 "https://www.yna.co.kr/view/AKR20261228083200083",
@@ -999,10 +1000,10 @@
 "https://www.yna.co.kr/view/AKR20261223169500109",
 "https://www.yna.co.kr/view/AKR20261223169700003",
 "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRlI2Z2V1QUR3M2JRczJZbEp6Zk1PZzZpWExlYUdVQXZPZmN3VC1fNThkWGs4aUlRZXB3NER5ejhYSURkaWRiTzNSREhBR3R5YlMzUUJqNzlqYmhsVHB6aHV1ZTFoeHlJUWFrSlA3NkJRdHc4UndKdWlSMk5NU2JWcUVoLXBkMlZIS3NwcnAzS0pDRU0welRrQ3BFMUZqUy13U1Z1QTRUTW5YdkZ6NGJCN2NGeklnRjJuOWdTTm1kM1k1dXp1OW5XeGI0cF8wZWk5N2tSRzNvWl94ejVRSHZXVXRfU2YyeUtiUWhLYUNCY1QzQQ?oc=5",
-"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTnJXZXFlY2MwZnY3VjM0ZTlramREOE5YcnhIQ2IyLTBqWHloS01Ca0YxR0hkRk5wUnRwQTlOMFE5M0FhQll5elMzYlZCOTRqa1lLbnJ1Qi0tZFBZZFk3THNQdFlERnhaV1V3WGpieHpIcDd5cGkzUG5KWjV0VW1qS05mVU9xa1dMcUpRVFM3WnZnRXpYSG80MU55azJXZEZ2Sk1zelFMMUF2d2c?oc=5",
-"https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html"
+"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTnJXZXFlY2MwZnY3VjM0ZTlramREOE5YcnhIQ2IyLTBqWHloS01Ca0YxR0hkRk5wUnRwQTlOMFE5M0FhQll5elMzYlZCOTRqa1lLbnJ1Qi0tZFBZZFk3THNQdFlERnhaV1V3WGpieHpIcDd5cGkzUG5KWjV0VW1qS05mVU9xa1dMcUpRVFM3WnZnRXpYSG80MU55azJXZEZ2Sk1zelFMMUF2d2c?oc=5"
 ],
 "seen_titles": [
+"25f4b6c1371ec28a",
 "0384d2ff0ee9ccdd",
 "db3233078fe4507d",
 "8a1dd78220ec6290",
@@ -2001,8 +2002,7 @@
 "9491c9eb7885d0c3",
 "a6d4b9d6f5e89e55",
 "e39941b262062bce",
-"3fee952e75c5d959",
-"a4d3c0c7afd09f70"
+"3fee952e75c5d959"
 ],
 "pending": [],
 "posted": [
@@ -2305,6 +2305,10 @@
 {
 "t": 1798430951.2448442,
 "text": "싱가포르 검찰, 1억 6,200만 달러 규모 엔비디아 서버 이전 공모 혐의로 메가스피드 기소 / 싱가포르 검찰이 1억 6,200만 달러 규모의 범죄 수익에 연루된 엔비디아 서버 이전 공모 혐의로 메가스피드를 기소했습니다. 메가스피드는 1억 6,184만 달러 상당의 서버 576대 이전을 공모한 혐의로 두 건의 기소를 당했습니다. 메가스피드는 이전 의혹을 부인하며 자신들을 대변해 행동할 권한을 부여한 적이 없다고 밝혔습니다."
+},
+{
+"t": 1798431548.953204,
+"text": "중국, AI 종합법 제정 착수 및 등급별 관리 체계 구축 / 중국이 인공지능 산업 발전 촉진과 안전 위험 관리를 위한 AI 종합법 제정에 본격적으로 나섰습니다. 중화인민공화국 AI법 초안이 제14기 전국인민대표대회 상무위원회 제26차 회의에 상정되어 첫 심의에 들어갔습니다. 총 6장 81개 조항으로 구성된 초안은 AI 발전과 거버넌스, 국제협력 등을 규정하고 법적 책임을 명시했습니다."
 }
 ]
 }
