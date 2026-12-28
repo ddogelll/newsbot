@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261228135100002",
+"https://www.yna.co.kr/view/AKR20261228132951008",
 "https://www.yna.co.kr/view/AKR20261228132900008",
 "https://www.yna.co.kr/view/AKR20261228133700008",
 "https://www.yna.co.kr/view/AKR20261228128600001",
@@ -998,11 +1000,11 @@
 "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
 "https://news.google.com/rss/articles/CBMingFBVV95cUxOTF9FVEJiNjFOV0tybEhTVmpzdHJ6bFlqS2tmdmdkelU1V3pUZ1h4T0FkSmV4WEI4WDk0eVdGZlBHRG90dHpRZk1mbkQzSVVkS0dCMWpPSkgzbkxGUnVhbFBKX09wZ1NuYUNqRnB2TUVQY181TVhFXzZuUmhOLVU4LXJHNWxKd1pDNFhYQ25rcVZwZmlRUWRRbFNKVWNmdw?oc=5",
 "https://www.yna.co.kr/view/AKR20261224001200071",
-"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1VDMjV5Q09JZzBZRHBkWldGRW1OSVk0SGRsT3NTSk9zNFYwMmpqZ1N1c0xCQWNtby1TY0RUSkFtYkh6cXlEN1E1S185SmdxZEJGWkF0VFVvR0tKTVE2bzRZTFgtVXVzcmFGVG9weDVjY25rdWF4NmxBdmFTbHJEV3dSektOVHIxNVYwSm1oYmg0SmtoWlUyM0NiMVJhVjI4Z1VoTjRpdDQ?oc=5",
-"https://www.yna.co.kr/view/AKR20261223084500009",
-"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYTN0SHY2bGtFc1hiZDBneV9jLWJMQ201aU1ZZ0ZGa25yUWZ6RVcybGFSTm5UMHBNdGVZay1TM1BPbDNWcndrTmVQcEdtWXB1NFVCRlBwN25Vc2ZiRnFIWExKWVhQb1BtSkN0LWJfTGR4aDQ3dzVBc2c5VzZxV244ZjI4cWx1anFH0gGcAUFVX3lxTFB5UFNkRUJETjVJZTRsU214RldaU0JXcHNaN3YyY2VlQjZwSFRSLTBDclNHeFZ1NnBvQUZyRUlGTmxySm9VU3NtZHBuTkdZMl9ZVEZUZFN2bmpwYTVCRnFOYVJNNnQxQy1KdFBYdXRpNHpvUnpaOGs3R1VDLVR2anJvdmdMN0x1WVVjYThndUNEOFpMZEVncS1XSHc0TQ?oc=5"
+"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1VDMjV5Q09JZzBZRHBkWldGRW1OSVk0SGRsT3NTSk9zNFYwMmpqZ1N1c0xCQWNtby1TY0RUSkFtYkh6cXlEN1E1S185SmdxZEJGWkF0VFVvR0tKTVE2bzRZTFgtVXVzcmFGVG9weDVjY25rdWF4NmxBdmFTbHJEV3dSektOVHIxNVYwSm1oYmg0SmtoWlUyM0NiMVJhVjI4Z1VoTjRpdDQ?oc=5"
 ],
 "seen_titles": [
+"ac557e83a7a6d6bb",
+"e7b2632061848833",
 "11ccf016cd7a2d00",
 "bb839a6f84ad56dd",
 "cea0aa3b8bac5637",
@@ -2000,9 +2002,7 @@
 "45b4fdb3a3cf813e",
 "87542b8d70df435f",
 "17fd962e7bcb3d64",
-"ae16ad1bd62aab2e",
-"39cda2a6f9192aa1",
-"efcddac568791ad6"
+"ae16ad1bd62aab2e"
 ],
 "pending": [
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QZU16cnFOeEplbmZyX3JSWi1aVzhpNlRmdllma3ZZRFJ4UzA1emRvanFjTDROWVd5UlJUT190Y3Q5T0Q4a2IyQVFNN3lmVENuQ19xOHAtSmJSQdIBX0FVX3lxTE1YcFk2amk3WjY4dWl0RjlKV0U4aHRqU1R1X0JRRXRIeXJPTEZzdUZra0RibHZSYlRIWFJ6ZWtUSTJROUZNZTVIUEg2Y3UwcEQ3b2dGYllqU1lobW91TmNn?oc=5"
@@ -2327,6 +2327,10 @@
 {
 "t": 1798442961.4392834,
 "text": "도널드 트럼프 미국 대통령, 쿠바 군사시설 및 조선소 정밀 타격 성공 발표 / 도널드 트럼프 미국 대통령이 쿠바 공습이 완전히 성공적이라고 발표했습니다. 미군이 쿠바 군사시설과 조선소에 대한 정밀 타격을 실시해 완벽하게 성공했습니다."
+},
+{
+"t": 1798445037.1855576,
+"text": "미국의 쿠바 공습 소식에 원/달러 환율 1,340원 선 돌파 / 미국의 쿠바 공습 소식이 전해진 후 원/달러 환율이 1,340원 선을 넘어섰습니다. 서울 외환시장에서 미국 달러화 대비 원화 환율은 오후 3시 47분께 1,340.5원을 기록했습니다. 도널드 트럼프 미국 대통령은 미군이 쿠바를 정밀 타격하여 공격용 무기를 모두 제거하고 파괴했다고 밝혔습니다."
 }
 ]
 }
