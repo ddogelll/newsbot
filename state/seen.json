@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3J3MFVLeVJQblU1Z2tDTFgtTW5LYzJHV21lQkotT0NuUlJsSDNGWFc5ejFGVmxkNWVpNmhoQm1ZX0xyWXZZTW9CRnRpem1LWi04N0lrbUl2XzJVTnNpWmplSmRRMHd6cFM4ZUhMM1l3aXpZMnVLSThsQ0ZKa09IMUJoTkNkTDVwbHdsQll2NDY?oc=5",
 "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLWpWR0cwLVVpQ1ZVX20xbmhySW42ZS1sVjBOdThOSk5vYy10UWNkNnFYT2MtcnJ0Wi00WExDM1FpTlZJNFJSVWxhSDloY0VhblRYV2YwQXZlSTZtU25UZ0JGNWthYzhWdFNwZnZ6Y2lPSDFnNWNkbUZpRWZZTE1IQmp5QjRsOXlPQzJsVXZSMG5MM2dzV1hfOGlFSjhJMGRxVE0wQmRBNU5vWFJweS1fZG0xdUJSeEttdnBIWnpqQXBFalppSzlkOU5WOXF0VXJNNFV0SS1Ed9IB3AFBVV95cUxNRGEtVUNBVm5RcUlIWDJwQ1FtLTlfOXZVXzlreC1HNVRja1FwZWt1U2lNMFNzZ0ViSkF6MXNZS1BFMndtNU1XSk9FZE9lY1dWV2Fla2FqWWJCcDdqRF9ESVkzajlLRGZIYzFOdXk0dUNMcVRMRkhqOXBPWnV2dXNCUHpYaGNpaUU1OWljUmxEQ3JzR2U0dzJhMG8tZE1UY1AyQlF1aTVJaHlFVFFVaEtfdTFnSXpyMjJaU01iREdoaC00akF6dlplS0UwN2FxYi1WWHJFQjFDUDV4RU9s?oc=5",
 "https://www.yna.co.kr/view/AKR20261228034100008",
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zdzQwcUhhOE1pV3VwQ3cwSjFPUXljZTZYbnVQazVzYXZmS2RZTTVTLVV4WEdLOWE0VWtfUU93RzBlMUJ2UWlkdHlxS2JBN0czSzIyZXJacmlmZw?oc=5",
@@ -999,10 +1000,10 @@
 "https://www.yna.co.kr/view/AKR20261223127300009",
 "https://www.mk.co.kr/news/stock/12241246",
 "https://www.mk.co.kr/news/stock/12241249",
-"https://www.yna.co.kr/view/AKR20261223123900089",
-"https://www.yna.co.kr/view/AKR20261223119200009"
+"https://www.yna.co.kr/view/AKR20261223123900089"
 ],
 "seen_titles": [
+"5bb8036f13e88a8b",
 "f65755088f3b0751",
 "bb0d04afcdc89c27",
 "a321c118b3995f8c",
@@ -2001,10 +2002,11 @@
 "8cc0368ca67134e5",
 "b9e062800cf82beb",
 "ef934fba6ea3d2bf",
-"3b649000c1441915",
-"f0e1b267c29f0fb5"
+"3b649000c1441915"
 ],
-"pending": [],
+"pending": [
+"https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5"
+],
 "posted": [
 {
 "t": 1797952815.6844833,
