@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261228151100071",
+"https://www.yna.co.kr/view/AKR20261228149500099",
 "https://www.yna.co.kr/view/AKR20261228150400087",
 "https://www.yna.co.kr/view/AKR20261228148400087",
 "https://www.yna.co.kr/view/AKR20261228148800071",
@@ -998,11 +1000,11 @@
 "https://news.google.com/rss/articles/CBMipgJBVV95cUxOOHdpQ0VmbmtPNmpJcldlOHY2WU42eENuS3dTNGdLeTFlenh0SUxCZWRtdjk0SGRTWG02dTF6VDhUOXJ5aFNYZFlQdWl4VnZ5M2s2SkhBTnJDWU9fbDF5S25HcnYtUGloc1NMZ3Z0RFloUVJEYVVnekFlM3gzYWZSZW42d0pjeUpTUXo2TjBLTkpub0U2TmxQdS1vRTJBQmpjU3NqNHJIWnhJWFZ5UlhuMVMtODlNT0VQb204dXJ3MDdVbUhodXpZY0pGVVdwSjBYYkJMZHk1ZGZQYVpGU1dXZnl2eDF5NkVoMXl2T2RiMWNDRWJOOVpncEFNb1haeG5zRGFEck5NckZpNXJGcnhzbzRQcXBWX0hpaEd6UjIzeERYLTVqLUE?oc=5",
 "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html",
 "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRUc1MnJEaGttWmhoQnBKNHJrMnc2VnNCOEV6Yk1nUlRueURQLUhaZnk5TlZGVmlIa3h0a21QR0dsLUpJb0VlczJZQkpkMm14UUV3MklSQklRZ01IcGVBbTVQT0t5N0hSWkw1cV9VTkk4U28xU1dCcmlIbU44VGVwNGF3bDBZLWl0Y0FTcGtuVDdHLXcxTS10bHVkOWVwRUJHdXk0OTMxd1M1eVcyaFZtQUFiUzA?oc=5",
-"https://www.yna.co.kr/view/AKR20261224003400099",
-"https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-"https://www.yna.co.kr/view/AKR20261224003300109"
+"https://www.yna.co.kr/view/AKR20261224003400099"
 ],
 "seen_titles": [
+"a984711c78f2de59",
+"86362545ba619aa9",
 "8b7f653546adef43",
 "fd6ae3e54ffe17f1",
 "c95b5550809a2df3",
@@ -2000,9 +2002,7 @@
 "7fc986172ce830f9",
 "3256289a5befcfda",
 "bc4994466654f690",
-"7be2af2ebdf06fa1",
-"4d4181baf5e5db8b",
-"b495f2d419434ef7"
+"7be2af2ebdf06fa1"
 ],
 "pending": [],
 "posted": [
@@ -2341,6 +2341,10 @@
 {
 "t": 1798448045.7959397,
 "text": "금융당국, 보험사 해약환급금준비금 적립 부담 약 39조원 축소 / 금융당국이 보험사의 해약환급금준비금 적립 부담을 약 39조원 줄여주기로 했습니다. 이에 따른 일시적 대규모 법인세 납부 부담은 6년에 걸쳐 분산할 수 있도록 했습니다. 금융위원회는 이억원 금융위원장 주재로 새 보험회계기준(IFRS17) 도입 점검회의를 열고 이 같은 개선방안을 논의했습니다."
+},
+{
+"t": 1798448826.1342173,
+"text": "도널드 트럼프 미국 대통령, 쿠바 표적에 폭탄 32발 투하 / 도널드 트럼프 미국 대통령이 쿠바 표적에 폭탄 32발을 투하했다고 밝혔습니다. 해당 내용은 연합뉴스 속보를 통해 전해졌습니다."
 }
 ]
 }
