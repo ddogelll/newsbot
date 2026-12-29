@@ -1,6 +1,9 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261229159400017",
+"https://www.mk.co.kr/news/economy/12245330",
+"https://www.mk.co.kr/news/economy/12245329",
 "https://www.mk.co.kr/news/stock/12245298",
 "https://www.mk.co.kr/news/stock/12245277",
 "https://www.mk.co.kr/news/stock/12245220",
@@ -997,12 +1000,12 @@
 "https://news.google.com/rss/articles/CBMijgFBVV95cUxQME9vdXJVanJCbGo2cTA2OV83OENjUS1VMXVFenUwaktGNTdZdUlYWF9pUW5zdmYzRFR4aG9Ia3pHN3VHN2t3ZUdCMm94QldIU09zVDY1MjZRQ01sRC1IYk5SeVJjSDNZdmFZM2FQZDhwT3p5elRjazRuWll0MGhmS2NpSkJmZHN3NTJVTWt3?oc=5",
 "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jT2JQRWRnMkczbXJHODNEZ3Y4YWxlY0QwN0hhb2dRNGZGVkVfQ0NGZUpPZlB5ZzE2TVptakZJMlZhSm9ES3c4NHRYN3o1TzgtOWNkTFRR?oc=5",
 "https://www.yna.co.kr/view/AKR20261225038051002",
-"https://news.google.com/rss/articles/CBMidkFVX3lxTE5kdHdyTlFvaU4wN1hFQXZaOXpNVnNfamFWX19sZHdmbDhEaXVtdzRTaTVuM0Ewcmc5WUJRQnNpUm83QmhrRWtRSThVM01iUk5aY3E4cDN6akIwbmVjWllZTmd6VjhRU2RFU0xMaEJCeXh2VUJncEE?oc=5",
-"https://news.google.com/rss/articles/CBMihAJBVV95cUxPbFNwZ2tfbVdJbVpDVzdFXzF3akpnWEVVdnlGckMwSmlJV0FBVDdzdFcyYTZ5eW9Bcno0enZGQXJMc3hlYlVSdlpPbkJyckVuamFpdllzMERUWGVCRDQ1VUZ0SHlTY2RPNkp3VXFGbWZBU3FGbFc1OGdfeThrQ3JoV1ZXRjN1WGU2NnFwUng2LTZfR0NCeEtqSi0wYXIwS2M5bXR2TC00RlQxN0RnS3hON3pLTHdxdVBKWlFKb2E1ejMxQTJnSzV2aVFxWHhFTDBPSXRtY1h2TGlMZTBwRkRKZWFHNU5jYW1yYnFoMm43TDExUGVyNC1fclo4WXI4SGxqSWdNZtIBigJBVV95cUxQcGpaV3hFaG1UZGJ2UGFKX2NTM1k5dGxpSmhIVjZvM0dHN0dhLUcyVm54d1cyeTY0MDR0RnVuS2pnVEZHZk5sV0JITG5YSENlblN1Q3JpS1R6VlVXUU8wYmJLTklXaVdJUXNKZm1rbVd3MEd3RHhGM1BOaFBreHBtcEgyb2dPVHJ5YmFTQVRMNDA0N0R2Vm1BUzEyRTZQV0ZJYkhDSFFtbUVWTDVMdzVRd29ub2hwSmxOOHVudjZnTVFnRDVHa1ZFUHFNT1VJYkZqWWZuRkRUQmlvdllNdmJ3Y2FlQkpsOEdxWm9PUkd4WC1zc3dCazEzaTNSOUp1ZlNJNm9vZEZTaGNpdw?oc=5",
-"https://www.mk.co.kr/news/stock/12242823",
-"https://www.yna.co.kr/view/AKR20261225038400009"
+"https://news.google.com/rss/articles/CBMidkFVX3lxTE5kdHdyTlFvaU4wN1hFQXZaOXpNVnNfamFWX19sZHdmbDhEaXVtdzRTaTVuM0Ewcmc5WUJRQnNpUm83QmhrRWtRSThVM01iUk5aY3E4cDN6akIwbmVjWllZTmd6VjhRU2RFU0xMaEJCeXh2VUJncEE?oc=5"
 ],
 "seen_titles": [
+"d1d2e65607ca3eeb",
+"3e20bc0d572cad85",
+"9decacac250963af",
 "7dac2676b5f45359",
 "3a58b2a1d42ca219",
 "fcf061fbce79db87",
@@ -1999,10 +2002,7 @@
 "13d77ca732396a3d",
 "f53ab1abf8fe9e46",
 "387fe66af69f3a86",
-"255a427e50027683",
-"5375efa051e49760",
-"996647829e489b87",
-"87ceaada586edd8b"
+"255a427e50027683"
 ],
 "pending": [],
 "posted": [
