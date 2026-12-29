@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261230020600009",
+"https://www.mk.co.kr/news/economy/12245690",
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrbkZfWE9nLWlNVGNvcHdTVmdxSGxuMkNGX3BDTHhSSnBmbkJDbTVCNU9WdEs1ZnhBVks3WU1OU01IT29EOExuc0QxT3dNYTlOTFZjLWk2UkdiUdIBX0FVX3lxTFBXc01kU3I5V3FtdUZwSFRqVTQ2RGxLaDNBY2gtZUgzQ0pvQzl6dTdYTmt1TkVHWHFhRndLUWFzZ2JJYTRpVjVVZDhGSFBoWHEwc00taHItYXZobklVZTVB?oc=5",
 "https://www.yna.co.kr/view/AKR20261230017851002",
 "https://www.yna.co.kr/view/AKR20261228105200054",
@@ -998,11 +1000,11 @@
 "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sdnR3ZVdlLWpiU01yMWVPSzlsaTRYckFlNGNHUE1GRWF5a2loUGNfQVAzeVMzUnk5aVk4XzhZdXplLUM4NGhkTVJySDZrVjRWNFY4UkdiZmlhNnM5Y0ZheDVwc1VDUQ?oc=5",
 "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGo5SS1VSl9RNk5EQ1MtdlBlZTdkc0E3dXpIb2liNy1UUjExSkx4NlZKZHF5aVRqWEJRQWtRcnM0bldlaVp3Q0dIZWRmSUlORV9mbVM3eUs4V2NMSEhlSzh5RUxCRW9vc25LYmFXMkRDTGlaYzFnQUVxOEltRERyNGVSakZuMzdUOU5nVXVtMTZTbGd2STVzVG9mNHFBdw?oc=5",
 "https://www.yna.co.kr/view/AKR20261227000700071",
-"https://www.yna.co.kr/view/AKR20261226052500109",
-"https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEFXaE1PRDJXbTNtUk9oZkJqTE5ZYndCNUt2U1I4a2ZQZkZSVGFNOVJxZkhiM1F6SHFMM3BFZXEzLXo1Z0NoYThXMHdjeFc2eTM3VjM1ZkZ5MF95LUpTRzZSc2NvbExpbk5rMmVkdFVEWEpoSER5OThFeW5DaUxhN08xSl9DZ3hSMWlGWTFNeVJ0NDVqcThpNHBLZng2Vnc?oc=5",
-"https://www.yna.co.kr/view/AKR20261226052100109"
+"https://www.yna.co.kr/view/AKR20261226052500109"
 ],
 "seen_titles": [
+"ac7ef2e145ea1d9d",
+"c65585b3d119a6e4",
 "21bd149ee2972c31",
 "d7110d62366b7598",
 "cc94f3b56e0123f5",
@@ -2000,9 +2002,7 @@
 "b50210fadb1542d4",
 "adb5f8590901fbba",
 "4869811ef8d048d8",
-"28b2fc13641a0794",
-"0c62cc4ddb5594d8",
-"d1b4f5f859d6f39f"
+"28b2fc13641a0794"
 ],
 "pending": [],
 "posted": [
@@ -2329,6 +2329,10 @@
 {
 "t": 1798585745.6525795,
 "text": "11월 산업생산 0.6% 반등, 소매판매는 두 달 연속 감소 / 11월 전산업생산지수는 전월보다 0.6% 증가하며 한 달 만에 반등했습니다. 소매판매액지수는 1.8% 감소하여 두 달 연속 하락세를 기록했습니다. 서비스업 생산은 전월 대비 1.0% 증가한 것으로 나타났습니다."
+},
+{
+"t": 1798586007.032365,
+"text": "예멘 후티 반군, 사우디 에너지 시설 3곳 및 아브하 공항 공격 주장 / 예멘의 친이란 반군 후티는 사우디아라비아 전역의 에너지 시설 3곳과 아브하 공항을 타격했다고 밝혔습니다. 후티 군사 대변인은 이번 공격이 사우디가 예멘 석유 시설을 공습한 데 대한 보복 조치라고 설명했습니다. 사우디 측의 즉각적인 반응은 나오지 않았으며 양측의 교전은 지속해서 격화하고 있습니다."
 }
 ]
 }
