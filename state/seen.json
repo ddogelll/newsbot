@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261230006600091",
+"https://www.yna.co.kr/view/AKR20261230006900071",
 "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakFvTGVwcE50eUl0Nm9XSFNVQmdPNU10Z3NqdGxyc1M2Q09ERGpMaFdmQlZROFZVcDR4TEpjZWRJc0lfOVBqUC0xci1FY1JCZ01EYnhBSlVFWGFCRS04WHNpMTJMMHJZSWdvY3lOQ25EaHpwX1hMdmtaZDBSMEFpS3UzUk5iZDFrZUxpdHJjVmVKdUlhYzFGbTVya2dCWU1HRUcxSldJOG1zYmY4NHY3WkJlY1NlcHV3NDBxVV9fV3dVaktkblFibl9SOTZTZw?oc=5",
 "https://www.mk.co.kr/news/stock/12245087",
 "https://www.yna.co.kr/view/AKR20261230004600091",
@@ -998,11 +1000,11 @@
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GdFdNWjdXNTY4X0F1VFJ6MW01czdYcE9iZHNWdEctcVladHhGMVBlRXhCUzNqNzhCOHFKQXBveEtyT25iZXpzSXF1cGtBZld5U0JDb3E0Zmo2MFM2WEMtN2tFQ0RWaWR6dks0eEJsUVNob1RQcmZ1LVlB?oc=5",
 "https://www.yna.co.kr/view/AKR20261226038100009",
 "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50YXFiZmlqaUlqVWd0cjhQV1BnSlBsTTFlN0RSbzFsMUx2Ri14TC1CMnJQckExYnVHcl9iU3VvWEo4cVdZdElmYllSRXBRekRQRkZuY3NDR0jSAVhBVV95cUxOdGFxYmZpamlJalVndHI4UFdQZ0pQbE0xZTdEUm8xbDFMdkYteEwtQjJyUHJBMWJ1R3JfYlN1b1hKOHFXWXRJZmJZUkVwUXpEUEZGbmNzQ0dI?oc=5",
-"https://www.mk.co.kr/news/economy/12243189",
-"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqU2Fid1dGT3l4alpsdEdxSWdFTFd4bmdvazY4UEtjdGlaNGhEcWxMMnRqbVRlMjlZamFGQkhlX1FfV2pZaEFaWUxNU0IyQQ?oc=5",
-"https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+"https://www.mk.co.kr/news/economy/12243189"
 ],
 "seen_titles": [
+"10945db08c6f2119",
+"75d54f975e4c20f3",
 "ab9d4cb5004d2508",
 "0dc452c1e6c707fd",
 "75d935b5b91b3859",
@@ -2000,9 +2002,7 @@
 "74ae0428250e4035",
 "5058ee85d16a82d0",
 "5fc5bf210f1f6db7",
-"82f88e0dacd3a061",
-"58dcb6e0e8dc6c21",
-"bf578fe5f03dd684"
+"82f88e0dacd3a061"
 ],
 "pending": [],
 "posted": [
@@ -2329,6 +2329,10 @@
 {
 "t": 1798515849.0875823,
 "text": "내년부터 고용보험 적용 기준이 월 보수 80만원 이상으로 바뀌고 실업급여 보험료율이 2.0%로 인상됩니다. / 내년부터 노동자의 고용보험 적용 기준이 현행 월 60시간 이상 근로에서 월 보수 80만원 이상으로 바뀝니다. 실업급여 보험료율은 현행 1.8%에서 2.0%로 0.2%포인트 오릅니다. 연간 산재사망자가 1명만 발생해도 사업장이 공표됩니다."
+},
+{
+"t": 1798577649.3347666,
+"text": "구글 제미나이 4 코드 유출로 FBI 수사 착수 및 알파벳 주가 1.5% 하락 / 구글의 인공지능 모델 제미나이의 코드 일부가 성탄절 연휴 기간 해킹으로 유출되어 미 연방수사국이 수사에 나섰습니다. 구글 모회사 알파벳은 이번 사건을 중대한 사이버 보안 사고로 규정하고 미 증권거래위원회에 공시했습니다. 알파벳 주가는 이날 전일 대비 약 1.5% 하락해 미 동부 시간 오후 3시 기준 285달러선을 오르내리고 있습니다."
 }
 ]
 }
