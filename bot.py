@@ -175,19 +175,21 @@ def prefilter(items, st, cfg, now):
     return out[:cfg["max_candidates"]]
 
 
-# 새 숫자나 진행 단계가 제목에 나오면 비슷한 제목이라도 새 소식일 수 있다
-STEP = r"\d[\d,.]*|서명|거부|통과|가결|부결|발효|철회|취소|타결|결렬|합의|상원|하원|인상|인하|동결"
+# 진행 단계나 입장을 나타내는 말. 기존 글에 없던 것이 제목에 나오면 비슷한 제목이라도 새 소식이다 (고심 → 서명 방침 → 거부)
+STEP = (r"서명|거부|통과|가결|부결|발효|철회|취소|타결|결렬|합의|상원|하원|인상|인하|동결|방침|결정|확정|번복|포기|선회"
+        r"|보류|유보|연기|연장|중단|재개|허용|승인|불허|반대|찬성|불참|불행사")
 
 
 def already_sent(title, texts):
     """제목의 두 글자 조각 80% 이상이 기존 글 앞부분에 있으면 같은 글로 본다.
-    70~80%면 새 숫자나 진행 단계가 없을 때만 같은 글로 본다."""
+    단계나 입장이 바뀌었으면 새 글로 보고, 70~80%면 새 숫자가 있어도 새 글로 본다."""
     grams = lambda t: {t[i:i + 2] for i in range(len(t) - 1)}
     norm = lambda t: re.sub(r"\W+", "", t.lower())
     g = grams(norm(title))
     for head in (t[:len(title) + 60] for t in texts):
         same = len(g & grams(norm(head))) / len(g) if g else 0
-        if same >= 0.8 or same >= 0.7 and not set(re.findall(STEP, title)) - set(re.findall(STEP, head)):
+        new = lambda rule: set(re.findall(rule, title)) - set(re.findall(rule, head))
+        if same >= 0.7 and not new(STEP) and (same >= 0.8 or not new(r"\d[\d,.]*")):
             return True
     return False
 
@@ -232,6 +234,7 @@ SELECT_PROMPT = """너는 텔레그램 채널의 국내·해외 증시 속보 �
 - posted_match: '이미 올린 이슈' 가운데 같은 사건, 같은 법안, 같은 정책을 다룬 줄을 짧게 옮긴다. 이름이 달라도 내용이 같으면 같은 사건이다.
   같은 회사나 인물이라도 다른 일(예: 신용등급 하향과 경영진 인사)이면 같은 사건이 아니다. 없으면 빈 문자열.
 - development: 이미 올린 적 없으면 새사건. 올린 사건에 서명, 추가 표결, 공식 발표, 피해 집계가 새로 나왔으면 공식진전.
+  당사자의 입장이나 결정이 이미 올린 글과 달라졌어도 공식진전 (고심 → 서명 방침, 서명 방침 → 서명 거부). 같은 입장을 다시 말한 것은 재탕.
   주가 하락·상승이나 정부·기업·각계의 반응이면 반응. 새 내용이 없으면 재탕.
 - weak: 아래에 해당하면 그 종류를, 아니면 없음을 적는다. 애매하면 없음.
   지역협약: 지자체·공공기관이 낀 업무협약(MOU), 투자협약, 금융지원 협약. 대형 상장사가 금액을 확정해 공시한 투자는 없음.
@@ -409,8 +412,8 @@ def select(cands, posted, cfg):
     out, used = [], set()
     for x in sorted(res["issues"], key=lambda x: -x["importance"]):
         ids = [i for i in dict.fromkeys(x["ids"]) if 0 <= i < len(cands) and i not in used]
-        # '상고심', '광고심의'처럼 다른 낱말 속의 글자는 보지 않는다
-        if re.search(r"(?<![가-힣])고심|촉각(?! ?센서)|딜레마|저울질|예의주시", " ".join([x["issue"], *(cands[i]["title"] for i in ids)])):
+        # '상고심', '광고심의'처럼 다른 낱말 속의 글자와, 결정이 나온 '고심 끝에'는 보지 않는다
+        if re.search(r"(?<![가-힣])고심(?! ?끝)|촉각(?! ?센서)|딜레마|저울질|예의주시", " ".join([x["issue"], *(cands[i]["title"] for i in ids)])):
             log(f"  새 결정이 없는 분석 기사라 제외: {x['issue']}")
             continue
         if x.get("weak", "없음") != "없음":

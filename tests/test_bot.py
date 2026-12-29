@@ -307,3 +307,22 @@ def test_near_duplicate_title():
     assert bot.already_sent("한국은행과 농협중앙회 등 174개 공공기관 내년 하반기 지방 이전 확정", old)
     assert not bot.already_sent("한국은행과 농협중앙회 등 174개 공공기관 지방 이전 계획 전면 철회", old)
     assert not bot.already_sent("한국은행과 농협중앙회 등 180개 공공기관 내년 하반기 지방 이전 확정", old)
+
+
+# ---------- 12/29 수정: 입장이 바뀐 기사는 새 소식 ----------
+HESITATE = "도널드 트럼프 미국 대통령, 대중 반도체 수출통제 법안 서명에 두고보자며 고심 표명 / 도널드 트럼프 미국 대통령은 대중 반도체 수출통제 강화 법안의 서명 여부에 대해"
+SIGN = ["도널드 트럼프 미국 대통령, 대중국 반도체 수출통제 강화법 서명 방침 표명", "도널드 트럼프 미국 대통령 대중국 반도체 수출통제 강화법 서명 방침 밝혀",
+        "도널드 트럼프 미국 대통령, 대중 반도체 수출통제법안 서명 방침 밝혀"]
+
+@pytest.mark.parametrize("title", SIGN)
+def test_changed_stance_is_new(title):
+    assert not bot.already_sent(title, [HESITATE])
+
+def test_same_stance_again_is_blocked():
+    old = [HESITATE, SIGN[0] + " / 트럼프 대통령은 NBC 인터뷰에서 곧 서명하겠다고 말했습니다."]
+    assert bot.already_sent(SIGN[1], old) and bot.already_sent(SIGN[2], old)
+    assert not bot.already_sent("도널드 트럼프 미국 대통령, 대중국 반도체 수출통제 강화법 서명 거부 표명", old)
+
+def test_after_hesitation_decided(monkeypatch):
+    assert pick(monkeypatch, "트럼프, 고심 끝에 수출통제법 서명") == 1
+    assert pick(monkeypatch, "트럼프, 수출통제법 서명 고심") == 0
