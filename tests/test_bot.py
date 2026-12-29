@@ -220,7 +220,7 @@ def test_mixed_regions_one_ai_call(kr, monkeypatch):
         else: out = {"posts": [KGOOD, {**GOOD, "n": 1}]}
         return R(js={"candidates": [{"content": {"parts": [{"text": __import__("json").dumps(out)}]}}]})
     monkeypatch.setattr(bot.requests, "post", post); bot.run("live", KR)
-    assert [m["text"][:9] for m in kr["sent"]] == ["<b>[국내 속보", "<b>[미국·반도"[:9]] and kr["n"] == 2
+    assert [m["text"][:9] for m in kr["sent"]] == ["<b>[국내 속보", "<b>[미국·반도"[:9]] and kr["n"] == 3  # 고르기, 쓰기, 중복 검사 한 번씩
 
 def test_domestic_needs_higher_importance(monkeypatch):
     a = {"title": "t", "outlet": "o", "desc": "", "link": "l"}
@@ -326,3 +326,35 @@ def test_same_stance_again_is_blocked():
 def test_after_hesitation_decided(monkeypatch):
     assert pick(monkeypatch, "트럼프, 고심 끝에 수출통제법 서명") == 1
     assert pick(monkeypatch, "트럼프, 수출통제법 서명 고심") == 0
+
+
+# ---------- 12/29 수정: 연합뉴스식 금액, 같은 사건 되풀이 ----------
+@pytest.mark.parametrize("text,value", [
+    ("2천738억원", 2738e8), ("1천803억", 1803e8), ("13조4천억원", 13.4e12), ("1억7천872만원", 1.7872e8), ("2만9천990달러", 29990),
+    ("7천383차례", 7383), ("1조 2,000억", 1.2e12), ("3만 5,000명", 35000), ("5천만", 5e7), ("6천184만", 61840000), ("0.94조", 9.4e11),
+    ("3천5백억", 3500e8), ("2,738억", 2738e8), ("2천500억달러", 2500e8)])
+def test_yonhap_amounts(text, value):
+    (v, _), = bot.korean_numbers(text)
+    assert v == pytest.approx(value)
+
+def test_yonhap_amount_accepted_wrong_amount_rejected():
+    src = "alpha beta gamma. delta epsilon zeta. 수주 규모는 2천738억원, 이익은 1천803억원이다."
+    p = lambda x: {"tag": "국내", "title": "제목", "lines": [x, "문장입니다."], "evidence": ["alpha beta gamma", "delta epsilon zeta"]}
+    assert bot.problems(p("2,738억원과 1,803억원입니다."), src) == [] and bot.problems(p("2천738억원입니다."), src) == []
+    assert bot.problems(p("2,783억원입니다."), src) and bot.problems(p("2,738조원입니다."), src)
+
+def test_repeated_story_dropped(monkeypatch):
+    now = 1e9; st = {"posted": [{"t": now - 300, "text": "트럼프, 쿠바 군사시설 공습 / 파괴했습니다."}]}
+    done = {0: {"title": "쿠바 정밀 타격 단행", "lines": ["a"]}, 1: {"title": "쿠바, 단교 선언", "lines": ["b"]}}
+    ans = {"items": [{"n": 0, "same": 0, "added": "", "verdict": "되풀이"}, {"n": 1, "same": -1, "added": "단교", "verdict": "다른사건"}]}
+    monkeypatch.setattr(bot, "ask", lambda *_: ans); assert bot.repeated(done, st, now, CFG) == {0}
+    assert bot.repeated(done, {"posted": [{"t": now - 4 * 86400, "text": "x"}]}, now, CFG) == set()      # 최근 글이 없으면 AI도 안 부름
+    def boom(*_): raise RuntimeError("x")
+    monkeypatch.setattr(bot, "ask", boom); assert bot.repeated(done, st, now, CFG) == set()               # 검사 실패로 속보를 잃지 않음
+
+def test_repeat_check_stops_sending(world, monkeypatch):
+    (bot.STATE / "seen.json").write_text(json.dumps({"initialized": True, "posted": [{"t": time.time() - 60, "text": "미 상무부, 칩 수출 허가 재검토 / 주가 하락"}]}), "utf-8")
+    real = bot.ask
+    monkeypatch.setattr(bot, "ask", lambda c, p, s: {"items": [{"n": 0, "same": 0, "added": "", "verdict": "되풀이"}]} if "중복 검사" in p else real(c, p, s))
+    bot.run("live", CFG); assert world["sent"] == []
+    assert "https://www.cnbc.com/a" in json.loads((bot.STATE / "seen.json").read_text("utf-8"))["seen_links"]
