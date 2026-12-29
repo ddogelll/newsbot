@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261229087700073",
 "https://www.yna.co.kr/view/AKR20261229086500017",
 "https://www.yna.co.kr/view/AKR20261229088800008",
 "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOTB5MXJRNGUzLWlxTVU3TDF2TG9FWC1mYTZSMEdwNGRFS1lDTHpsZHNISkNkN1p0anBQdTdaU3ZLaHBuNUQtRkdBdFA3cnRfcEZXdGtCWVBNSm1kQ250TTdPeHdhd1VnWE4zSldQdy13bzVkZTQyU3VVNkJjX1hFYURNOA?oc=5",
@@ -999,10 +1000,10 @@
 "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdUIzd2hPYVEyTUs0RW44MnJFZ1JNVmJoMVQxMnd3RG5POGwwYWZ3d3RROGM4OXpOX0pxaTF6LVJldGhvczQ1anFTRTdTdFJZLTRPdFRhTnF0WmRpTDNxb05acVdWd2xWSGk4elAxTXZLNGtHUDVJLVFSZTB1RDVMOHBaZTh6M2I0eG9hb3NjbzJSLVhGZEU0Y3NjT1g1aWNjaHAxM3VmQnp5UEZJVGp4eUFVUmNzMHRGMFozQVc2a3dUUWFmN0ZvTw?oc=5",
 "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVBFaTJXT0ZPYXZJeVJUMEg1TzFNWXBHWklkV1FHQ0E1OW1LWXUzYmY0RHB6d25uWjY2NlQyLU5JYkMyMWtGTjFaMGlWZGk5NnNNY09KbWpqam9OMkh3aERtM3cyS2IyWWY1ZW5lekZOa3lBcDZOOFd0UUVHWWFacjZxeVVkWFNicFNQczRXZmtUWGhCTm5pRUpMTndyR2dtTTN3?oc=5",
 "https://news.google.com/rss/articles/CBMingFBVV95cUxPaC1YNTRmWDVPM1hwdjktaHdKQ3lJMDhRT1VRa3BVVjBDV0lfNllTRTNaX0ZEdFNGd3VRTmxYVU9fUHZtVGMybEwxM01HSnRlbUN2UHFSSEdkazNqRGpfcXF5Zm1rV0JvUFlXY21iSVZETWRBakE4UTd6VlRqcjdFZHBucjVmWkplQzQ1YjZPQ0xfTWlpd0NVeW1hWm1GZw?oc=5",
-"https://www.yna.co.kr/view/AKR20261225000600081",
-"https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDRRVlhfVmRpUHpKRUt1Tjh6dmJUd2lTSWxfNVp0TmhONGxTT0d0UndUYjIyalpWTFlIekthdlJMc2lfN3A3TFM4bG1JanlVRkNJU095MTlOakN6ekFTR1FIMEZ1emoteWN4ckVMUmg4YnlvRW1Za01GOU5ELU5fWDBRWWFiTDZZRUJyZjk0Um14YzdPcGhucjN1WlpaZm1m?oc=5"
+"https://www.yna.co.kr/view/AKR20261225000600081"
 ],
 "seen_titles": [
+"6b29b7b68c93a680",
 "240a5ff2409f834b",
 "72761b561968995a",
 "377856ce35211dcc",
@@ -2001,8 +2002,7 @@
 "c99a9d11af25c6ec",
 "04d8968e7079c4e5",
 "f467627818bc453b",
-"cd26d803ff1676aa",
-"1028d257d55aeda9"
+"cd26d803ff1676aa"
 ],
 "pending": [],
 "posted": [
@@ -2361,6 +2361,10 @@
 {
 "t": 1798512545.6487193,
 "text": "카카오클라우드 해킹으로 개인정보 및 접속인증 정보 유출 / 카카오클라우드가 해킹 공격을 받아 고객 개인정보와 접속인증 정보가 유출되었습니다. 카카오엔터프라이즈는 외부 공격자가 관리자 계정을 탈취하고 내부 시스템에 접근한 사실을 확인했습니다. 사고 인지 직후 공격에 사용된 IP를 차단하고 비밀번호를 변경 및 초기화했습니다."
+},
+{
+"t": 1798512848.6195748,
+"text": "일본 정부, 올해 엔화 약세 방어에 역대 최대 27조엔 투입 / 일본 정부가 올해 엔화의 급격한 가치 하락을 막기 위해 외환 시장에 개입하며 쓴 자금이 최소 27조엔으로 역대 최대를 기록했습니다. 일본 재정 당국과 일본은행은 올 초부터 세 차례에 걸쳐 외환 시장에 개입해 엔화 매수와 달러 매도를 단행했습니다. 일본 재무성 간부는 정부의 외환 시장 개입이 없었다면 엔/달러 환율이 올해 달러당 170엔을 돌파했을 가능성이 "
 }
 ]
 }
