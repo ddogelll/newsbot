@@ -345,16 +345,16 @@ def test_yonhap_amount_accepted_wrong_amount_rejected():
 
 def test_repeated_story_dropped(monkeypatch):
     now = 1e9; st = {"posted": [{"t": now - 300, "text": "트럼프, 쿠바 군사시설 공습 / 파괴했습니다."}]}
-    done = {0: {"title": "쿠바 정밀 타격 단행", "lines": ["a"]}, 1: {"title": "쿠바, 단교 선언", "lines": ["b"]}}
-    ans = {"items": [{"n": 0, "same": 0, "added": "", "verdict": "되풀이"}, {"n": 1, "same": -1, "added": "단교", "verdict": "다른사건"}]}
+    done = {0: {"title": "쿠바 정밀 타격 단행", "lines": ["a"]}, 1: {"title": "쿠바, 단교 선언", "lines": ["b"]}, 2: {"title": "쿠바 표적에 폭탄 32발 투하", "lines": ["c"]}}
+    ans = {"items": [{"n": 0, "same": 0, "change": "설명만 다름"}, {"n": 1, "same": -1, "change": "다른사건"}, {"n": 2, "same": 0, "change": "설명만 다름"}]}
     monkeypatch.setattr(bot, "ask", lambda *_: ans); assert bot.repeated(done, st, now, CFG) == {0}
     assert bot.repeated(done, {"posted": [{"t": now - 4 * 86400, "text": "x"}]}, now, CFG) == set()      # 최근 글이 없으면 AI도 안 부름
     def boom(*_): raise RuntimeError("x")
     monkeypatch.setattr(bot, "ask", boom); assert bot.repeated(done, st, now, CFG) == set()               # 검사 실패로 속보를 잃지 않음
 
 def test_repeat_check_stops_sending(world, monkeypatch):
-    (bot.STATE / "seen.json").write_text(json.dumps({"initialized": True, "posted": [{"t": time.time() - 60, "text": "미 상무부, 칩 수출 허가 재검토 / 주가 하락"}]}), "utf-8")
+    (bot.STATE / "seen.json").write_text(json.dumps({"initialized": True, "posted": [{"t": time.time() - 60, "text": "엔비디아 3.5% 내려 / 미 상무부가 칩 수출 허가를 재검토"}]}), "utf-8")
     real = bot.ask
-    monkeypatch.setattr(bot, "ask", lambda c, p, s: {"items": [{"n": 0, "same": 0, "added": "", "verdict": "되풀이"}]} if "중복 검사" in p else real(c, p, s))
+    monkeypatch.setattr(bot, "ask", lambda c, p, s: {"items": [{"n": 0, "same": 0, "change": "설명만 다름"}]} if "중복 검사" in p else real(c, p, s))
     bot.run("live", CFG); assert world["sent"] == []
     assert "https://www.cnbc.com/a" in json.loads((bot.STATE / "seen.json").read_text("utf-8"))["seen_links"]
