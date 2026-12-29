@@ -1,6 +1,11 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrbkZfWE9nLWlNVGNvcHdTVmdxSGxuMkNGX3BDTHhSSnBmbkJDbTVCNU9WdEs1ZnhBVks3WU1OU01IT29EOExuc0QxT3dNYTlOTFZjLWk2UkdiUdIBX0FVX3lxTFBXc01kU3I5V3FtdUZwSFRqVTQ2RGxLaDNBY2gtZUgzQ0pvQzl6dTdYTmt1TkVHWHFhRndLUWFzZ2JJYTRpVjVVZDhGSFBoWHEwc00taHItYXZobklVZTVB?oc=5",
+"https://www.yna.co.kr/view/AKR20261230017851002",
+"https://www.yna.co.kr/view/AKR20261228105200054",
+"https://www.yna.co.kr/view/AKR20261229052700054",
+"https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
 "https://news.google.com/rss/articles/CBMinwFBVV95cUxNXy11Q1diTHlKckVCeWp4WVNVNnlSa1VfT2dtcVl5c0NDOHJTblJMOGpEQmNhSHYtYUlVcS1mWFNSOEJxSGZ6MjRNRF9NeVU2RjcySVp4MlZuSUVudHpKY3NOVk16bF9JRmpqRldNYzJGUzBvUWJ6ZElxNGtjYXYzcFZ3ZzJBWkI5VTR4OUY2MkNJOVhrTW1VTDF6bVdpWWc?oc=5",
 "https://www.yna.co.kr/view/AKR20261230019800009",
 "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSTcydHk3WU9QVDFvaUQ1d29QQm1mcjB1OFNmek9hTTlBN19yRi1WY21WTzNONE42Uk5CeG9Hc3lhUV9iQ0dwcUhBM1VxeWFiUjBDekFyZU5UdUdFUUJwM3VtSGp4MHl1ZElzTWpvanpGV3FMdGdoV2x0Uzg5Qm5uWTFjQ1l5WTN5QWJuSVk1Yi1fVk1SM0hydllPTWh3U043U0IwOEQ5RlBtZnRrcGhVc1hybjJNTzBMM1d1cQ?oc=5",
@@ -995,14 +1000,14 @@
 "https://www.yna.co.kr/view/AKR20261227000700071",
 "https://www.yna.co.kr/view/AKR20261226052500109",
 "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEFXaE1PRDJXbTNtUk9oZkJqTE5ZYndCNUt2U1I4a2ZQZkZSVGFNOVJxZkhiM1F6SHFMM3BFZXEzLXo1Z0NoYThXMHdjeFc2eTM3VjM1ZkZ5MF95LUpTRzZSc2NvbExpbk5rMmVkdFVEWEpoSER5OThFeW5DaUxhN08xSl9DZ3hSMWlGWTFNeVJ0NDVqcThpNHBLZng2Vnc?oc=5",
-"https://www.yna.co.kr/view/AKR20261226052100109",
-"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUGQ3Y3lLQ0E2RVh2N3lwbi1hS1Uya0dRYnVnbk5UT0ljZ2hNVDZPZlBCeHI4bW9ITjZIZVdRRTZ5anNWYlNTdTdYNnF2QndKaEFMU2FwWmVBeXFBSHNRMG1VeEVHdnVOUEhPTDZFSHgwZU5XWEwtcm9UQ2JhNnd3U1pYTU50RmJvMnFoMWFMS3BIMlhMMzVZNmlnNm1ZLVlOd0VVOGVtNnNIQUVBZ3VZX25ZUDg3bFVn?oc=5",
-"https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-"https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyZHhFSUJ2VktzbUJvY0hPZ3h5eTlNcV93b2pDVzBkUE5qOFl0NWpySkhTV1JpbWdlWUhZRWJ6MnpNQUs4RGNpWVdJRklvMzlYdFHSAVNBVV95cUxNN19URUlMODZMN0NVM1ViODc4clJxZjJGLUxCcy10MjZDaERvd1MwQi1TNkVBZUltcFY3WEV2N3BsTExOQi0yeFQ5YnFxLXVtN2ZmNA?oc=5",
-"https://www.yna.co.kr/view/AKR20261226009651009",
-"https://www.yna.co.kr/view/AKR20261226051100109"
+"https://www.yna.co.kr/view/AKR20261226052100109"
 ],
 "seen_titles": [
+"21bd149ee2972c31",
+"d7110d62366b7598",
+"cc94f3b56e0123f5",
+"98d8954a5069292b",
+"d17f9feb342375db",
 "246b1f6f271442dd",
 "bdea2a1360695bb2",
 "ab49dbea0671e47c",
@@ -1997,12 +2002,7 @@
 "4869811ef8d048d8",
 "28b2fc13641a0794",
 "0c62cc4ddb5594d8",
-"d1b4f5f859d6f39f",
-"96fef355785bf062",
-"b103de49626b36dc",
-"15b992180588786a",
-"4ff09b67d3a6c3a8",
-"1cafbaddc215e3bb"
+"d1b4f5f859d6f39f"
 ],
 "pending": [],
 "posted": [
@@ -2325,6 +2325,10 @@
 {
 "t": 1798581846.3036263,
 "text": "이란 정부, 한국 국회의 청해부대 파견연장 수정동의안 가결 비판 / 이란 정부는 한국 국회의 청해부대 파견연장 수정동의안 가결에 대해 근시안적 결정이라며 비판했습니다. 에스마일 바가이 이란 외무부 대변인은 한국의 결정이 책임 있는 것도 정당화될 수 있는 것도 아니라고 주장했습니다. 수정동의안 가결에 따라 청해부대의 작전구역은 기존 아덴만 일대에서 오만 두큼항 남단 외해까지 확대됩니다."
+},
+{
+"t": 1798585745.6525795,
+"text": "11월 산업생산 0.6% 반등, 소매판매는 두 달 연속 감소 / 11월 전산업생산지수는 전월보다 0.6% 증가하며 한 달 만에 반등했습니다. 소매판매액지수는 1.8% 감소하여 두 달 연속 하락세를 기록했습니다. 서비스업 생산은 전월 대비 1.0% 증가한 것으로 나타났습니다."
 }
 ]
 }
