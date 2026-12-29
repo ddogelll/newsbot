@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261229093800009",
 "https://www.yna.co.kr/view/AKR20261229092900009",
 "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjREcjdKVDExbTdlMF9VaEZTc0dqWlhzZ0toSk45Z3BZZkE4ZmtQZzFyVVVidzBuYmJqbEljM0RYd0VxSlZZQ0JWSGlUVmpKMHBmWjhVaUN0eUxJZnk4YXVBRWdVaXhKclNEN3ZaaUpuZFJra3poTjNWU216ai1ITG5iR24tV3hzWFlQbVRWdUtRbWI5Sjg3OVdzak9Bcms?oc=5",
 "https://www.yna.co.kr/view/AKR20261229079700002",
@@ -999,10 +1000,10 @@
 "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
 "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdzcyLU5hc05BTVVucGVkOW5tZlBhTTMtUkpXSjdldWtfNzhwS0JqVm94X2liaXBnVG5Vb0lKOEpBS3h0STU5YURDVXFvN3VaUlJwZW5TNWtiQTE5V0lndG9KN2tTQXVNYjNnV0JuUGRWVnBOenJ6UXppeHNCYXNubE9TQ0hYLTV2aTUwMU9hdldvUlU?oc=5",
 "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc1hBNi1ka2xhQkMyY1NIYUpWR0ZxUHB3Y0w1U1p3ZzBsRXE3R0pELXVRRDYzUDJZZUlpNjVUZTZsMGxubUpETVRsVk9XSkpOaTcyd0lqWEhGdlRKM2VVaTE3US02VXoxZWtqZDdnYTRSQVk1ZmJnT2pESVk2Qk0ya0gxS0VEa0N5ZGVmNG5JOVEyZTJNLUpGQTM0OUpGbXpJbGlmTUtRXzZMUFNKS2NEamIzbXlGMHJLVWZuSUUwVW53MEN6UE80RkxjdHdrUQ?oc=5",
-"https://www.yna.co.kr/view/AKR20261225001500072",
-"https://www.yna.co.kr/view/AKR20261225001700085"
+"https://www.yna.co.kr/view/AKR20261225001500072"
 ],
 "seen_titles": [
+"bef5bc33af192077",
 "1b60783d934f23da",
 "c1526a22df271b74",
 "8529dc5c676c6ea3",
@@ -2001,8 +2002,7 @@
 "cb44314ef247f186",
 "08145d97b13a8cee",
 "bac54e63183b8f61",
-"a1836133b8e0a1ec",
-"597f59d086222fc0"
+"a1836133b8e0a1ec"
 ],
 "pending": [],
 "posted": [
@@ -2365,6 +2365,10 @@
 {
 "t": 1798512848.6195748,
 "text": "일본 정부, 올해 엔화 약세 방어에 역대 최대 27조엔 투입 / 일본 정부가 올해 엔화의 급격한 가치 하락을 막기 위해 외환 시장에 개입하며 쓴 자금이 최소 27조엔으로 역대 최대를 기록했습니다. 일본 재정 당국과 일본은행은 올 초부터 세 차례에 걸쳐 외환 시장에 개입해 엔화 매수와 달러 매도를 단행했습니다. 일본 재무성 간부는 정부의 외환 시장 개입이 없었다면 엔/달러 환율이 올해 달러당 170엔을 돌파했을 가능성이 "
+},
+{
+"t": 1798515244.3632567,
+"text": "미군, 호르무즈 해협에서 기뢰 부설 시도 의심되는 이란 해상 드론 파괴 / 미군이 호르무즈 해협에 기뢰를 설치하려 한 것으로 의심되는 이란의 해상 드론을 파괴했습니다. 중부사령부는 이란 이슬람혁명수비대가 띄운 해상 드론을 항공기로 타격했다고 밝혔습니다. 미군은 해상 드론이 파괴되는 모습을 담은 8초 분량의 영상을 공개했습니다."
 }
 ]
 }
