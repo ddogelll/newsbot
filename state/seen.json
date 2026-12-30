@@ -1,6 +1,10 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.mk.co.kr/news/stock/12246675",
+"https://news.google.com/rss/articles/CBMipAFBVV95cUxPR25rVGh1S3VkOW9WY3ZUaC1hM3lHUnlLSlN2Qmg2ZURWZUxfbXNzS1dfV3NEQk5lMEJHSTg0c1NLRnhOTGVZeXl3OUdvckdGU3Jib185N0VXTng3bzY0M09tVWtMdDhqUF95aW10S3dmTkcxY0RWYUFrX0VXbTZONWprcFZpUVlKLTk5TjktSDdxMjN0dXgzRkJIVGFXNUlFZkUwNA?oc=5",
+"https://news.google.com/rss/articles/CBMijwFBVV95cUxQbV9Ed0lqZTU0WnJhNXNiLTZxZ19SeFF4NVNfeDhvNmh2WU5rYzk0YllCcHBJLTBTZ0lpeTQ2ZjBpSURWc1BxV2NMTU9ycm51S1FOd05sam96bUVBdWZTRWZTZE5NSzZ5emFSV1YzbDR0RXUxYmNBekZ6S21xbHVVS004OFZ6WDJhdnlwTU1Mcw?oc=5",
+"https://www.mk.co.kr/news/stock/12246674",
 "https://www.yna.co.kr/view/AKR20261231027900030",
 "https://www.yna.co.kr/view/AKR20261231026700017",
 "https://news.google.com/rss/articles/CBMingFBVV95cUxPdU1oLWgwSnRDeTB6VW9oc2JIM1hld2ZScndvaWN4RHlmRnVTX2Y2V0llb2pHU29fNmJUTnpFVGRHMjVQYmtQc3RwNTJWa0R3dGpxNU9WemtlbENEc3c2UTBLREZTNDdPZUl4VE52WjludzFEdGlTcG8xRkpSaWhQeGFSY3lNcWRVZ0I1MVpqeGtvX3V2UEE5Mm5sSndDQQ?oc=5",
@@ -996,13 +1000,13 @@
 "https://www.yna.co.kr/view/AKR20261228149700009",
 "https://www.mk.co.kr/news/economy/12244445",
 "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1peGhkLVgyNklYa3BGWTFmRm5ZakJrdDhkbGozcDRCVDZlQU1aSGJkMG1SUUYwckp5bWU2U3g5QXBfUGxtWEVKZ1Q4c3lzTzZMemhxVzd3?oc=5",
-"https://www.mk.co.kr/news/economy/12244422",
-"https://www.mk.co.kr/news/economy/12244439",
-"https://www.yna.co.kr/view/AKR20261228147200009",
-"https://www.yna.co.kr/view/AKR20261228144600073",
-"https://www.yna.co.kr/view/AKR20261228127252009"
+"https://www.mk.co.kr/news/economy/12244422"
 ],
 "seen_titles": [
+"8b5b376b44084187",
+"56a83fa789390db0",
+"8d9bdb1d535a0042",
+"be5b5ab3bfb00e96",
 "401aff6e06ca34cf",
 "bc662f7db70c89b1",
 "237dfcf4787234ad",
@@ -1998,11 +2002,7 @@
 "b7ee8e1a0223f287",
 "809e17b9f512fdc4",
 "8cdfda502c6e4665",
-"d4b22d191f2830df",
-"f4a057ac3a66773e",
-"f59e3ca11579e5c2",
-"437e407b63a1a029",
-"60a27df3608c6f4b"
+"d4b22d191f2830df"
 ],
 "pending": [],
 "posted": [
@@ -2293,6 +2293,10 @@
 {
 "t": 1798672163.159809,
 "text": "러시아와 우크라이나, 새해 맞아 48시간 일시 휴전 돌입 / 러시아와 우크라이나는 모스크바 시간 기준으로 31일 오전 0시 1분부터 48시간 동안 휴전에 돌입했습니다. 양국은 전역의 전선에서 모든 종류의 무기를 이용한 공격을 전면 중단하기로 했습니다. 러시아와 우크라이나는 각각 전쟁포로 350명씩을 돌려보냈으며 31일에도 추가로 포로를 교환할 계획입니다."
+},
+{
+"t": 1798675145.2152338,
+"text": "미국 30년물 국채금리 10거래일 연속 상승해 연 5.47% 기록 / 미국 30년물 국채금리가 10거래일 연속 상승하여 연 5.47%에 마감했습니다. 이는 1981년 이후 45년 만에 처음 발생한 일입니다. 애틀랜타 연방준비은행은 미국의 4분기 성장률 전망치를 1.5%에서 0.8%로 낮췄습니다."
 }
 ]
 }
