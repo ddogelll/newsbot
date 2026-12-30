@@ -1,6 +1,10 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261230152900062",
+"https://www.yna.co.kr/view/AKR20261230154200003",
+"https://www.yna.co.kr/view/AKR20261230154100008",
+"https://www.yna.co.kr/view/AKR20261230146351002",
 "https://www.yna.co.kr/view/AKR20261230149600371",
 "https://www.yna.co.kr/view/AKR20261230144051004",
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFQUhTOFdRV1dRTjk2ZE1odVN0Qm1zaENqOTZ5NmV3SV9oRmFUTG55YjBrVm9mMm1wNk03RzJQWjdEYk81UkdkcFVMUTJ5NkxESUlCLWlrN2l4QdIBX0FVX3lxTE51bEE0LXV0YWdvZmN1NTItU1RySHN3dm90RmsxNzd2aVZzZlRBOFE2OUhyOEFka3l5LXhnOWNLNXh6YllBSVZLY3RhNmRlTWZnQzVyVzRkeXhZWGVmWEhJ?oc=5",
@@ -996,13 +1000,13 @@
 "https://www.yna.co.kr/view/AKR20261228021700003",
 "https://www.yna.co.kr/view/AKR20261228020600008",
 "https://www.yna.co.kr/view/AKR20261228021000008",
-"https://www.yna.co.kr/view/AKR20261228022100051",
-"https://news.google.com/rss/articles/CBMidEFVX3lxTE51YUVpQV9zQTk2cUZESzl0WUt6bXh3Z2Z3bnRsS3E3MlNxcGU0SExBNXppTGpKaFUtUF9sY3ZEWFd0aXAtRkUtTXhIRkpjY1lCSFFyNUFETzc4dGJQQ2JZN3JGUXZJcFdtY1BnRjdHWjVKVkNl?oc=5",
-"https://www.mk.co.kr/news/economy/12243855",
-"https://www.yna.co.kr/view/AKR20261228020100009",
-"https://www.mk.co.kr/news/stock/12243854"
+"https://www.yna.co.kr/view/AKR20261228022100051"
 ],
 "seen_titles": [
+"ac54c228b2088d98",
+"76c6c5a18bf4e77c",
+"a22be06162139187",
+"1cd3220f70e9d3a6",
 "10551b2097c65b41",
 "a69568f17ef2a7b5",
 "0f322c9216565a6e",
@@ -1998,18 +2002,10 @@
 "15c2d2a3bf61a8be",
 "3ca44dc8f12db9a7",
 "1f890365bc9bdb41",
-"9605b0bcd722bfce",
-"94520c89f27707b7",
-"449af76cc32741aa",
-"8ca94fafc29bd0c2",
-"0c68c45d8e4eeae7"
+"9605b0bcd722bfce"
 ],
 "pending": [],
 "posted": [
-{
-"t": 1798013945.6133611,
-"text": "국고채 3년물 금리 8개월 만에 최저치 기록 / 서울 채권시장에서 3년 만기 국고채 금리는 전 거래일보다 1.2bp 내린 연 3.463%에 장을 마감했습니다. 미래대응기금에 대한 수급 기대감 등이 작용하면서 국고채 금리는 혼조세를 나타냈습니다."
-},
 {
 "t": 1798016647.4961576,
 "text": "이스라엘 총리와 미국 대통령, 이란 핵무기 저지 공동 실무그룹 신설 합의 / 가디 아이젠코트 이스라엘 총리가 도널드 트럼프 미국 대통령과의 첫 정상회담에서 이란의 핵 및 비재래식 무기 개발을 저지하기 위한 공동 전략 실무그룹을 신설하기로 합의했습니다. 아이젠코트 총리는 약 440㎏의 고농축 우라늄을 보유한 이란을 경제적 압박만으로는 멈출 수 없다고 밝혔습니다. 트럼프 대통령이 예고한 내년 이스라엘에 대한 군사원조의 전격 중단 가능성"
@@ -2293,6 +2289,14 @@
 {
 "t": 1798617246.9659867,
 "text": "내년 고용허가제 외국인력 도입 쿼터 7만5천명으로 확정 / 정부는 내년 고용허가제 외국인력 도입 쿼터를 7만5천명으로 결정했습니다. 제조업 5만명, 농축산업 1만명, 건설업 2천명, 어업 7천명, 서비스업 1천명으로 구성됩니다. 인력난이 심화하던 석재채취업에 고용허가제 외국인력을 시범 도입합니다."
+},
+{
+"t": 1798618767.5066998,
+"text": "SK하이닉스, ASML과 9조 3천억 원 규모 DUV 노광장비 구매 계약 체결 / SK하이닉스가 네덜란드 반도체 장비 업체 ASML로부터 약 9조3천억원 규모의 심자외선 노광장비를 구매합니다. 총 취득 금액은 약 9조3천135억원으로 2025년 말 기준 자산총액의 5.3%에 해당합니다. 거래는 2028년 12월 31일까지 약 2년에 걸쳐 진행되며 장비 도입과 설치 및 개조 비용이 포함됩니다."
+},
+{
+"t": 1798618767.5066998,
+"text": "강원랜드, 2천741억 원 규모 자사주 전량 소각 결정 / 강원랜드가 창사 이래 처음이자 공기업 최초로 현재 보유 중인 자기주식 전량을 소각합니다. 소각 대상은 발행주식총수의 8.04%에 해당하는 보통주 1천720만6천276주이며 장부가액 기준으로 약 2천741억원입니다. 소각 예정일은 내년 1월 15일이며 자본금 감소 없이 진행됩니다."
 }
 ]
 }
