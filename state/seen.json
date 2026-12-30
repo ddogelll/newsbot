@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261230170200108",
 "https://www.yna.co.kr/view/AKR20261230168600109",
 "https://news.google.com/rss/articles/CBMikwJBVV95cUxNSF9uamw1X1JjNVpRT0JvQktBbWpvSEJDV25GbGJTVEFMMTNPbVZZNk96RVFCQVVRZXFESnp0WHJrdkR2clQtMWhqV1ZlMjJ0NklhVEIyTlJlSTU3U2Z2VEFaQXBpX25vYk9qRDFxeEN0X2pMTENSb25DdlVtV1lLbGJPbzczdWV0WmxraWZEcFJ3dWU5TzZwdHhaNHVQSWhQZnFiVzJONUh2Q1JOQS1NQVlZVExQcXZVOGt2U0tkR3ZyQlNxTXZLSG9CdkJ4UTB6N1NRbjMwNlkzMEFZRjcxX2FOb216cmR0enRYOW1VbmhrSFlCU203UmJpLU1lUlE1SUZzVS1wd3BLSFF2bndOcDdWVQ?oc=5",
 "https://www.yna.co.kr/view/AKR20261230167800009",
@@ -999,10 +1000,10 @@
 "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3J3MFVLeVJQblU1Z2tDTFgtTW5LYzJHV21lQkotT0NuUlJsSDNGWFc5ejFGVmxkNWVpNmhoQm1ZX0xyWXZZTW9CRnRpem1LWi04N0lrbUl2XzJVTnNpWmplSmRRMHd6cFM4ZUhMM1l3aXpZMnVLSThsQ0ZKa09IMUJoTkNkTDVwbHdsQll2NDY?oc=5",
 "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLWpWR0cwLVVpQ1ZVX20xbmhySW42ZS1sVjBOdThOSk5vYy10UWNkNnFYT2MtcnJ0Wi00WExDM1FpTlZJNFJSVWxhSDloY0VhblRYV2YwQXZlSTZtU25UZ0JGNWthYzhWdFNwZnZ6Y2lPSDFnNWNkbUZpRWZZTE1IQmp5QjRsOXlPQzJsVXZSMG5MM2dzV1hfOGlFSjhJMGRxVE0wQmRBNU5vWFJweS1fZG0xdUJSeEttdnBIWnpqQXBFalppSzlkOU5WOXF0VXJNNFV0SS1Ed9IB3AFBVV95cUxNRGEtVUNBVm5RcUlIWDJwQ1FtLTlfOXZVXzlreC1HNVRja1FwZWt1U2lNMFNzZ0ViSkF6MXNZS1BFMndtNU1XSk9FZE9lY1dWV2Fla2FqWWJCcDdqRF9ESVkzajlLRGZIYzFOdXk0dUNMcVRMRkhqOXBPWnV2dXNCUHpYaGNpaUU1OWljUmxEQ3JzR2U0dzJhMG8tZE1UY1AyQlF1aTVJaHlFVFFVaEtfdTFnSXpyMjJaU01iREdoaC00akF6dlplS0UwN2FxYi1WWHJFQjFDUDV4RU9s?oc=5",
 "https://www.yna.co.kr/view/AKR20261228034100008",
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zdzQwcUhhOE1pV3VwQ3cwSjFPUXljZTZYbnVQazVzYXZmS2RZTTVTLVV4WEdLOWE0VWtfUU93RzBlMUJ2UWlkdHlxS2JBN0czSzIyZXJacmlmZw?oc=5",
-"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlWElvMGdSR3FQVlNCUGc1d1BQbm42Y2wwenhIODZ2eGRkQlE3Q0FIVlNmdzJsWjZNOGVvVVpFb1l5UF8xZVExWm9jTGVxSzdIM2R2M2thLUw2M1B2Wm9sWjQ4WnZybVJW?oc=5"
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zdzQwcUhhOE1pV3VwQ3cwSjFPUXljZTZYbnVQazVzYXZmS2RZTTVTLVV4WEdLOWE0VWtfUU93RzBlMUJ2UWlkdHlxS2JBN0czSzIyZXJacmlmZw?oc=5"
 ],
 "seen_titles": [
+"1bd6b308a1da43e2",
 "911e78e4bbeb1126",
 "8141e1f4babd8a8d",
 "275195b4a28c29b2",
@@ -2001,8 +2002,7 @@
 "5bb8036f13e88a8b",
 "f65755088f3b0751",
 "bb0d04afcdc89c27",
-"a321c118b3995f8c",
-"0739e37973ed1607"
+"a321c118b3995f8c"
 ],
 "pending": [],
 "posted": [
@@ -2297,6 +2297,10 @@
 {
 "t": 1798620844.368511,
 "text": "공정위, 포털 및 간편결제 사업자의 정보유출 면책 약관 시정 추진 / 공정거래위원회는 주요 포털과 간편결제 서비스의 불공정 약관을 시정하도록 했습니다. 네이버, 카카오, 다음, 구글, 네이버파이낸셜, 카카오페이, 구글페이먼트코리아 7개사가 대상입니다. 앞으로는 사업자에게 귀책 사유가 있는 경우 개인정보 유출 피해에 대해 책임을 지도록 약관이 바뀝니다."
+},
+{
+"t": 1798625065.9463608,
+"text": "튀르키예, 러시아제 S-400 국외 반출 완료하고 미국에 서한 발송 / 튀르키예 국방부는 러시아에서 들여온 S-400 방공미사일 시스템의 국외 반출을 완료했다고 밝혔습니다. 튀르키예 국방장관은 이와 관련한 서한을 미국 국방장관에게 보냈습니다. 미국 정부의 확인 절차가 남으면서 F-35 도입 논의 재개에 대한 기대감이 커지고 있습니다."
 }
 ]
 }
