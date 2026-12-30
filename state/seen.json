@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261230140100002",
+"https://www.yna.co.kr/view/AKR20261230062552071",
 "https://www.yna.co.kr/view/AKR20261230139800002",
 "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcXdmNnVBNUFKa0Zxd29ncmlnZF9NQmdwWkZBUmJBWDFwMWpOVlRFZTlhNV9MYjlPUzZmUnB0Q0pBeG56TDZaWkRxM2Q3MmFXUE9zUDM5Rkh1X0xZd3BoTjlkaUhoMGdHOThTeVJLcmFFREZFbG83LWNMN3RYSkJMdXdBVnBlUDZ0cGFwSG5tLV9nb043MTJkNm40TG1RLXo2VDhSd3dlcw?oc=5",
 "https://www.yna.co.kr/view/AKR20261230133751008",
@@ -998,11 +1000,11 @@
 "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MUktyS0MtYWRKLWtUUHBBcVVlaEVHdnpHcFN0LW5CaFREUm1SbHl6a08xb3daMEs5LUVSX0VpbmV2WTZqX185eldBRkktbTYtR3JHQURB?oc=5",
 "https://www.yna.co.kr/view/AKR20261228008200071",
 "https://www.yna.co.kr/view/AKR20261228006800099",
-"https://www.yna.co.kr/view/AKR20261228007700071",
-"https://www.yna.co.kr/view/AKR20261228006600071",
-"https://news.google.com/rss/articles/CBMie0FVX3lxTFBrSUx4VXpNTVg5UG9FQk1HVHEySFVxRlUwZmRSYm1hT3E0cVJoWnpVMnV0cTBEQzVWQmtwckZtM2V1d3lfcE10UUt2NGcwejZSU3RVaFZJVE1BNFpZV1F6RTNLLU9INFA2X290bUNOTFhILWhlem9GTkNzVdIBgAFBVV95cUxNNWhsZktlR0hNT3dXLXpNS0EwMFNTemtTamxqWVVBZnVZZFdQbDREbHJoa29RTFd4ZnBBY0hNRnhUMUhWZ3phbmZlTWRyVk9Rc1JlbUFsdm8xQkJZalNvN09mWmg1Ymc4TjJNeGpVZEJ2TGQxdk9henZrUFR3NEl2Yw?oc=5"
+"https://www.yna.co.kr/view/AKR20261228007700071"
 ],
 "seen_titles": [
+"6be6d43eefb30241",
+"8ff3bc632bfa9d9b",
 "d889cdddb36e52ae",
 "a01debd85948f678",
 "f6cfd026c8ef935e",
@@ -2000,9 +2002,7 @@
 "1be0654fa7a244c0",
 "d94a28227a54da94",
 "6e13ade6965d6890",
-"654dd5c155a9c2be",
-"945398d4e5ed41e2",
-"75269ac4afc31f97"
+"654dd5c155a9c2be"
 ],
 "pending": [],
 "posted": [
@@ -2293,6 +2293,10 @@
 {
 "t": 1798613344.8762417,
 "text": "러시아 새해 휴전 직전 공습으로 우크라이나 광부 223명 지하 고립 / 러시아가 새해 휴전을 앞두고 우크라이나 곳곳을 공습해 광부 223명이 지하에 고립되었습니다. 수도 키이우 교외 지역인 보리스필에서는 공습으로 1명이 숨지고 1명이 부상했습니다. 우크라이나 에너지 시스템 공격으로 키이우와 하르키우 등에 광범위한 정전이 발생했습니다."
+},
+{
+"t": 1798615443.3191385,
+"text": "신한은행, 잠실 스포츠·MICE 복합개발에 4조9천806억원 금융주선 완료 / 신한은행은 서울 잠실종합운동장 일대를 개발하는 민간투자사업의 대표 금융주선기관으로 참여해 총 4조9천806억원 규모의 금융주선을 마쳤습니다. 이번 약정은 국내 민간투자사업 금융약정 가운데 최대 규모를 기록했습니다. 전략적 투자자의 출자금을 포함한 총 민간재원 조달 규모는 약 5조4천397억원입니다."
 }
 ]
 }
