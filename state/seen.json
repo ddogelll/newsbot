@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261231005500091",
 "https://www.yna.co.kr/view/AKR20261231005400075",
 "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzhhQWJzbWliTktYWDViQVdYb1pzWFI3dVlrMmNjcDlDeHU4SERCd2ZCNF93Q0ZBR1FyWkVWam5yRWJ0cERwcFAwNVFnQUtYT0YyNGtlX2hsSVlCX3l3NEFoNUE5N1VRYndtWkpWM2lUaDJOSHZrcjg4UFlENGZVOTNkMDl4Rm0xanRYWG1tUWl1UQ?oc=5",
 "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
@@ -999,10 +1000,10 @@
 "https://www.yna.co.kr/view/AKR20261228117000004",
 "https://www.yna.co.kr/view/AKR20261228065351002",
 "https://www.yna.co.kr/view/AKR20261228113900009",
-"https://news.google.com/rss/articles/CBMib0FVX3lxTE16M3FMTWdlaW0wRm8yVEFaS05iQ0JrUmNITFc2ellCN09kcGdoSnd1X2pCdkRfd2J1OTVyYW81czZiUmFET0lmb0ZUbEZiclE1Z1FScHR6NXZqcTFINlZvcEJBY2IxbjVVd1hMNVM0WdIBc0FVX3lxTE92ZlFyQm9ZaGdZNm9YUENPdC1kOWVnRHNvRGFrTkJUc1FFdHdPTWdtVU9pbWl2cDJ4ZTZOZnRYYW45MUxQQUJwYWFrdEtmLTQxTk9NNUhfTnhfYTIxbnRNWElxV2VkLXlpbXNNb0dXNzVRMjg?oc=5",
-"https://www.yna.co.kr/view/AKR20261228111000009"
+"https://news.google.com/rss/articles/CBMib0FVX3lxTE16M3FMTWdlaW0wRm8yVEFaS05iQ0JrUmNITFc2ellCN09kcGdoSnd1X2pCdkRfd2J1OTVyYW81czZiUmFET0lmb0ZUbEZiclE1Z1FScHR6NXZqcTFINlZvcEJBY2IxbjVVd1hMNVM0WdIBc0FVX3lxTE92ZlFyQm9ZaGdZNm9YUENPdC1kOWVnRHNvRGFrTkJUc1FFdHdPTWdtVU9pbWl2cDJ4ZTZOZnRYYW45MUxQQUJwYWFrdEtmLTQxTk9NNUhfTnhfYTIxbnRNWElxV2VkLXlpbXNNb0dXNzVRMjg?oc=5"
 ],
 "seen_titles": [
+"8241fa5583a48905",
 "7c2607ec6d74f631",
 "9957002010bac293",
 "a316de4b586303e3",
@@ -2001,8 +2002,7 @@
 "7ea8726fc120c262",
 "b67ca604202774d4",
 "f16c4d6988282e18",
-"f759ee1da5274db1",
-"a8e6159644cbe44d"
+"f759ee1da5274db1"
 ],
 "pending": [],
 "posted": [
@@ -2297,6 +2297,10 @@
 {
 "t": 1798656546.400818,
 "text": "오라클, 오픈AI AI 칩 구매 위해 21조원 대출 조달 추진 / 미국 정보기술 기업 오라클이 오픈AI가 자체 설계한 인공지능 칩 구매를 위해 21조원 규모의 대출 자금을 조달하기로 했습니다. 오라클은 오픈AI의 데이터센터용 AI칩 할라페뇨 구매를 위해 브로드컴에서 연 5.5% 이자로 157억 달러를 빌리기로 했습니다. 오픈AI는 이번 거래로 고가의 엔비디아 칩 의존도를 낮추고 연산 비용을 낮춰 적자 폭을 줄일 수 있을 "
+},
+{
+"t": 1798661344.997573,
+"text": "스페이스X, 앤트로픽 AI 무단 도용 적발로 주가 하락 / 스페이스X 엔지니어들이 앤트로픽의 인공지능 모델 클로드를 자사 모델 그록 훈련에 무단으로 도용한 사실이 드러났습니다. 앤트로픽은 스페이스X 측에 항의하고 스페이스X와 테슬라 직원들의 클로드 접속 권한을 차단했습니다. 이날 스페이스X 주가는 전일 대비 3.6% 이상 하락해 미 동부 시간 오후 2시30분 기준 149달러선을 오르내리고 있습니다."
 }
 ]
 }
