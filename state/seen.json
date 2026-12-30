@@ -1,6 +1,13 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMilgFBVV95cUxNVnlVaFZHM0VBX0tELUFDVnpKQXdhdjRBRWtOSU5CYW1KeHB3RHROckJ6VG5HQktIalJLMWlNNmktNmVYX3dCNVZSalpRMnlkSE9DWlpMd2tqQUlZMlhDZlZwRnpOSzQyZi1sSDluSWpFa0ttdXVyV0VzbHdTdloxQXpaWnJKTy1SbDJYZXRKWERfd0hfaEE?oc=5",
+"https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+"https://news.google.com/rss/articles/CBMikwFBVV95cUxQZzZxNnJ0YkdOdm96MDY2OHRNUGp6ZzI1OFpicFZqSWpMZTU3QUlmQUl4ejhldVFUYXdMWDBCVGFBcUdtRGtjdFVzeWV4LUpnNnlLalMtdHlfeUVYa05VVUFOZTVqQWFfb0F6dmk4Rjl1NWJ6eW0zV1dFTTREV3JCZy1jb2tNYzVXTTNBdTktdzlaN0k?oc=5",
+"https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+"https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
+"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRjhDb0gxWmZfYjVPWGlRUmNoU21pS0tENlgwS2pYTWd1N3ZNbm16VWdwcm0yaUxkNEliTU9XM29ZdkEzc0cwcGpPQzNSdHoyQ3A1SGowanp2ckcxU3pDV0dvZXZORWc5X0FWRG9yWHc0WGZKVTZTQUV4c0hyVDJ2NlBrVmdXM0Vhd1F0VVJtZF9UbklUNmo3R1JQbHdhc3MySmlIWlp3UEtXaVFrbG5ra3RCMUVXc016Y09DRWxLWlQ3X3ZfODNWYVNFbDZzOW5MSm01a2lwc0VZRkFiTU9N?oc=5",
+"https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
 "https://www.yna.co.kr/view/AKR20261230177000009",
 "https://www.yna.co.kr/view/AKR20261230176700083",
 "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRWc1QU92UWwtUFhTdHdNaFlPSlRZck5paVc2VXB6TjZXMmNfbVFhV3BmYjRYTklla05PeWtwVHZyTnZiN1g0WURFWklNcG1tSlBBZ1BhVkZXQ2FhUGRkWGotLU1mdnBrNHowNlZPaVRoS0lRUDY2YW5laFZwZEFlMmcydF95YndMeDdRMXo4RnhsSVVhSkR5UUxKQ0VjN0hKcnBMckM5QXNCU08tTTdVc3JQamJMLUhxVURLQ2l1RTNPUkhMSWhhcFQ1d09qQQ?oc=5",
@@ -993,16 +1000,16 @@
 "https://www.yna.co.kr/view/AKR20261228048700052",
 "https://www.yna.co.kr/view/AKR20261228043600017",
 "https://www.yna.co.kr/view/AKR20261228032251008",
-"https://www.yna.co.kr/view/AKR20261228035300017",
-"https://www.yna.co.kr/view/AKR20261228041000008",
-"https://www.yna.co.kr/view/AKR20261228044600002",
-"https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlJIdlNrV21iRDBNZEVXVmpWZlRwMVBtWGlfNXBRdm5lTFc5a3FHaXpJN2VsUElHSUo5SHM3OE51ekVQV1VhNVVUdjYtaTdHZmlUUGZpUmZnRE9zWGdOLUQ2RXQ2bHlSdlJqZ1NfU3J5ZGxiMUNxZ0o2dklHZ2Q0bmlTRnYyTVROOVlzRjlvUF9GMmFsaEdpb2NGVC1rOE13N2w5cmFpek5zY21wdlR5SHJDTUx2UWhJaEJyaXhR?oc=5",
-"https://www.yna.co.kr/view/AKR20261228040400003",
-"https://www.yna.co.kr/view/AKR20261228044000008",
-"https://www.yna.co.kr/view/AKR20261228029400009",
-"https://news.google.com/rss/articles/CBMiYEFVX3lxTFByT2NrUjRYWmF1QjdoeExPdmo4ZEg2bi10R0YyZVNfYUFxckZHanpHV21MMzdZcEUwWXlMcmlQZXRmTUhDTEs4ODlkdE1UM2UyOE5Rd1ZWUFVNcG9RcVVDdg?oc=5"
+"https://www.yna.co.kr/view/AKR20261228035300017"
 ],
 "seen_titles": [
+"6f26eb8f4188e1c0",
+"e39577e1970d01c8",
+"5ef296c704299261",
+"982807b5000b2b31",
+"79ae1ef536b91d63",
+"47f4c73b30a2aad4",
+"1185ea1288eb3fdc",
 "dbaad88c1956e89c",
 "b35a809b7dd27ac5",
 "1109871d954da2d7",
@@ -1995,14 +2002,7 @@
 "141a8670d097131e",
 "280b92ccb4198456",
 "e5a9ed2fb6e2bc0a",
-"59b9add7e408557c",
-"03b637c8bae1a737",
-"bf844d0c5ab29de7",
-"5d820343efa1f955",
-"b10551ce73be547f",
-"98574a5df5c1f056",
-"60f0ae820fbb6c16",
-"05fc30b8ac2eedec"
+"59b9add7e408557c"
 ],
 "pending": [],
 "posted": [
