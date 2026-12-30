@@ -1,6 +1,9 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HRGJNeEh5LVFsMzZ4VFlBV2tIcDBwdUlCMVhqX1lKbk13MElUOHpWVkxESkFweEVGVFAtdEprRUtQa1pqVjFuaWJjdGdmWVA4Mi1RYk1STmdjZFE0blNYeml3?oc=5",
+"https://news.google.com/rss/articles/CBMijAFBVV95cUxQWG02Vy1oYnh1cHh4VHAzVjJFRkc2aDRxUlNxYUpnbHZoN1duY3BvYWZRelFiR0J2Nmw5U0Q2THEyODlEbnBVZjhtR2RGRE9hNUJUbWtBZHdRUVZCWElSVl9aNGFoVFotaDBqd0NPVU5lMDVBVlczR19DZU54Vjl6N2dadFUyQ3gtU0QxaQ?oc=5",
+"https://www.yna.co.kr/view/AKR20261230062500071",
 "https://www.yna.co.kr/view/AKR20261229162900530",
 "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU3E4bkg2enVMQUNwd3lSWndMOFc5UTBKWkJSTmJDQW5RbFB6TTVzWVN4T0xyOHB0VW9raUMwZTVfSUxGVk9oSlRISUJ4YU84UWcwcktyZ3Zyd3FwYkpxWEFxMWNfd0UyejBmTEhQY3B5QzBVaFppRWNHVDJuUzRpXw?oc=5",
 "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54U0czM1BpZ3pBMFIyN2JXTV9WRXVBMFg4bVdxMmlSYTloTWxKSzY1LWgzVlFPNkZNdkotbVItQUpLd0RDR0ZYZmpqS1dnNzhkZGFYcUhWNy0tbjdQWTlUTNIBeEFVX3lxTFBjeFR0MDU5TTdKYlhhTHJzeXBKWV8tZXVRWEs2Q2ZQajBZRVN3U3VEY3JiN0RpeDFOdjhlSWNVUXA2ZE41dW9NVHNSdHViQS10aEtscGtyVmVkVHNQRVBENzI0T2IzWHY1WUdXVHhMb0lWYnhfNXYzWQ?oc=5",
@@ -997,12 +1000,12 @@
 "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVWhEZm53S0Q4M0hud1dMaF9ZeG9aLWtyYUROemFWSXBaVEMtcnR6cGJQRUI4dmZtb3c5SnhUTWFiZ3dtX3hDWTVORXcycHFfeGZQd3lkMkIxV1NJVl9lcWdyTlpEdGNVZzk3ZG5QRFhFc0loeC1YbVYtUjRqRXlqYlBFZkpnRjd4bDB3VzlVeDRNbVJEeTJ3b1JoeGt4cTZ0Q3ZSckFSOTBsMjhOQUNMOFd2UnpXWE9xVEJlMjBSVUZFU3VONHNEc21PUXZ6Z1NpWmIyVURJc1ZZZjEwREJEeA?oc=5",
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE10THVQRGdkZzU0VThISEI3Wkw3YjFmZTU2RGxMSTk1NTQ2OW5oRzRYR0xXajYwNlJnRklLaDRmV0VZdGxVYmx1eDRlNzV5c1Niei1tMkkyOWUtRC0tZGxFbks5Zl9wZGJoYUFvd0c3TWs5c0dBdDZxVlB30gGOAUFVX3lxTE1wVjlsUlhKcWhNWTQ3V0F4b2RtWHN2NkY3ZVpLQ1JLTVd5QVJRako5WHp5MzBRc2Jib2MxMHJlcG9DTkdrZmlCejdFQlZQaHJaUmptc0hRa0tWbG9CcE5fdEh0Vkg5MFZnQVZKMVZ0U2dCSmV4bDlRYWc2Z01vRFhuWmhwaXdoUDZqOGlJcHc?oc=5",
 "https://www.yna.co.kr/view/AKR20261226048700002",
-"https://www.yna.co.kr/view/AKR20261227024300505",
-"https://www.yna.co.kr/view/AKR20261224144700030",
-"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RbHQ3UVM3ZFVlcWFSOVEzWWRfZ2lrSkFvUmpUU1lRRHdnTlVLS3ptVTFPbkdRYW5jdUVFalg1RzY2dThVeUtOYk1oLUtMVGl0Rmc?oc=5",
-"https://www.yna.co.kr/view/AKR20261227026200001"
+"https://www.yna.co.kr/view/AKR20261227024300505"
 ],
 "seen_titles": [
+"8a0684a9ac0c4cf3",
+"42929a0680c93422",
+"e374acdd4e577e9b",
 "cdf77b4e8dd18c53",
 "05e93509259ea318",
 "9e335f74d6a3dd9b",
@@ -1999,25 +2002,10 @@
 "a6b251dbd26acdda",
 "304dc08195ae65bb",
 "604ae9389d5056a1",
-"52fa909e4fb13cc6",
-"f604f3ca95dee801",
-"65c45439e17aeeee",
-"2503fd4f68106a1c"
+"52fa909e4fb13cc6"
 ],
 "pending": [],
 "posted": [
-{
-"t": 1797989646.7433155,
-"text": "정부, 금융권을 시작으로 의료와 국방 등 산업 분야별 국산 AI 반도체 도입 확대 추진 / 정부가 금융권을 시작으로 의료와 국방 등 산업 분야별 국산 인공지능(AI) 반도체 도입 확대를 추진합니다. 과기정통부는 23일 금융 분야 간담회를 개최했으며 BNK금융과 KB금융 등 금융사 11곳과 반도체 기업 5곳이 참석했습니다. 과기정통부는 내년에 AI반도체와 서버, 소프트웨어, 서비스를 통합해 산업 현장에 적용하는 풀스택 레퍼런스 사업을 새롭게 추진할"
-},
-{
-"t": 1797989646.7433155,
-"text": "인텔, 엔비디아 부진 속 중국서 새로운 AI 칩 대규모 구매약정 확보 / 인텔이 중국에서 자사의 새로운 인공지능(AI) 칩인 크레센트 아일랜드에 대한 대규모 구매약정을 확보했습니다. 바이트댄스와 알리바바, 텐센트 등 중국 클라우드 서비스 업체 3개 기업은 크레센트 아일랜드 칩 200만 개 이상을 구매하기로 약정했습니다. 미 의회가 21일 새 반도체 수출통제 법안을 통과시켜 도널드 트럼프 대통령에게 넘기면서 이번 인텔의 기회에도 "
-},
-{
-"t": 1797989646.7433155,
-"text": "코오롱생명과학 충주공장, 미국 FDA 실사 지적사항 없이 통과 / 코오롱생명과학은 충주공장이 미국 식품의약국(FDA) 실사를 지적사항 없이 통과했다고 23일 밝혔습니다. 충주공장은 고지혈증 치료제 원료 피타바스타틴 칼슘에 대한 FDA 허가 전 실사를 마쳤습니다."
-},
 {
 "t": 1797994446.5219376,
 "text": "중국 정부, AI와 반도체 등 국가 중대사업에 민영기업 참여 확대 / 중국 정부가 인공지능(AI), 반도체, 항공우주 등 첨단산업 분야 국가 중대사업에 민영기업 참여를 확대하기로 했습니다. 중국 국가발전개혁위원회는 민영기업의 국가사업 참여를 확대하고 공정한 경쟁을 보장하는 방안을 발표했습니다. 사업 발주와 입찰, 자격 심사, 자금 지원 등에서 민영기업을 부당하게 차별하는 행위를 금지하기로 했습니다."
