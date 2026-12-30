@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261231003700091",
 "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDVERXY2eXk2dFhEOVJ4MlBZM1pXZWJLYVk1dmt6OUJTQklKN2RGaUZVSDM3bzlCaWVjdzlmUXUzNG1xWGdCZHlYUUZtQnZDYnEtU3F1NDJHSVpDaWhKRHN2aG5XcDR3V0hYZFk0YmU0UkpLMmFLNnpGQTRSa2xjM08tLXRyWlcyVlFtcF82ZmhEYVZzalZTSmhrWm5EWUNFaWVMUktWbWFIQ1B5Snc?oc=5",
 "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT0VtQkhXeFp3cUFYQ1BXckFPSXkyR2JkQzg5cDkwY2F2Q1dEQUh2OEhjd2N2LWw1Y08wN19mQTZYTzRpTG1RWGdpUDJUcEZjMmIyZThMa1JNZkRTV3hGSTFsYXRnR3ItRDU3aE1OcXRfaEp4T0RtQ3BGcTJINlZPSFB5LXB6YjJOUXlIQU5PNWRJZDNNS2k3eTJ0QUVnSF9oU2lBTnBSRjVQQnNCVE5N?oc=5",
 "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVh3T1diTFVXcWhUMXYxb0hTTHlvblhna0puV3hXczdYdmNOQkRTejAwcGJ0R05VWHFfR0dYMERYRlBubE1BeTludkhCQlBKajRoajA4eno1bTJ5WjBoT2NDem5tU1NwMHZNbW5qSEZmNDdOaWFtV01xdGJNUU1vTTdxclRVSzJjdVU1VHJLb1I1WDNmMWRTYnlUN2FxOFlZMTQ4cWgtZ3Zha293eWI2ODdsbw?oc=5",
@@ -999,10 +1000,10 @@
 "https://www.yna.co.kr/view/AKR20261228099100009",
 "https://www.yna.co.kr/view/AKR20261228100500002",
 "https://www.yna.co.kr/view/AKR20261228097300017",
-"https://www.yna.co.kr/view/AKR20261228100700530",
-"https://www.yna.co.kr/view/AKR20261228094200017"
+"https://www.yna.co.kr/view/AKR20261228100700530"
 ],
 "seen_titles": [
+"874eac7ad5d4c18a",
 "bdd4aeab5683e6ab",
 "5a42abbda83966c4",
 "9be0a44df25ce764",
@@ -2001,8 +2002,7 @@
 "3c7261e72a6bc7db",
 "7df03436a03e1378",
 "2e3bdaf017f7eb80",
-"dbd2e7a57299812e",
-"e9d174f8abc1d400"
+"dbd2e7a57299812e"
 ],
 "pending": [],
 "posted": [
@@ -2293,6 +2293,10 @@
 {
 "t": 1798648163.6950958,
 "text": "세바스티앵 르코르뉘 프랑스 총리, AI 기반 해킹과 관련해 전례 없는 사이버 공격 경고 / 세바스티앵 르코르뉘 프랑스 총리는 프랑스가 규모와 강도에서 전례 없는 사이버공격의 물결에 직면해 있다고 경고했습니다. 르코르뉘 총리는 인공지능으로 사이버 공격의 산업화가 가능해졌으며 방어 역량이 혹독한 시험대에 올랐다고 밝혔습니다. 프랑스에서는 최근 유통업체들과 기자증 발급 기관에 이어 하원 공식 사이트와 총선 정보 사이트도 해킹당해 접속이 중단되었습니다."
+},
+{
+"t": 1798656546.400818,
+"text": "오라클, 오픈AI AI 칩 구매 위해 21조원 대출 조달 추진 / 미국 정보기술 기업 오라클이 오픈AI가 자체 설계한 인공지능 칩 구매를 위해 21조원 규모의 대출 자금을 조달하기로 했습니다. 오라클은 오픈AI의 데이터센터용 AI칩 할라페뇨 구매를 위해 브로드컴에서 연 5.5% 이자로 157억 달러를 빌리기로 했습니다. 오픈AI는 이번 거래로 고가의 엔비디아 칩 의존도를 낮추고 연산 비용을 낮춰 적자 폭을 줄일 수 있을 "
 }
 ]
 }
