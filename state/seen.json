@@ -1,6 +1,9 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMipwFBVV95cUxOd19aWUlqZ0hkcU0ycHA4REZ2VjVVcW1LRzZWRm5rWXljUHZnLVFEQWQ3aEdSQ0NvRF9sY3ZrOFJJTnhYNkZoTVZVM3gzbXdiR04yODU5UjVjR2NFOWxEeWt1WWlGR3R6YmFpN09nRm4xZF94QVFLZlhXbGRRLUJkbjRxWFFYRlRDTl80LURydUlmbnQzMk5sYkNsZ2xHODhnMHJ0dlpSZw?oc=5",
+"https://news.google.com/rss/articles/CBMipAJBVV95cUxPYm9FVGFpb1F1ZnRLLXdYWmIwaEd5QXg2RWdUa3kzdzVUNTcyN2FfaHlfeUp3THVOdUZ4SEJ3bV9zU2hSUUtkQ1FITm9Sb0ZvLW9sd3VuS0VXV3h6UVozWTVfSmY1UEhtSzJuZlZyd3paUHBIbG9tQV9iUHpKaW5TVmI2YzdRX1FrYUNvRExGQzBXdlBWUkJtOHNPaHNXR01uc1AyQ0Z6Qm5IZElWUEQtanpaRkEydm9DV2ZmNEhabVhHbkFnVEd5WnUwdVlLY0FtajB4OHRtQzZNaGxLWjhoWC10WTJlMjJpdGtYbWxaRl9CaWxmUU1GN1BxVFo3Ynk2aGY1SmdmaThIZUxQeTIzMHlqaDJVZzFyVGo0d2N6QnZRYXdj?oc=5",
+"https://news.google.com/rss/articles/CBMipgFBVV95cUxQSUpyM2Rxbl9hc25YNmc1cGdzbzZiRjFVV1djWXRWazdndmp1cDNWQm85VTRKZEdzN0RJbmZZR3RvY0V5bFp2UnVqeV9URUpFd3p3RXFQX2t2NEJsRERhR2pfRGZWRzZFc05QR19EOE1MRmFjNExIbmEwTVZMSWJ6MlhoWUZPMXFGdjFmRy1NUXUxZWZnZXlsT2pzektBdDdGNHhIUW9n?oc=5",
 "https://www.yna.co.kr/view/AKR20261231000500071",
 "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3JEY2hUMUY2S25WVldXTzhLZHQ1Q2Y4SG1pT0FjUVpYN2ZUaldjSnBfczZNLVltbTY5TGxaWkJzSm9zVHg4MU12dWRpblQ0Q19nNm1LZkpqU2tSTnptMW5rYXNScXkydk1hX2EwM0VadUFmVk1Wd1VTSHNWeWpaMzI4M2RnVWdTT2N2cG8yS3g4SzFjdTZxNFAtM0tBTE1FRUJzZ2dfdXNBOEFtMVE?oc=5",
 "https://www.yna.co.kr/view/AKR20261231000400071",
@@ -997,12 +1000,12 @@
 "https://www.yna.co.kr/view/AKR20261228072500008",
 "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
 "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oNnRBRm5jcURTS0ItNjg3MVNlLVFCc3Rna29ncG1HTjlUM1g5aEZhVUU0YkNYNm53VXBCWUU4a0FXd3dlb2M3ZWo4cmVYenVEdzdESTB3?oc=5",
-"https://www.yna.co.kr/view/AKR20261228071800008",
-"https://news.google.com/rss/articles/CBMif0FVX3lxTE5tUm1JY0JaN3RmTXBmYmQ3MHRtZHdUbzcyRDVzd0V0cDRSd2hGNWcwLWVzSkNuRURfR3duczI5T0ZVRzFJLVdNRVVOTDl6QnVnTUdZRUR4TWxmZHFVMS1zZ0Y4eHRvZ0c3NXFfZzNyQjVTT21VRVF5d3VFam0wdXM?oc=5",
-"https://news.google.com/rss/articles/CBMijwFBVV95cUxQdmlLMWphbFRkaHBfaUQwVmVLLVNtLVVrTUkyaU82ZHBaOTFWSEhZUnUxOHJMUXlZVzRiZ3FNRllzMmRLZVl6aWptaHA2UFQ0YXdmOW1kbHJTRS1aeDljVG03cmJyQ3cyUVo3ZVN0V1duV0dZUzZnMGN4ck1rTzQ0NXpqTXhIUHg3S2ktZjlEaw?oc=5",
-"https://www.yna.co.kr/view/AKR20261228063200009"
+"https://www.yna.co.kr/view/AKR20261228071800008"
 ],
 "seen_titles": [
+"c1c18b598c0ba147",
+"c4cd14b8e1c58146",
+"caf3124f3a2768b9",
 "5aac4f29af9cb2e2",
 "321ea67121bcb242",
 "dc1da08aa77005db",
@@ -1999,10 +2002,7 @@
 "b9e0e56e17f0de09",
 "d568b4291b7d4981",
 "3fec2cf651e85f20",
-"4c172e745b90b705",
-"8afeb7d3cec271b8",
-"876ea2857530ade2",
-"8d977f401d5cc0d3"
+"4c172e745b90b705"
 ],
 "pending": [],
 "posted": [
