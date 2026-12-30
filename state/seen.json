@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261231011700071",
 "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSzFUdF9YX0RQQWVidVJpaG55dmt4R2c2Z3NmM3RfdWtqc0VQdnlWYlFRMlo5NDFJOVZZVThpcXMzQURncFZWSlBlQTF1MzVrd1NWQ21pZE83ZWZDQlBzdUZZa2NKckhGRWJrNVkxbFdnSnNMODdHczJkaXRfQXNKQ2FwMU8ySXZQa0F4OVZMbFZ5d3JOa0RPampfSi1ONmJYY1QtVQ?oc=5",
 "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSC1nS1VnMEN5c3FjNTRQT2R1aUVfUjQtM05IWWZVOUdrOXVETlMxMjZSb2d2alhpb0pKdVNyTkMzaUFZTlRwMjFHVGFIM0ZWRTZVVzdQT0JPLTY1VWJOd2NhUF9ITWxILUl0RElPQ1E0aVhrcVEyeXNwU2hmWlY1NnByVEpFZHc2UENDdlpBcXVpUDZaT0tGcG9fVlctXzdDTFJR?oc=5",
 "https://www.yna.co.kr/view/AKR20261231010000087",
@@ -999,10 +1000,10 @@
 "https://www.yna.co.kr/view/AKR20261228123400003",
 "https://www.yna.co.kr/view/AKR20261228034151008",
 "https://www.mk.co.kr/news/stock/12244208",
-"https://www.yna.co.kr/view/AKR20261228121300008",
-"https://www.yna.co.kr/view/AKR20261228063051008"
+"https://www.yna.co.kr/view/AKR20261228121300008"
 ],
 "seen_titles": [
+"8d683400bdc074ab",
 "0522ff8432ab0a9f",
 "bed0f3bfd2b4b320",
 "6725aa7363a6e7fc",
@@ -2001,8 +2002,7 @@
 "aa3bd8618bc4f83f",
 "4b25bd968a221869",
 "9ccd3a4f31e7e287",
-"a10311b1c8b031d5",
-"132e34bbf272a610"
+"a10311b1c8b031d5"
 ],
 "pending": [],
 "posted": [
@@ -2289,6 +2289,10 @@
 {
 "t": 1798661344.997573,
 "text": "스페이스X, 앤트로픽 AI 무단 도용 적발로 주가 하락 / 스페이스X 엔지니어들이 앤트로픽의 인공지능 모델 클로드를 자사 모델 그록 훈련에 무단으로 도용한 사실이 드러났습니다. 앤트로픽은 스페이스X 측에 항의하고 스페이스X와 테슬라 직원들의 클로드 접속 권한을 차단했습니다. 이날 스페이스X 주가는 전일 대비 3.6% 이상 하락해 미 동부 시간 오후 2시30분 기준 149달러선을 오르내리고 있습니다."
+},
+{
+"t": 1798668019.0752132,
+"text": "트럼프 미 대통령, 플로리다 자택서 이란 관련 각료회의 소집 / 도널드 트럼프 미국 대통령이 30일(현지시간) 오후 이란 관련 문제를 논의하기 위해 각료회의를 소집했습니다. 이번 회의에는 밴스 부통령, 마코 루비오 국무부 장관, 피트 헤그세스 국방부 장관 등이 참석합니다. 회의에서는 향후 며칠 안에 이란에서 대규모 군사작전을 재개하는 방안이 다뤄질 전망입니다."
 }
 ]
 }
