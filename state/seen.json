@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261231035000002",
 "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
 "https://www.yna.co.kr/view/AKR20261231041900003",
 "https://www.yna.co.kr/view/AKR20261231036800003",
@@ -999,10 +1000,10 @@
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FRFpjdmsyblNqR3VrOW5obC14OWg4RDZIT2NGUUtCa1ZkUjZ4MVdsSUZEYXZnREp0eHd1VEJhRkNxUTBnSDljNnI2djYwUmk3Q3MyZEdRc0ZRUQ?oc=5",
 "https://www.yna.co.kr/view/AKR20261228148851071",
 "https://www.yna.co.kr/view/AKR20261228153200003",
-"https://news.google.com/rss/articles/CBMibkFVX3lxTE91aGUtb1RNQ1ZNd1U5YXdfUFNETGVUdzZBbVRJcWgta09zUkxSclR1bGRQcXpDX0RueTNuOGxvTWZVWFdqcERtSUpSUEJERkE3TlR3ZGdhMUxYTHNwdzluSTg1aWZ2U2tYbzBHdmFn?oc=5",
-"https://www.yna.co.kr/view/AKR20261228150800009"
+"https://news.google.com/rss/articles/CBMibkFVX3lxTE91aGUtb1RNQ1ZNd1U5YXdfUFNETGVUdzZBbVRJcWgta09zUkxSclR1bGRQcXpDX0RueTNuOGxvTWZVWFdqcERtSUpSUEJERkE3TlR3ZGdhMUxYTHNwdzluSTg1aWZ2U2tYbzBHdmFn?oc=5"
 ],
 "seen_titles": [
+"8475c519d32a5c5b",
 "441605adb105391e",
 "872873d2adf2f73a",
 "c1cca8c36e224e21",
@@ -2001,10 +2002,11 @@
 "ac743e19f33cd4b2",
 "e4559ebd4b956567",
 "1d93a3a015c30578",
-"c1b915418fa98562",
-"4d40ebb2d21d2986"
+"c1b915418fa98562"
 ],
-"pending": [],
+"pending": [
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxOdGVqdGtZY2VZMHNuSnhUTkdzMXNoM28tMVcza2RkS3oxQzVDQkxudXFuN21IaHFIRk5NNjY1Y2gzRXB2aFY4X0tTUUZwemNkVXEwTkszV1A4WXBRUmtIR3hCdkhPemRpSEdwM0VkMlg1eHhpRnNMLUFNWS1ZdVdvV0dLWkJDZExEZ2g4ckJPNEF3Y29uWGxoSmZ6UFBVNDFySXJUTnVWVkZvWm9CQ3c?oc=5"
+],
 "posted": [
 {
 "t": 1798073947.4580734,
