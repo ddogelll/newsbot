@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261231136800003",
+"https://www.yna.co.kr/view/AKR20261231143700009",
 "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY21lYklmUS1idG1kYThrdDE5UE54RDVyRFFuSmtKQVIwRHVlY2l3SzZpNWlTYWdWS2cycWVoOFQ1QzRZVGVZY3dPOWxsTWkyc2hoRjJPZGJCb0FMcVFJb0RVUVUxVFRwWEhYWEVubDhJZlkyLW4tY3BleTNlUmlJMjZWSkhFREMwMlpmU3AyZVBaOXFMNTRHd0dyYW9ldzcwbE1CVjdtMGk?oc=5",
 "https://news.google.com/rss/articles/CBMia0FVX3lxTE41V2ZvNnZVWGdIOGdQUVg3RkVvNFljVnFKRTh5SUhFMTYyR0xlMWpWdlRlenY1Qk9qTVVBLS1PTUd6c0l1YnMwYmdqU1QyLTRPZHhOUC1hV25nOUNGczQxb0I5WDRwWmZ5NjI0?oc=5",
 "https://www.mk.co.kr/news/economy/12247184",
@@ -998,11 +1000,11 @@
 "https://www.yna.co.kr/view/AKR20261229004000087",
 "https://www.yna.co.kr/view/AKR20261229002751098",
 "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3RNajd5QmNpcmRRQ3hmQ2lmVE02UWIzMHprZXV2SnlhaTJxODRzdEk2eXIxUmdvbUx1ZHNpZ3o1Ynh2RnZ0UmZjdTZDNE8yTFhHZW9yeTRfU0p3Zk5jaWtfM1U5elg3c2tRSVU5MEp4MnpnekQxWDBYMEtFMzRpZWRKMEo4b2Z0ZmtwcnBfYVJwajk0Si1SUEp1aG1qLTN3ZUpucDJxZDA3QkFLa0Zrd2lUNUoyaHp1OGJnWTVUS01hTmRhRWZSaFphdmc5ZFVIU2c?oc=5",
-"https://news.google.com/rss/articles/CBMib0FVX3lxTFA5aEJwQmFOTGZyVmYzY21VX1N6QmdXUzdZc2phY2pSYzZlSUNDeGlkMmN5cGhTQ0tHa01EMGJ0ZHNQZVRRUGRvSjlnZUtnQjUzclAtVVhqMUdoOW55WlZCem5fU2FwSmVIMG51ZmdnNA?oc=5",
-"https://www.yna.co.kr/view/AKR20261229003600072",
-"https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzUyblNJeHZWZy1VMzhlbmx1YzFlRmNaTV96dlZGMnZuaWZXbFQ0NktmZ1NSV3lmZmR5TEJUaHdlNnRUN3J4aE9LajdfTGJFa3ZPcGdZRHFPemFKYXRqdklxcHBJVmZFNFlvSEdpdHdiVWxiTlpDRk1rVXo5SFgxWk9FMmYzWnZ6YUNWWnRNRGhKRVJRU0tqYXVEcnlIQlgwWDJaNzN1RWEtTy1OSVBDX2hvdEkyTGJ3WWY2ZWRHMlJvU1V1REdB?oc=5"
+"https://news.google.com/rss/articles/CBMib0FVX3lxTFA5aEJwQmFOTGZyVmYzY21VX1N6QmdXUzdZc2phY2pSYzZlSUNDeGlkMmN5cGhTQ0tHa01EMGJ0ZHNQZVRRUGRvSjlnZUtnQjUzclAtVVhqMUdoOW55WlZCem5fU2FwSmVIMG51ZmdnNA?oc=5"
 ],
 "seen_titles": [
+"b96707b176d702c0",
+"7ab447368a303688",
 "3ecf4d4083a9cb87",
 "b470aa09bf1af50a",
 "60757439faa5ce84",
@@ -2000,16 +2002,10 @@
 "bce77140bcfb99de",
 "9b6820dc18639773",
 "a4d07afcceeff16a",
-"f791c75e18bc0b7d",
-"9c57bcd48c857a1f",
-"2d31227f5066a273"
+"f791c75e18bc0b7d"
 ],
 "pending": [],
 "posted": [
-{
-"t": 1798100367.3122911,
-"text": "이란 혁명수비대, 호르무즈 해협서 미군 무인수상정 파괴 주장 / 이란 이슬람혁명수비대는 호르무즈 해협에서 미군의 자율운항 무인수상정 GARC 1척을 파괴했다고 밝혔습니다. 이번 파괴로 자신들이 파괴하거나 나포한 미국 무인정이 네 척으로 늘었다고 주장했습니다. 또한 이날 새벽 미군의 60번째 MQ-9 드론도 파괴됐다고 덧붙였습니다."
-},
 {
 "t": 1798146246.647818,
 "text": "주미 중국대사관, 미국의 반도체 수출통제법안 서명 방침에 단호한 대응 예고 / 주미 중국대사관은 24일(현지시간) 미국의 반도체 수출통제법안에 반대하는 성명을 발표했습니다. 미국이 반도체 수출통제법안에 서명할 경우 중국은 단호한 조치로 대응하겠다고 밝혔습니다."
