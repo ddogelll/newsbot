@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
 "https://www.yna.co.kr/view/AKR20261231136800003",
 "https://www.yna.co.kr/view/AKR20261231143700009",
 "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY21lYklmUS1idG1kYThrdDE5UE54RDVyRFFuSmtKQVIwRHVlY2l3SzZpNWlTYWdWS2cycWVoOFQ1QzRZVGVZY3dPOWxsTWkyc2hoRjJPZGJCb0FMcVFJb0RVUVUxVFRwWEhYWEVubDhJZlkyLW4tY3BleTNlUmlJMjZWSkhFREMwMlpmU3AyZVBaOXFMNTRHd0dyYW9ldzcwbE1CVjdtMGk?oc=5",
@@ -999,10 +1000,10 @@
 "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMjZ6QUcxUENSVGRpQlFiY0tHWklvU3lDQzRNakZacVhDNVFidzgzeWR2MV9wVnJGNmtnNjVjV1V3TVhpdlVPeTlycEpnLU5vSGFtNF9zc0NDWFBiNFV5cjVIWnFtQzNpc3REQ3oyc2p2c09KMUJ1bThnb1kzM3lEYWhLdHd6cldQNWwyN1oyTXVXYjAxZUZSOQ?oc=5",
 "https://www.yna.co.kr/view/AKR20261229004000087",
 "https://www.yna.co.kr/view/AKR20261229002751098",
-"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3RNajd5QmNpcmRRQ3hmQ2lmVE02UWIzMHprZXV2SnlhaTJxODRzdEk2eXIxUmdvbUx1ZHNpZ3o1Ynh2RnZ0UmZjdTZDNE8yTFhHZW9yeTRfU0p3Zk5jaWtfM1U5elg3c2tRSVU5MEp4MnpnekQxWDBYMEtFMzRpZWRKMEo4b2Z0ZmtwcnBfYVJwajk0Si1SUEp1aG1qLTN3ZUpucDJxZDA3QkFLa0Zrd2lUNUoyaHp1OGJnWTVUS01hTmRhRWZSaFphdmc5ZFVIU2c?oc=5",
-"https://news.google.com/rss/articles/CBMib0FVX3lxTFA5aEJwQmFOTGZyVmYzY21VX1N6QmdXUzdZc2phY2pSYzZlSUNDeGlkMmN5cGhTQ0tHa01EMGJ0ZHNQZVRRUGRvSjlnZUtnQjUzclAtVVhqMUdoOW55WlZCem5fU2FwSmVIMG51ZmdnNA?oc=5"
+"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3RNajd5QmNpcmRRQ3hmQ2lmVE02UWIzMHprZXV2SnlhaTJxODRzdEk2eXIxUmdvbUx1ZHNpZ3o1Ynh2RnZ0UmZjdTZDNE8yTFhHZW9yeTRfU0p3Zk5jaWtfM1U5elg3c2tRSVU5MEp4MnpnekQxWDBYMEtFMzRpZWRKMEo4b2Z0ZmtwcnBfYVJwajk0Si1SUEp1aG1qLTN3ZUpucDJxZDA3QkFLa0Zrd2lUNUoyaHp1OGJnWTVUS01hTmRhRWZSaFphdmc5ZFVIU2c?oc=5"
 ],
 "seen_titles": [
+"7c6ee587ce951a33",
 "b96707b176d702c0",
 "7ab447368a303688",
 "3ecf4d4083a9cb87",
@@ -2001,8 +2002,7 @@
 "c34cf2ecf5e1000d",
 "bce77140bcfb99de",
 "9b6820dc18639773",
-"a4d07afcceeff16a",
-"f791c75e18bc0b7d"
+"a4d07afcceeff16a"
 ],
 "pending": [],
 "posted": [
@@ -2285,6 +2285,10 @@
 {
 "t": 1798688948.238978,
 "text": "도널드 트럼프 미국 대통령, 중국산 자동차 미국 판매 금지법 서명 및 정제구리 관세 부과 / 도널드 트럼프 미국 대통령이 중국산 자동차의 미국 시장 진입을 금지하는 법안에 서명했습니다. 수입 정제 구리에 2027년 1월 1일부터 15%의 관세를 부과하는 포고문에도 서명했습니다."
+},
+{
+"t": 1798706648.8182223,
+"text": "도널드 트럼프 대통령의 대이란 추가 공습 검토 보도로 국제유가 급등 / 도널드 트럼프 대통령이 대이란 추가 공습을 검토하고 있다는 보도에 힘입어 국제유가가 급등했습니다. 브렌트유 선물은 4.3% 상승한 배럴당 87.88달러를 기록했고 WTI 선물은 4.4% 상승한 배럴당 79.75달러에 거래되었습니다. 압바스 아락치 이란 외무장관은 위협이나 강요로 이란을 굴복시킬 수 없다고 밝혔습니다."
 }
 ]
 }
