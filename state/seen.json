@@ -1,6 +1,10 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiakFVX3lxTE5GTl9hUzVoSGw3T1gyVHYxcUV5VHlENU1PSWxhN25SeFYzYkt5cUxVUUlOQ2oxOUxxUmRfZU1QbDRsY1R4MHpjWkptWmdoeGxZQm00Ujk4ZzQtZ0ZqTWtNSXJOS0k0QS1raWc?oc=5",
+"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lbTZNaExNYkRhX2VnYWc0WjVGa2lvbG84SmNzRkJyYUI1SlowYmZQLV8wRHNMQV9ZVVJyMDRGMUhLcTZvNWdlYmdoNmk0blZuZzdvR3ZmOA?oc=5",
+"https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+"https://www.yna.co.kr/view/AKR20261231127700003",
 "https://www.yna.co.kr/view/AKR20261231145000004",
 "https://www.yna.co.kr/view/AKR20261231146100017",
 "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
@@ -996,13 +1000,13 @@
 "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHF1MWNabnR1ZklMQjZ3RDBwM3Y4VlVJTUNwWExoem91a0dSZkJ1VHlUSlV4a2NLZkhYNjk4RWNxWURIb21iMzlYX0txb2NvMS1XcEZ3OVhiaEFBUGlrMTVPWTR6MG1PbGFmUWdNRVNJUzB0TUNMblR5Z1FSbzBLLTk2Sm1UM2Ewek9kQXhlQTlBcGZTY2c?oc=5",
 "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT0p0YU9fZHlTRUxjS042dmhXckVyUG9zeG9TRy1Lbk1lVE14R2VFeVNULTROOVo1Smpqc213XzBSYkRxUk9XcG5LN0p6VWJuNnVFWTZKUVN4dlh0bi1Rc0wzXzd5dnhoVWpmWkdNRTh1eWNYSHpZRnNUblR5TlVpcURaRUJJZklJQ1FWejBKRU4xUFl5S25BNGEtbmdrNGZCY0NKNTVFcl9GS09MOW1xS0FB?oc=5",
 "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU3RPOWtkRTgxSFZjN3c4UEJYeEhncXZYNnZOLUNKbUdDZElRX2VJNHVQSjdnYl9yU2xqSVgwaVlMbFd2QkttSE5nc2NwYi1hXzJSVGprMVBrdWF2ZUtreFp1Z3VSak9iU2g0YndGX1BWZGtpbndfakl6S2ZuRjhEY2Jn?oc=5",
-"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ25wb2tENjRHeHluY2haVVlUSVVjWjhFNzJhWTRHQWlfbzFWTjlRVUVudkNNcG1KUjhSMTVRck1iamZ1QnlFUmFhaUwtOWFqMkI5eHdaV1JnT3FiVDlKUTE3TFVCaUtlZmF1WXJBZ1Jra2EwUlJmNC16RzgtOFJ4MHl5QVFkd0NqWl9NMlpab2FPLTJ1ZnJVWFRraGhBQnVQMmxfaXFsV0RmMlFiZU5STzNKaGNDb2tObDA0QjMwbXI?oc=5",
-"https://www.yna.co.kr/view/AKR20261228149551099",
-"https://news.google.com/rss/articles/CBMigwFBVV95cUxQbDRiOVZ3amViNHk0dEluZTd0NU94alFON1l0Sk5IMHRfMmM0aVFNTnNINWVKNGZ6dWlpcXlPT25UTTFrUmR5Rk1kcl9hUXYzdk1ZRnNxRzRpbG9NamY1S1pyczI5dV9uUXhCcVY5YjhTb1liVFBQQUhCTnh4TXNIVUlwcw?oc=5",
-"https://news.google.com/rss/articles/CBMimAFBVV95cUxPMjZ6QUcxUENSVGRpQlFiY0tHWklvU3lDQzRNakZacVhDNVFidzgzeWR2MV9wVnJGNmtnNjVjV1V3TVhpdlVPeTlycEpnLU5vSGFtNF9zc0NDWFBiNFV5cjVIWnFtQzNpc3REQ3oyc2p2c09KMUJ1bThnb1kzM3lEYWhLdHd6cldQNWwyN1oyTXVXYjAxZUZSOQ?oc=5",
-"https://www.yna.co.kr/view/AKR20261229004000087"
+"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ25wb2tENjRHeHluY2haVVlUSVVjWjhFNzJhWTRHQWlfbzFWTjlRVUVudkNNcG1KUjhSMTVRck1iamZ1QnlFUmFhaUwtOWFqMkI5eHdaV1JnT3FiVDlKUTE3TFVCaUtlZmF1WXJBZ1Jra2EwUlJmNC16RzgtOFJ4MHl5QVFkd0NqWl9NMlpab2FPLTJ1ZnJVWFRraGhBQnVQMmxfaXFsV0RmMlFiZU5STzNKaGNDb2tObDA0QjMwbXI?oc=5"
 ],
 "seen_titles": [
+"020c94893baaa67b",
+"9faa561777b9478e",
+"4a84d9061733777f",
+"057a528926074f0e",
 "8a5ba63e46aaad6e",
 "ad558bb1b46f9559",
 "7c6ee587ce951a33",
@@ -1998,11 +2002,7 @@
 "9cbbb1c985697abf",
 "a017f67cae4b98f0",
 "c9bf4efe3d8d9f44",
-"1b99ac1e712e3866",
-"06beb5786da2db76",
-"4fe1c50e05b94cdc",
-"c34cf2ecf5e1000d",
-"bce77140bcfb99de"
+"1b99ac1e712e3866"
 ],
 "pending": [],
 "posted": [
