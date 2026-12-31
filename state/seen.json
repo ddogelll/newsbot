@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20270101004900091",
+"https://www.yna.co.kr/view/AKR20270101005500071",
 "https://www.yna.co.kr/view/AKR20270101004700099",
 "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnlNTmxEMVFSTE9CYy1Gc1g4NXhOTDZZS2RHUTF4MWhqNTFtV0pLckxxaVlod0pkRzFNckpNRjZ6c1N3ZDlzSFA3NklGdlVhUHlyeWdaakxMNjlGNWlmWTF5M1U4WGlCM3hseDBpT3lXejNDREF0TFRNUWRPb0JIUHhLalhYWnM1MDhvSkpSNGt3MFlkNFRtS2xqRDFWTUIxam0tSmRMWlB1OWM4QXpIRUc4bUtPNFM0REE?oc=5",
 "https://www.yna.co.kr/view/AKR20270101003800071",
@@ -998,11 +1000,11 @@
 "https://www.yna.co.kr/view/AKR20261228150100030",
 "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSXV4NkhDQUxNQnFVbUlJbUU2WURDOGJGQ0FBTFlZMFRJMlJTMGphaGpvcEZpX3RTcHZadm9WaEdtdzM2bS12MHFpOWUya3JYdjRRb2gzM05uQ0ZHV0k5R0NIU0k1WVI4NmV6QWJyYWZnZmh5M2ctUkFzQ1piTS10U0lSaDZxcElpbW9CeFc2LWN6M2V1VFVrTlFMVFFGRThWcGVEZ1RLRXRxWGk0amNZYkpNZmNTRGRsME4tTnJR?oc=5",
 "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWtIaU1CUHptdXlTV0h4dWxlNURWS3hpQ3lkNVFnQ0Z4WmpZZmlKNGZYRTJXM09abmZTMmpSakhlenp1cXN5aTBPOGQ0d25hcXFDLXBJb1VxdlNqQjI0eE9TV1MweVZHT0dyb1NvUUY1SHc4OGNyUG5aYnRpdkFnQ1k3T0JIMm9iMWZBZw?oc=5",
-"https://news.google.com/rss/articles/CBMiygFBVV95cUxQdUNUdU0yYTF2MlEwNHQ1MF8yaGJiQU1kMnNSN1RPQVdlc3ZqY3ZQMkJwQkdEVzhxc3N5WV9YX25Cb0VUeFNMdnFJMjJpem4xZUNzVFBrSG9lQW5sckNtaER0azNWYVI2eC1iNzlYVllyUE1rUFpPU0dRZ1R3eHJ5NlUwX1djbmR6TGg2THhzMXFHVmR6TXczcG96QkxFVEJYN2ptU1cwX0FjbG8yU2E4YVJNLW5JWXVNZjF1aG5DSWVlTzE0ckM5NXFB?oc=5",
-"https://www.yna.co.kr/view/AKR20261229023800009",
-"https://www.yna.co.kr/view/AKR20261229023900008"
+"https://news.google.com/rss/articles/CBMiygFBVV95cUxQdUNUdU0yYTF2MlEwNHQ1MF8yaGJiQU1kMnNSN1RPQVdlc3ZqY3ZQMkJwQkdEVzhxc3N5WV9YX25Cb0VUeFNMdnFJMjJpem4xZUNzVFBrSG9lQW5sckNtaER0azNWYVI2eC1iNzlYVllyUE1rUFpPU0dRZ1R3eHJ5NlUwX1djbmR6TGg2THhzMXFHVmR6TXczcG96QkxFVEJYN2ptU1cwX0FjbG8yU2E4YVJNLW5JWXVNZjF1aG5DSWVlTzE0ckM5NXFB?oc=5"
 ],
 "seen_titles": [
+"615e09e4058a1af5",
+"b778ad14fa342de0",
 "d03d806bb389487d",
 "9ff917e13fdac4fc",
 "9560b6158f477eb2",
@@ -2000,9 +2002,7 @@
 "feea00b1d185d331",
 "9219443e44456bb2",
 "fce36db60d27770a",
-"3158ff3071745f01",
-"a26bea2ada7755c0",
-"48463e445e2a36a4"
+"3158ff3071745f01"
 ],
 "pending": [],
 "posted": [
@@ -2301,6 +2301,10 @@
 {
 "t": 1798735745.3590693,
 "text": "미국 정제 구리 관세 15% 부과 발표에 구릿값 최대 18% 급등 / 도널드 트럼프 미국 행정부가 수입 정제 구리에 내년부터 15%의 관세를 부과하겠다고 발표했습니다. 발표 직후 뉴욕상품거래소에서 구리 선물 가격은 최대 18% 급등했습니다. 프리포트-맥모란 등 주요 광산주도 동반 강세를 보였습니다."
+},
+{
+"t": 1798742949.4991817,
+"text": "미국 FCC, 스타클라우드 우주 데이터센터 최종 승인 / 미 연방통신위원회 우주국은 스타클라우드가 신청한 최대 8만8천 기 규모의 저궤도 우주 데이터센터 군집 위성 발사를 최종 승인했습니다. 스타클라우드는 2033년 12월 30일까지 위성 배치와 운용을 시작해 2040년 12월 30일까지 8만8천 기 배치를 완료해야 합니다. 미 연방통신위원회는 이번 결정이 미국의 우주 슈퍼지능 지배력을 강화하고 우주 인프라 혁신"
 }
 ]
 }
