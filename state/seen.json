@@ -1,6 +1,11 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYzVLc3c2S2c2RDVubEUyLUkxRVFhU1hVYVJZeW9NRFpJNmppcGNKWUpzNzFtdXVXSnAzeUkySHIzTGlDUG5CY1NYYWh6Zzl2cTV2dTdSdnlNdVRKZGZERlFzQjd2ZVVJZHU5WlVOcWpPTE8taFc1akpDSkRLQVhDdnJOSm1PcHNxeVA4SUpVOVdiazZRdTJkTmdiUGl5c0pFUm1QRFVhT05XVzU0bVZtSnJKTmUyR3JRbnhB?oc=5",
+"https://www.yna.co.kr/view/AKR20261231112600002",
+"https://www.yna.co.kr/view/AKR20261231142000002",
+"https://www.yna.co.kr/view/AKR20261231164400002",
+"https://www.yna.co.kr/view/AKR20261231084400008",
 "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1FpTzV3WVhhRUFEVVBOSndPUXZOVUdQV0lIeTF1WjItWllua3YteXl0QV9xQ3FhNmlIcG85SXVWRkxIeElyZWxPU2J1SU41RUpaSXo0LXdmRDNsX1ZGQXM4dGtXeFdsd0xmMXNnNGNXYmZtT09MNlh0dl9xOXhFNzZORlBDSWtvMW1kU2lRcE5hX0o3Yk1yYlFYMmRDMms?oc=5",
 "https://www.yna.co.kr/view/AKR20261231123900530",
 "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUTZWcnlOelBRQnEyYmNYZzZHaFEzYXRIYWlmb0VJajhlMXJTQjQxanRwZHdPc3h1djVidjdzR0txSDk5dDJCZV9VOFBzbUswYWtMcUZERXYxNnQ5TGFyRF9BczV0ck1maUJsYmRCd3E1eGsyX3FXUGJ3TmpTelM4ZlVEX1Z4VEtXVWlrcS1TY3JQcndLU00wcERVdnNMTWpLNHNxZkxHbU8yNV9hOXhxYXdkaXl6SjJ5Nlhfc0M4OE9TWDQ?oc=5",
@@ -995,14 +1000,14 @@
 "https://www.yna.co.kr/view/AKR20261229042000008",
 "https://www.mk.co.kr/news/stock/12244780",
 "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ickpmb3F0LWVtT2VIZWJXVmMwVk1TY2lpNjIxcHRCSDZJMmZuSnRTaUlhSjk1bFZ5SW9oWHBjM1dSNGFiR3JNeU5VYUNVdjNGNWtOcHhrblhQZWN0eFZ4OTNnZ3JpTk0?oc=5",
-"https://www.yna.co.kr/view/AKR20261229040000008",
-"https://www.yna.co.kr/view/AKR20261229030300073",
-"https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-"https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zaW5ta2VvSmZrT0pBcGNUYjNNaHY0Tlk1cnlGQ2puY2xSbGw1dTN6ZmNGcXhCVTZ3S0x4Nlp3TWdaaHVkOWNaRzV5Q0RCMGZrbUIzZQ?oc=5",
-"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lRDlFRUN1UEgyTnJCLXNOVk1pN0lCM0EyV2tFNjVwN2x4dzJjY19FWmdiMkFUX25XQVBrWk5BcndnamtVa0hmUnEtS05wQUxaNmx3aS1Ic1dKSzFXUVFNStIBeEFVX3lxTE1uSHBZQWJJRndQekowUXRPTG81MVJlTUdyV3liMDBOamp0OC1ydUE4V3gtbFBRY256VlhuNlZsRXp2eGZvMGpQeDVqZlFFN2ZnZGtYa01CX0FwLVk5a1R3MEpZX2tLbm5UOVotNkRpbV9OZzMyeTV0Vg?oc=5",
-"https://www.mk.co.kr/news/stock/12244749"
+"https://www.yna.co.kr/view/AKR20261229040000008"
 ],
 "seen_titles": [
+"26794e9bb97be325",
+"d2076b64909f08f9",
+"72474cdb9bd99ddf",
+"f1482bd9d9de4c64",
+"df02487946e0affe",
 "fac28b26dca96dc4",
 "893d247bf7ba07ee",
 "b9e416506618b21d",
@@ -1997,12 +2002,7 @@
 "d8bdbbae9c54a33c",
 "31084fcc3f6ff583",
 "1f8fb092eaa40c5e",
-"8192c9d856f5663a",
-"40a875187c0a31db",
-"e76cef35fff2dd04",
-"3e2385111056aad9",
-"31581e07ed4127db",
-"dcf1de85eba9eade"
+"8192c9d856f5663a"
 ],
 "pending": [],
 "posted": [
