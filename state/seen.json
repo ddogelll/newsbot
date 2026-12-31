@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261231036800003",
 "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
 "https://www.yna.co.kr/view/AKR20261231030500009",
 "https://www.yna.co.kr/view/AKR20261231033700051",
@@ -999,10 +1000,10 @@
 "https://news.google.com/rss/articles/CBMibkFVX3lxTE91aGUtb1RNQ1ZNd1U5YXdfUFNETGVUdzZBbVRJcWgta09zUkxSclR1bGRQcXpDX0RueTNuOGxvTWZVWFdqcERtSUpSUEJERkE3TlR3ZGdhMUxYTHNwdzluSTg1aWZ2U2tYbzBHdmFn?oc=5",
 "https://www.yna.co.kr/view/AKR20261228150800009",
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5YUQ2bnZUbkVuVTUyMkZCM0Rzd0Zja0kyRGdZcndjanRsWXlwWUwtZFQxUlNQOFFpeUp1WUhyeXRESnpjTWVTN25NOUNsSWsxcnUwTGJIc1dPZw?oc=5",
-"https://www.mk.co.kr/news/economy/12244472",
-"https://www.yna.co.kr/view/AKR20261228151100071"
+"https://www.mk.co.kr/news/economy/12244472"
 ],
 "seen_titles": [
+"c1cca8c36e224e21",
 "68146ed2bdfc4837",
 "26597369c14bd5be",
 "af256e7f4c1be8a7",
@@ -2001,8 +2002,7 @@
 "c1b915418fa98562",
 "4d40ebb2d21d2986",
 "19b7e76b38479ed5",
-"bdaaac5f660a9725",
-"a984711c78f2de59"
+"bdaaac5f660a9725"
 ],
 "pending": [],
 "posted": [
@@ -2301,6 +2301,10 @@
 {
 "t": 1798675753.171148,
 "text": "중국, 미국의 대중국 반도체 수출통제법에 맞서 당장 전면전보다는 단계적 보복 시사 / 중국이 미국의 대중국 반도체 수출통제법에 맞서 당장 전면전보다는 단계적 보복에 나설 것이라고 블룸버그통신이 보도했습니다. 수출통제법은 도널드 트럼프 미 대통령이 거부권을 행사하지 않기로 하면서 내년 1월 2일 발효될 예정입니다. 우선 희토류를 비롯한 핵심 광물 수출 제한이 거론되며 상황을 지켜보며 보복 수위를 조절할 전망입니다."
+},
+{
+"t": 1798677256.4668581,
+"text": "한화에어로스페이스, K9A2 전투용 적합 판정 획득 및 2028년 양산 추진 / 한화에어로스페이스는 성능개량형 K9A2가 전투용 적합 판정을 받았다고 발표했습니다. 사격 과정 자동화로 1문당 운용 인원은 5명에서 3명으로 감소했습니다. 한화에어로스페이스는 내년 12월까지 최초 전력화 물량을 납품할 예정이며 방위사업청은 2028년부터 본격 양산을 추진합니다."
 }
 ]
 }
