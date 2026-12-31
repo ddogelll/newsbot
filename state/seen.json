@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20261231076000002",
+"https://www.yna.co.kr/view/AKR20261231073600530",
 "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVU5lX1JwTVNYc05zdTUyd0haWmtWZ3FaVWlOZXFfXy1VZFNpUmd4dXBERHRPWHVrZ1dSVDgxa0dndnUyLU9CZ1BwcE84UHgxNEdzMFNVa284ekJrUHFONzN0dWFJamtIcm1WTzJpbVdobHU2SHc5RDRSaXFwblNJaE9KOFVUUGx1OUtrSl95eWN3d2xER3phWlE0Yw?oc=5",
 "https://www.yna.co.kr/view/AKR20261231069800017",
 "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iNUs5Ti1QTEJxSVZRU0dTTlZ4Mm5QOGJ6ZXdmd3RLXzdVN25RYndfZVo1ckdFSXBKX3NvbEJVcjQtMjZ3a3RDTEZKekdZMHJkX0I1VEp4U1lVdUZJTTk5ZElHNnFwWEc2bkFQUG16aEk1SDdDSHBZV2RKMA?oc=5",
@@ -998,11 +1000,11 @@
 "https://news.google.com/rss/articles/CBMingFBVV95cUxOSFhRX0l5bjNQUWZUWVE5RTd1el82cFJ2N0R3d183TG16REQwMjY1Q0pWYUZyZzl5bFpOb1pZNFNGanJCcmFQV0FtLWl0ZmxoMm1rbHJaQkFQQkEwWTcyaTNYNF83TjhMUC1Bc0F1SXpXQnJuNERDUlZIOXNseGNjVlRzY09HOXJiaWxoNkczR0RfX2xrSTFweE5UOEJzUQ?oc=5",
 "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQ0tnQXN1c3I0UHFuX2pldk5QeUVjYmZWel9jRGttVmlSZGxrTzdmV3RCNVRfVGFzWFk5MFRQc1JOdVRvUTlNX1lfeGcyLWJkMGpYaGVGRGVkWHNJOE1DQ2wwWXJKTmJtODJwSV9kRHV3V3AzQm1zZ3pfQ2liSmprMXVjWTVJNi0tcXV6NmZWMHNLa2pTc3o5bDBYMDlXZ2Z5emtIeWJjOFBhcnpiSDhJWFNFQWh2bllnOUZiLW1jYmJnMzZNbjFsNmxWNml0NkNyLUJuSFQzRUl3c3Z6SFE3VnlhVjk4dHI0aDJlWlM0c2dCWGx0Rm8ydFVkZEdaUmpjTmJVdWVWc1RvSUxEb29Qb3Zn?oc=5",
 "https://www.yna.co.kr/view/AKR20261228162800085",
-"https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMWVhWTlXelRDWl9mdEZfbU9DVWh4WFd2Y1lnekhlRzFzRXJGVXNMd3hWT0ZNVXkzT2tkRGs2ZmZWakpzN0tQcXJGMm9wLU9PenJOS3FmSmNhNHVTQV82UXdqZGh2RWVkd05VNEdvR3FBMEFRVTdzeFE4TUFCc3J1NUZpQTRudk5wVVRGWHh5M0gyYzh4TzdJTWdRTmdWelRXcUhjRXQwTms3UGZPMDhjSUE5QTAwaHBhbFVGWXBYOEdtT0RNN05naFdfb0hyTXI2VXFpTld0cjk2MEt4dTFOYjNaOVZoYUFSVGtkNTFpZC00TTc4YWUtOEhTWjUxV0E?oc=5",
-"https://www.yna.co.kr/view/AKR20261228162900008",
-"https://www.yna.co.kr/view/AKR20261228161800109"
+"https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMWVhWTlXelRDWl9mdEZfbU9DVWh4WFd2Y1lnekhlRzFzRXJGVXNMd3hWT0ZNVXkzT2tkRGs2ZmZWakpzN0tQcXJGMm9wLU9PenJOS3FmSmNhNHVTQV82UXdqZGh2RWVkd05VNEdvR3FBMEFRVTdzeFE4TUFCc3J1NUZpQTRudk5wVVRGWHh5M0gyYzh4TzdJTWdRTmdWelRXcUhjRXQwTms3UGZPMDhjSUE5QTAwaHBhbFVGWXBYOEdtT0RNN05naFdfb0hyTXI2VXFpTld0cjk2MEt4dTFOYjNaOVZoYUFSVGtkNTFpZC00TTc4YWUtOEhTWjUxV0E?oc=5"
 ],
 "seen_titles": [
+"5eb6bd04345d1d0a",
+"8d82dbe24a2a70e9",
 "fe39379670a9fbea",
 "dbf1e4b65962c0d7",
 "2e666a87729b263e",
@@ -2000,16 +2002,10 @@
 "392cb7ebb27185cf",
 "f199d9d83743dc4f",
 "9890eb161995102f",
-"a0d777558a36ca39",
-"51c32e418385d30d",
-"996410573f225a92"
+"a0d777558a36ca39"
 ],
 "pending": [],
 "posted": [
-{
-"t": 1798079650.057448,
-"text": "미국 에너지부, 중국산 변압기 및 전력망 핵심 장비 수입 제한 규정안 제시 / 미국 정부가 중국과 러시아 등 제재 대상국의 변압기와 전력망 핵심 장비 수입을 제한하는 방안을 추진합니다. 미 에너지부는 도널드 트럼프 대통령의 행정명령을 이행하기 위해 외국산 변압기와 전력망 핵심 부품 일부의 수입을 금지하는 규정안을 제시했습니다. 미국 전기제조업협회 등 약 12개 단체는 에너지부에 전력망 장비 규제와 관련해 균형 잡힌 접근을 촉구하는 서"
-},
 {
 "t": 1798081748.6895845,
 "text": "지난해 개인사업자 대출 연체율 통계 작성 이래 처음으로 1% 돌파 / 지난해 12월 말 기준 개인사업자의 연체율은 1.16%로 1년 전보다 0.19%p 올랐습니다. 29세 이하 연체율은 1.32%로 가장 높았으며 매출액 3천만원 미만 사업자의 연체율은 2.45%를 기록했습니다. 개인사업자의 평균 대출액은 1억7천872만원으로 1년 전보다 40만원 줄어 3년째 감소세를 보였습니다."
@@ -2297,6 +2293,10 @@
 {
 "t": 1798677256.4668581,
 "text": "한화에어로스페이스, K9A2 전투용 적합 판정 획득 및 2028년 양산 추진 / 한화에어로스페이스는 성능개량형 K9A2가 전투용 적합 판정을 받았다고 발표했습니다. 사격 과정 자동화로 1문당 운용 인원은 5명에서 3명으로 감소했습니다. 한화에어로스페이스는 내년 12월까지 최초 전력화 물량을 납품할 예정이며 방위사업청은 2028년부터 본격 양산을 추진합니다."
+},
+{
+"t": 1798684747.925553,
+"text": "비트코인 5%대 급등하며 5만달러선 회복 / 올해 마지막 날인 31일 비트코인 가격이 5% 넘게 급등하며 5만달러선을 회복했습니다. 가상자산 정보업체 코인마켓캡에 따르면 오전 11시 10분 비트코인은 전일 대비 5.47% 오른 5만805달러를 기록했습니다. 이더리움은 6.60% 상승한 1천641달러에 거래됐습니다. 비트코인 개발자들이 양자컴퓨터 위협에 대응하기 위한 암호체계 개선 절충안을 내놓은 점이"
 }
 ]
 }
