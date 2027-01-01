@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UenRZaVFsWEN4VHdaZ0VQeWR3b0l0cUVMSXVJV0hUZl9qTHBpTzBnUWNCZUIwWWJPVEREWHY4ZWZTS2NXNXh3dS0yQ2R0MzB3QURVbW92MFByUdIBX0FVX3lxTE5IZDh5REV4MHFOQ3JMV0NjNVRRZGYtUzc2bjN0c3RuU3RRT0xzMUNuRzZyVHRCWVRNZm9HNF9LZ01Mb1FRcUdUSjJLTllEMWFReU5oSDNFUHhzbnd0OVc0?oc=5",
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE85WnR3R2l6akprd0s0eTNnamJQTUNEd0k2TnFqdTVIbmFERkl2M2ZZcHJDY3A0NHBMNGdNelRqVW9CSEwtZHViTVlkX3E3VDJxOE5xOURKUWlHdw?oc=5",
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qMThQSnl3ZWxiN2c0QThEaFRhX19zeU9oRzllWUhCUGVDVEVwN1RkMUxIUmdCelJWZzU5dktoSTBEbFhCRllBbG8yLU1qZDBzdXBRUlRmaUJHZw?oc=5",
 "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56RnBBa0dyR0hLalZvbC1NQU5lN3gzTl8yM2EtRWh1THZmdzh0R3ktanZFdmx6UnpXSTRjNExYa3ozc1U5NHZTUHYwTjNNd1U3RzBuMWRKVzFXWVJp?oc=5",
 "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DMmZ4d0loQXRHY2ZTV0taUTcyRXZITWpjcnE4dUNwVFJ4UDJXSDduNWt2TFlUV0hHdmNaV1VhUkdMUDBHOW4tcEVkcnNQbmMwcXVxU3d0b2ZIOERB?oc=5",
@@ -998,11 +1000,11 @@
 "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTFCWjhMX0V1X1ZrTmQ5b1BMNmQ0MVVRVVh4SGVZd3M2YUxGbnQ2RmROb1JsdVd1ekdmSnpzZ2VwaVBMUkZ5NGxYWWJuT2JsS1JDV21DaDVHdW5YZ2R4dFIzTExlUkc3TEZIVTg0Z1FhNmpZRnBHNkRuVWxtQTJjQV9BMFg1UV9l?oc=5",
 "https://www.yna.co.kr/view/AKR20261229094300009",
 "https://www.yna.co.kr/view/AKR20261229093800009",
-"https://www.yna.co.kr/view/AKR20261229092900009",
-"https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjREcjdKVDExbTdlMF9VaEZTc0dqWlhzZ0toSk45Z3BZZkE4ZmtQZzFyVVVidzBuYmJqbEljM0RYd0VxSlZZQ0JWSGlUVmpKMHBmWjhVaUN0eUxJZnk4YXVBRWdVaXhKclNEN3ZaaUpuZFJra3poTjNWU216ai1ITG5iR24tV3hzWFlQbVRWdUtRbWI5Sjg3OVdzak9Bcms?oc=5",
-"https://www.yna.co.kr/view/AKR20261229079700002"
+"https://www.yna.co.kr/view/AKR20261229092900009"
 ],
 "seen_titles": [
+"de106b629e93fc44",
+"cea3dd0dffd5ad91",
 "2f4fdaf78149a1ca",
 "fb6fabc5cba6cd4b",
 "2bbdab61dada789c",
@@ -2000,9 +2002,7 @@
 "0ea843722f3faf79",
 "b164a389caf41d05",
 "bef5bc33af192077",
-"1b60783d934f23da",
-"c1526a22df271b74",
-"8529dc5c676c6ea3"
+"1b60783d934f23da"
 ],
 "pending": [],
 "posted": [
@@ -2309,6 +2309,10 @@
 {
 "t": 1798762143.274989,
 "text": "작년 연간 수출 1조1,931억달러로 사상 최대 기록 / 산업통상부는 2026년 수출액이 1조1천931억달러로 전년 대비 68.2% 증가했다고 1일 밝혔습니다. 12월 수출액은 전년 동월보다 103.5% 증가한 1천413억달러를 기록했습니다. 연간 수입액은 7천883억달러, 무역수지는 4천48억달러 흑자를 기록했습니다."
+},
+{
+"t": 1798762444.9573097,
+"text": "작년 반도체 수출 5342억달러 기록 / 작년 반도체 수출이 5342억달러로 208% 증가해 역대 최대를 기록했습니다. 12월 수출은 1413억달러를 기록해 월 기준 최고 기록을 세웠습니다."
 }
 ]
 }
