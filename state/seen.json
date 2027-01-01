@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20270101026100091",
 "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KeUJhMDRsWEE2aFFBNGtOdUVhQXRWRkVBY0ZWOS01bnFGTmZlTFU4VUhKNXhhTURnSERuZXV6UHFReHkzd1RSX0djblc1a05lZGd4SGVUVQ?oc=5",
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UenRZaVFsWEN4VHdaZ0VQeWR3b0l0cUVMSXVJV0hUZl9qTHBpTzBnUWNCZUIwWWJPVEREWHY4ZWZTS2NXNXh3dS0yQ2R0MzB3QURVbW92MFByUdIBX0FVX3lxTE5IZDh5REV4MHFOQ3JMV0NjNVRRZGYtUzc2bjN0c3RuU3RRT0xzMUNuRzZyVHRCWVRNZm9HNF9LZ01Mb1FRcUdUSjJLTllEMWFReU5oSDNFUHhzbnd0OVc0?oc=5",
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85WnR3R2l6akprd0s0eTNnamJQTUNEd0k2TnFqdTVIbmFERkl2M2ZZcHJDY3A0NHBMNGdNelRqVW9CSEwtZHViTVlkX3E3VDJxOE5xOURKUWlHdw?oc=5",
@@ -999,10 +1000,10 @@
 "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNk16R3hqR2tkM2ZqclNJSDY1ZUVFRHdKbTU0bW9jdVhkWUd2bEdjMFVKOW5WOTBjSHlpZnJNajV3cVRCT0ljMlVHTElBRjFkMEV6blFFaXRZRmZ6MXNqUC1KcTZSNkJheE1VSVB0RjZWYk5DRzkwRXJYd250M3B3ckgxcXdydw?oc=5",
 "https://www.yna.co.kr/view/AKR20261229064100530",
 "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTFCWjhMX0V1X1ZrTmQ5b1BMNmQ0MVVRVVh4SGVZd3M2YUxGbnQ2RmROb1JsdVd1ekdmSnpzZ2VwaVBMUkZ5NGxYWWJuT2JsS1JDV21DaDVHdW5YZ2R4dFIzTExlUkc3TEZIVTg0Z1FhNmpZRnBHNkRuVWxtQTJjQV9BMFg1UV9l?oc=5",
-"https://www.yna.co.kr/view/AKR20261229094300009",
-"https://www.yna.co.kr/view/AKR20261229093800009"
+"https://www.yna.co.kr/view/AKR20261229094300009"
 ],
 "seen_titles": [
+"4aeb31b45552ca5f",
 "03eba713c995dc69",
 "de106b629e93fc44",
 "cea3dd0dffd5ad91",
@@ -2001,10 +2002,12 @@
 "90f34b2332ccc38f",
 "73d3090d8099809f",
 "0ea843722f3faf79",
-"b164a389caf41d05",
-"bef5bc33af192077"
+"b164a389caf41d05"
 ],
-"pending": [],
+"pending": [
+"https://news.google.com/rss/articles/CBMiakFVX3lxTE0zbVM3MzNMcDlpRVVqNVlPMDl2OVhLekFaZ0tuQVdOc04tdEFWcS1WWU5NNHlmQ2tzZ3FNbDd6bHRIdWJOMzc3RXdtZEg2Mmc5eTdNMGJYTUJ1X3BITENRUEdBTDhtRmx6YVE?oc=5",
+"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmNlQwZk1PTV9KU2ZTZ1VmdlNIQ290X1dGcUt4RVk4SEx2dExXSV93ZXNUX2N6ODdPbTlWQmlRYk5QRVFRVHJEYWx2c1ZNQWQ0cWJ2Z2Jn?oc=5"
+],
 "posted": [
 {
 "t": 1798178348.3672366,
