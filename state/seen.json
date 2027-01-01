@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.mk.co.kr/news/economy/12247849",
 "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRDFFNW11WXpWSE5rNTNtYWZSV05MQUNpZ2hmZ0p2U0NJNFFQenhnM0g5b0pXSDRzX2UydTNhZ0RkRVpRTEVsUDZVWXFzYmFvZDlVMXBrZlY1c19ma0R6bDl1RkYzTndwbGtiSmJZalhkX2ZMNTJBYzNTelZtS0xZdEM4M3pxcHJMX0o0eUxJWUxOS0YxWW8xMGQ3RVU?oc=5",
 "https://www.mk.co.kr/news/economy/12247820",
 "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmppRDJQYTB0ZkZiMVVRaUtiUFU1bEtjbEdkSmFVRHJ1NWRBYkxjZm5iU2VralJ1QkxQcnRCVHRsaUxMV0JZMXlmWnJhTmU4VmRwMi1CMnp0NXh4UlNpSjFPM2VheUpTV1JjbXltZ2FZclkxcTJVTjR4Um5oclFRbkxPWF92c1dvSmVhSmZR?oc=5",
@@ -999,10 +1000,10 @@
 "https://www.yna.co.kr/view/AKR20261229129900504",
 "https://www.yna.co.kr/view/AKR20261229040051008",
 "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94dHk0ejZyZkFUeEV2VTdSYmRHY2U1YUlpanRCVzlUX3ZhRnJBTGpEbGRCTFhGOE5Xb2hOeV9SSUp5c2JXQmlsVEc4d2dnZTdpOWNSVg?oc=5",
-"https://news.google.com/rss/articles/CBMiVEFVX3lxTE4weXZsTmlHeHZUa1UyRTBYSlpLbjRwQWdudENwLWZIQWRrRnBfT3NfTzFmUHc2WmRLeDZCNnVTdTM5MV9wOGFSZlktdE9KTzdqM1I1dA?oc=5",
-"https://www.yna.co.kr/view/AKR20261229095651008"
+"https://news.google.com/rss/articles/CBMiVEFVX3lxTE4weXZsTmlHeHZUa1UyRTBYSlpLbjRwQWdudENwLWZIQWRrRnBfT3NfTzFmUHc2WmRLeDZCNnVTdTM5MV9wOGFSZlktdE9KTzdqM1I1dA?oc=5"
 ],
 "seen_titles": [
+"f8c44798b2f727bd",
 "547b656ca27b5c8d",
 "d08a4628214b4736",
 "bcb0a2b5bbbf55ab",
@@ -2001,19 +2002,10 @@
 "6ebb5f1ddf69ceec",
 "6db0adadf2f82132",
 "ccef2d28a5f50d0f",
-"7e01912c89340e8d",
-"e9c6899a6d0341f4"
+"7e01912c89340e8d"
 ],
 "pending": [],
 "posted": [
-{
-"t": 1798187943.2713513,
-"text": "일본 정부, 반도체·AI 등 17개 성장전략 사업에 5년간 민관 160조엔 투자 계획 확정 / 일본 정부가 향후 5년간 반도체와 AI를 포함한 17개 성장 전략 사업에 민관을 합쳐 약 160조엔을 투입하는 계획을 확정했습니다. 반도체 분야에는 5년간 민관을 합쳐 총 39조4천억엔이 투입되며 2030년까지 국내 생산 반도체 매출액을 15조엔으로 확대할 예정입니다. 일본 정부는 이번 성장 투자가 2027년도 GDP 가운데 설비투자 증가율을 1.7%포인트"
-},
-{
-"t": 1798187943.2713513,
-"text": "우크라이나 공격으로 파손된 크림대교 복구 완료 후 차량 통행 일부 재개 / 우크라이나의 공격으로 파손되었던 크림대교가 복구되어 차량 통행이 일부 재개되었습니다. 러시아 교통부는 크림대교에서 차량 통행이 제한적으로 이뤄지고 있다고 밝혔습니다. 다만 트럭과 전기차, 하이브리드 차량의 통행은 여전히 금지되는 상태입니다. 통행이 허용된 승용차들은 크림대교의 철도 구간을 이용해 파손된 구역을 우회하고 있습니다."
-},
 {
 "t": 1798196047.5145972,
 "text": "네이버클라우드 공공기관용 클라우드 서비스 해킹으로 관리자 정보 유출 / 네이버클라우드의 공공기관용 클라우드 서비스에서 침해사고가 발생해 일부 고객사의 관리자 정보가 유출되었습니다. 이번 사고로 관리형 쿠버네티스 서비스(NKS) 구성에 필요한 관리자 계정의 이메일 주소와 전화번호 일부가 유출되었습니다. 네이버클라우드는 외부 접근을 차단하고 관계 기관에 신고했으며 정확한 침해 경로를 조사 중입니다."
