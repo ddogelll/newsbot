@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTVmZHVleGZxWktTYUU3WGpUMlpfNWhYaFlkdVp2czVRUFByWWgycE8xSmlSLV90WC1vcVFiMlF1ZHlOWjR1S2JkV2FvQkprZEZMYzhSZjNIUHNVbzB1MkNMRHVlQ1duYXVBbEhvMjgtRXlxdEo1ZjFPUEZtRGpFUkV2WUdKRWpaNHBLdUdUQmhwYkZUS2x4TFdqbWlnZXduTlpUU1NHQURmRWlrdTl3aHhPb2txTzlocmc?oc=5",
 "https://www.yna.co.kr/view/AKR20270101065500003",
 "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03M3hSTmxRcWF1Nm45dktmaEt5bGVJSUJnMjRQSGc2MWJ3U0xQZlZGazBjcFhiRHB1TjB4YXhELUZ1VzllV0ZpR0puWmNYSHRiT3lOT1NlNWw5Z1U?oc=5",
 "https://www.yna.co.kr/view/AKR20270101062600108",
@@ -999,10 +1000,10 @@
 "https://www.yna.co.kr/view/AKR20261229143300061",
 "https://www.yna.co.kr/view/AKR20261229142300007",
 "https://www.yna.co.kr/view/AKR20261229140100002",
-"https://www.yna.co.kr/view/AKR20261229136600054",
-"https://www.yna.co.kr/view/AKR20261229113451008"
+"https://www.yna.co.kr/view/AKR20261229136600054"
 ],
 "seen_titles": [
+"8df3cf8536d499e0",
 "3122c68d32d4c93c",
 "b6f12e07398194ec",
 "d4d55a934487a478",
@@ -2001,15 +2002,10 @@
 "931e1b9aa311dd49",
 "4bbf46ac2652bcde",
 "3775c9debeb70591",
-"b97746d233b8976b",
-"622f7ac2363b34ac"
+"b97746d233b8976b"
 ],
 "pending": [],
 "posted": [
-{
-"t": 1798196047.5145972,
-"text": "네이버클라우드 공공기관용 클라우드 서비스 해킹으로 관리자 정보 유출 / 네이버클라우드의 공공기관용 클라우드 서비스에서 침해사고가 발생해 일부 고객사의 관리자 정보가 유출되었습니다. 이번 사고로 관리형 쿠버네티스 서비스(NKS) 구성에 필요한 관리자 계정의 이메일 주소와 전화번호 일부가 유출되었습니다. 네이버클라우드는 외부 접근을 차단하고 관계 기관에 신고했으며 정확한 침해 경로를 조사 중입니다."
-},
 {
 "t": 1798239547.0977454,
 "text": "러시아, 성탄절 휴전 종료 직후 우크라이나 수도 키이우 미사일 공격 / 러시아와 우크라이나의 48시간 성탄절 휴전이 종료된 지 약 1시간 만에 우크라이나 수도 키이우에 미사일 공격이 가해졌습니다. AFP에 따르면 26일 0시께 키이우에서 미사일 경보가 울린 뒤 최소 두 차례의 폭발음이 들렸습니다. 휴전 종료 시점은 키이우 시간 기준 25일 오후 11시 1분이었습니다."
