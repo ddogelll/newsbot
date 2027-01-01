@@ -1,6 +1,16 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qMThQSnl3ZWxiN2c0QThEaFRhX19zeU9oRzllWUhCUGVDVEVwN1RkMUxIUmdCelJWZzU5dktoSTBEbFhCRllBbG8yLU1qZDBzdXBRUlRmaUJHZw?oc=5",
+"https://news.google.com/rss/articles/CBMiXEFVX3lxTE56RnBBa0dyR0hLalZvbC1NQU5lN3gzTl8yM2EtRWh1THZmdzh0R3ktanZFdmx6UnpXSTRjNExYa3ozc1U5NHZTUHYwTjNNd1U3RzBuMWRKVzFXWVJp?oc=5",
+"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DMmZ4d0loQXRHY2ZTV0taUTcyRXZITWpjcnE4dUNwVFJ4UDJXSDduNWt2TFlUV0hHdmNaV1VhUkdMUDBHOW4tcEVkcnNQbmMwcXVxU3d0b2ZIOERB?oc=5",
+"https://www.yna.co.kr/view/AKR20270101023900003",
+"https://www.yna.co.kr/view/AKR20270101024000003",
+"https://www.yna.co.kr/view/AKR20270101025400003",
+"https://www.yna.co.kr/view/AKR20270101024900003",
+"https://www.yna.co.kr/view/AKR20270101025600003",
+"https://www.mk.co.kr/news/stock/12247622",
+"https://www.yna.co.kr/view/AKR20261231094100051",
 "https://www.yna.co.kr/view/AKR20270101015351071",
 "https://www.yna.co.kr/view/AKR20261231128900053",
 "https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html",
@@ -990,19 +1000,19 @@
 "https://www.yna.co.kr/view/AKR20261229093800009",
 "https://www.yna.co.kr/view/AKR20261229092900009",
 "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjREcjdKVDExbTdlMF9VaEZTc0dqWlhzZ0toSk45Z3BZZkE4ZmtQZzFyVVVidzBuYmJqbEljM0RYd0VxSlZZQ0JWSGlUVmpKMHBmWjhVaUN0eUxJZnk4YXVBRWdVaXhKclNEN3ZaaUpuZFJra3poTjNWU216ai1ITG5iR24tV3hzWFlQbVRWdUtRbWI5Sjg3OVdzak9Bcms?oc=5",
-"https://www.yna.co.kr/view/AKR20261229079700002",
-"https://www.yna.co.kr/view/AKR20261229047400030",
-"https://www.yna.co.kr/view/AKR20261228156000003",
-"https://www.yna.co.kr/view/AKR20261229029200003",
-"https://www.yna.co.kr/view/AKR20261229089500017",
-"https://www.yna.co.kr/view/AKR20261229087700073",
-"https://www.yna.co.kr/view/AKR20261229086500017",
-"https://www.yna.co.kr/view/AKR20261229088800008",
-"https://news.google.com/rss/articles/CBMigwFBVV95cUxQOTB5MXJRNGUzLWlxTVU3TDF2TG9FWC1mYTZSMEdwNGRFS1lDTHpsZHNISkNkN1p0anBQdTdaU3ZLaHBuNUQtRkdBdFA3cnRfcEZXdGtCWVBNSm1kQ250TTdPeHdhd1VnWE4zSldQdy13bzVkZTQyU3VVNkJjX1hFYURNOA?oc=5",
-"https://www.mk.co.kr/news/stock/12244943",
-"https://www.yna.co.kr/view/AKR20261229082900063"
+"https://www.yna.co.kr/view/AKR20261229079700002"
 ],
 "seen_titles": [
+"2f4fdaf78149a1ca",
+"fb6fabc5cba6cd4b",
+"2bbdab61dada789c",
+"de9d84d5687ccbf5",
+"e477ee0338a8485e",
+"9d0cadc236c76809",
+"35d509dc4235c9bf",
+"577802e176eb8de4",
+"ab9891039afd048b",
+"90c374e1409e80f4",
 "68adc1c25793dfb1",
 "97587a1ab02e27db",
 "df45b456e21b37a7",
@@ -1992,17 +2002,7 @@
 "bef5bc33af192077",
 "1b60783d934f23da",
 "c1526a22df271b74",
-"8529dc5c676c6ea3",
-"ff6b8e4d0151f3b4",
-"a1b56b0cfba9ebc0",
-"d8efec50300d5bbd",
-"d9ff6301fcb02510",
-"6b29b7b68c93a680",
-"240a5ff2409f834b",
-"72761b561968995a",
-"377856ce35211dcc",
-"a1e08258ab93f7b3",
-"5c6d97dc5231d12f"
+"8529dc5c676c6ea3"
 ],
 "pending": [],
 "posted": [
@@ -2305,6 +2305,10 @@
 {
 "t": 1798756143.4507232,
 "text": "도널드 트럼프 미국 대통령, 캐나다산 자동차 관세 35%로 인상 발표 / 도널드 트럼프 미국 대통령이 캐나다산 자동차 관세를 35%로 인상한다고 31일 발표했습니다. 이번 조치는 기존 25% 세율에서 10%p 인상된 수치입니다. 트럼프 대통령은 포고문에서 한국 등 다른 나라들이 관세와 비관세 장벽을 이용해 막대한 흑자를 창출했다고 주장했습니다."
+},
+{
+"t": 1798762143.274989,
+"text": "작년 연간 수출 1조1,931억달러로 사상 최대 기록 / 산업통상부는 2026년 수출액이 1조1천931억달러로 전년 대비 68.2% 증가했다고 1일 밝혔습니다. 12월 수출액은 전년 동월보다 103.5% 증가한 1천413억달러를 기록했습니다. 연간 수입액은 7천883억달러, 무역수지는 4천48억달러 흑자를 기록했습니다."
 }
 ]
 }
