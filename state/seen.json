@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20270102021100099",
+"https://www.yna.co.kr/view/AKR20261231122600054",
 "https://www.yna.co.kr/view/AKR20270102020100099",
 "https://www.yna.co.kr/view/AKR20261231144300008",
 "https://www.yna.co.kr/view/AKR20270102020500071",
@@ -998,11 +1000,11 @@
 "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRWR6alhHSU1wN3lzWWEyeHB0aVNXNllaQk1vYXdDMnNRcUI1QWRLUEVWaVZkbzF5N1ZyYVFxbGVkQ1VJVENGQ0tXdUVNYm1oQkM4YlJzTTZjbWRmQmdNeWdTcllkaTE2YU0tQWFOMy1fMkstbERuSFE4OVNCUG43ZnIxZjdOOF9NV1FaYm8xNVU4QWM?oc=5",
 "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
 "https://www.yna.co.kr/view/AKR20261229184400071",
-"https://www.yna.co.kr/view/AKR20261230000500081",
-"https://www.mk.co.kr/news/stock/12245601",
-"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SS1l0VjJFUzdqN2R5YTYwSndWTl8yS19yVFV4MlQ4Z0l5TC15ZHdiSmM4UW4zTTZ3UEpoakNHazFfNURZMTlvb1gtYVhiQlJuRGl6YkphQ1p1YXRaQ3VrUXJFLUVnTVhM?oc=5"
+"https://www.yna.co.kr/view/AKR20261230000500081"
 ],
 "seen_titles": [
+"bc86d20b84259a91",
+"4b7df57696a8f5fd",
 "d68be7c217d60140",
 "fc1418d201f5f7c7",
 "a64f82adcd12f155",
@@ -2000,11 +2002,11 @@
 "2b64c47b84ff01c5",
 "e335d38903237240",
 "81a4c54e4b005418",
-"398a12d1a30fc761",
-"54525bacfe69ee2c",
-"d83c4d9926deb382"
+"398a12d1a30fc761"
 ],
-"pending": [],
+"pending": [
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PQzZCajBiZWo4cVQ5QldHMHFpWDZTT3QyMm5ZYmhLQTlTRzhpY2d2YlRLczFMR3NWaG0xSDk5dUxCaE8zMTNrdjhmS2xJRDZvSl9CZlFpM3lOZw?oc=5"
+],
 "posted": [
 {
 "t": 1798288766.1847627,
@@ -2297,6 +2299,10 @@
 {
 "t": 1798847042.5511875,
 "text": "도널드 트럼프 미국 대통령, 현대 군사 역사상 유례 없는 규모의 이란 타격 공식 확인 / 도널드 트럼프 미국 대통령은 1일(현지시간) 대이란 군사공격 재개를 공식 확인했습니다. 미국은 현대 군사 역사상 유례를 찾기 힘든 규모의 미사일·공중·드론 공격으로 이란을 타격했습니다. 도널드 트럼프 미국 대통령은 이란이 역내 에너지 시설을 공격할 경우 기반 시설과 경제 부문이 초토화될 것이라고 경고했습니다."
+},
+{
+"t": 1798848520.1044421,
+"text": "이란, 페르시아만 지역 미군기지 겨냥 미사일 발사 / 이란이 페르시아만 지역에 있는 미군 기지들을 겨냥해 미사일을 발사했습니다. 타스 통신이 바그다드투데이를 인용해 2일 보도했습니다. 다만 구체적으로 어느 기지를 공격했는지는 언급되지 않았습니다."
 }
 ]
 }
