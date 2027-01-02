@@ -1,6 +1,8 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KaDl5dkxib2hEaDFiNWhrTjFBd0tCMkVJX2doR1EwWGpJZGladWFTcGZaQlZ0aUFTcjVVczlfWk1EY292bW9FQUh0YmJTOXc5OVd3bXVyeVVDQQ?oc=5",
+"https://www.yna.co.kr/view/AKR20270102063800009",
 "https://www.yna.co.kr/view/AKR20270102063500082",
 "https://www.yna.co.kr/view/AKR20270102046251073",
 "https://www.yna.co.kr/view/AKR20270102044051108",
@@ -998,11 +1000,11 @@
 "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53RGFLS1Y5Q0h5dVpESXJXY05FT0dnTWU2V291UkRqUkdzYURIbVVoUTlpQnlpWHlNVUZtaTBONXlYR3IzTGVpeDJXN1VqRnN3TU0tdWtwdVNRMlFybTE3Z3Axb3lVRzA?oc=5",
 "https://www.yna.co.kr/view/AKR20261230032600017",
 "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNXFLdThhdUxlaUNRZTRKMUw3VGZacWgyZHktX3NKSk40Vmk5a2haZ1d5c1hIZFNDRGY0NWVlRzdKUFpOQmdIZk1weExTb09zM0FtdzRqdnpBYmxrc3N4U0IwbGNJSWhPdnZrWnNCX0JvN2NkRG1DMW5xamVvcE42MA?oc=5",
-"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTVicF9WQUpIYkU2SjlCSGRkQkFEN1l3UE9qLUJYOC1EU251WlRtdzRsLUNFODNpeUVLeXczUUk1dHd6c3pUWDE1cHJQSFg3czdtNHlKaWtaOE9yekhaXzBTOHRUQ0g2MFZSYktralFCV1o4LTdsN3AxQlRjU0ZkTU9tLXYwMEFf0gGcAUFVX3lxTE9qcHFRR1dRcVRUa2l2NlFSVlF2WGp6R2ZqaGJfdm00M2tjeWE4aEdYcW5SaXU4aXZkNlc3cHl1eVozQkFtUlp4M3RDN3lidHJiUTRkczZUV0VwNHlwMTlsNnVkM1hIdUVWemhoTV9ydmdEUUJjNHVieGRHQ2VPQk1iWmNqb1o5U21qNUwtRkhPaklzd0R5b2tjVDlJUg?oc=5",
-"https://www.yna.co.kr/view/AKR20261230035700008",
-"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BdWtxQ1gwenoyVXR0bkhlRldhZzhJZ09aR1JwMnR1ckxodEY3aDlHRjk1TTN2bTE5TzJfdTZZaW5lY25xLUVEM2pySm5oUQ?oc=5"
+"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTVicF9WQUpIYkU2SjlCSGRkQkFEN1l3UE9qLUJYOC1EU251WlRtdzRsLUNFODNpeUVLeXczUUk1dHd6c3pUWDE1cHJQSFg3czdtNHlKaWtaOE9yekhaXzBTOHRUQ0g2MFZSYktralFCV1o4LTdsN3AxQlRjU0ZkTU9tLXYwMEFf0gGcAUFVX3lxTE9qcHFRR1dRcVRUa2l2NlFSVlF2WGp6R2ZqaGJfdm00M2tjeWE4aEdYcW5SaXU4aXZkNlc3cHl1eVozQkFtUlp4M3RDN3lidHJiUTRkczZUV0VwNHlwMTlsNnVkM1hIdUVWemhoTV9ydmdEUUJjNHVieGRHQ2VPQk1iWmNqb1o5U21qNUwtRkhPaklzd0R5b2tjVDlJUg?oc=5"
 ],
 "seen_titles": [
+"f3c26599d38641b3",
+"cac3821c0a3b2933",
 "465fc1752d6fbf56",
 "538f700313fe2f6e",
 "f7d0250fe77ff470",
@@ -2000,13 +2002,9 @@
 "bc1854461fa12c59",
 "3517792cb4907bfc",
 "854011cd34799c54",
-"c16231377cd14e4d",
-"870038cac0ace42d",
-"25eaaecee494c55a"
+"c16231377cd14e4d"
 ],
-"pending": [
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KaDl5dkxib2hEaDFiNWhrTjFBd0tCMkVJX2doR1EwWGpJZGladWFTcGZaQlZ0aUFTcjVVczlfWk1EY292bW9FQUh0YmJTOXc5OVd3bXVyeVVDQQ?oc=5"
-],
+"pending": [],
 "posted": [
 {
 "t": 1798288766.1847627,
@@ -2355,6 +2353,10 @@
 {
 "t": 1798880639.6809444,
 "text": "이란, 영국군 주둔 키프로스에 미사일 3발 발사 / 이란이 미국과 이스라엘의 대규모 공습에 대한 보복으로 영국 군사기지가 있는 키프로스를 향해 미사일을 발사했습니다. 키프로스 당국은 시리아 영공을 거쳐 자국으로 향하는 미사일 3발을 탐지하고 리마솔에 공습경보를 발령했습니다. 미사일 3발 중 2발은 바다에 떨어졌고 1발은 요격됐으며 공습경보는 15분 만에 해제됐습니다."
+},
+{
+"t": 1798880941.2016752,
+"text": "이스라엘군, 이란 마슈하드 공습…트럼프 \"모즈타바 사망 가능성 50∼70%\" / 이스라엘군은 2일 이란 동부 마슈하드에서 최고지도자 아야톨라 모즈타바 하메네이를 겨냥해 공습을 감행했습니다. 도널드 트럼프 미국 대통령은 모즈타바 하메네이와 아흐마드 바히디 혁명수비대 총사령관이 숨졌을 가능성이 50대50 또는 70대30이라고 밝혔습니다. 이란 측은 아직 하메네이 최고지도자의 생사를 확인하지 않고 있습니다."
 }
 ]
 }
