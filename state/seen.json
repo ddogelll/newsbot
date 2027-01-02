@@ -1,6 +1,9 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20270102040900079",
+"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNX0F0WDlTaDZRQmhhRHhOaDVNQ2c1aFpmazJZQ1RDel9VT05Cb3U2Y3otb1I1Mk5jNUZ2dTV3dUNaNnpRTHNqeHpmT2phWlNYdVE?oc=5",
+"https://www.yna.co.kr/view/AKR20270102040000009",
 "https://www.yna.co.kr/view/AKR20270102039300079",
 "https://www.yna.co.kr/view/AKR20270102035700071",
 "https://www.yna.co.kr/view/AKR20270102037351071",
@@ -997,12 +1000,12 @@
 "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
 "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
 "https://www.yna.co.kr/view/AKR20261230010000009",
-"https://www.yna.co.kr/view/AKR20261230009600072",
-"https://www.yna.co.kr/view/AKR20261229147000003",
-"https://news.google.com/rss/articles/CBMiYEFVX3lxTE94YVdKcEYxOHJ2ZG9ETnJLejZWNzlvUVhsQmZjZTdQRVFIU3FoeUMtMHFDd3dBQ1B2M2YtcUZoOVUyUTdBQ251T1FoT0VRbEZZLWRzdko2MlpzbzdPLWxhWdIBeEFVX3lxTE14Q2RjbGpCTXZKN3UzQWU1U3Y0MTFXODFsZGRTTnczRDlvVjZuczJwaWNmY3lyZWZHUVl4LUowdDdTZzJ3T195cWpwX2VIeU85Qmx0ZUtSbGZwcDZyYkZJUnh0RnhIcExTbzBGM1JWT2NYa3luNHpLMQ?oc=5",
-"https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzVRQ2dnamQ2eWZoaWxVVmd1U3RlYW15eWgyOFFLOXNaUXFjb2dqYW5nZnptbl82a2FUMFM3TGFrSG1vN2tXNHdxdE1SQTk2UTVyYVRQaV8zYlp1N2gzWmxIRW9vbVVPbmdwZW45X0MwczdqQ3h0RXFuVFEza0NQNkEydWFzRFdDajRFdm5Tc0hpWE5fOW1PYktCRWJjZkNZanlObWprU09wT0FyZnBCcUY0TmpHSGtkVWpWZ2FJcGV1Y0RpOXdZ?oc=5"
+"https://www.yna.co.kr/view/AKR20261230009600072"
 ],
 "seen_titles": [
+"983d82b334c02b72",
+"329a9e3188d07bd5",
+"f8fb0b373ee67358",
 "228220dfb6bd9c30",
 "13062cb349c6213f",
 "93f5703991115ba6",
@@ -1999,10 +2002,7 @@
 "7eac37b413eeec38",
 "7635f0fe92e52275",
 "1a18959688290e61",
-"a32f96708a014232",
-"0f622a5f08807a8e",
-"d65bda5fa021c196",
-"e8f22b62583cd29b"
+"a32f96708a014232"
 ],
 "pending": [],
 "posted": [
@@ -2329,6 +2329,10 @@
 {
 "t": 1798858143.0696397,
 "text": "미국과 이스라엘의 이란 공습 재개로 사이드 잘릴리 전 핵협상 대표 사망 / 미국과 이스라엘의 이란 공격 재개로 사이드 잘릴리 전 이란 핵협상 대표가 사망했다고 이란 국영 IRIB 방송이 보도했습니다. 최고지도자의 수석보좌관이자 최고국가안보회의 내 최고지도자 대표를 지낸 사이드 잘릴리 박사의 사망이 공식 확인되었습니다."
+},
+{
+"t": 1798859958.2483418,
+"text": "이란 원자력청, 포르도 핵시설 공습 피해 공식 확인 / 이란 원자력청이 포르도 핵시설이 공격을 받았다고 공식 확인했습니다. 관련 소식은 연합뉴스를 통해 보도되었습니다."
 }
 ]
 }
