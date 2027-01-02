@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMie0FVX3lxTFBZaTh6UWZDMWNPajh2bVRid0J0dE0xVUZvbUhVaFZTbXc1c1BqcXUtejJFSExzX0taNnVVYmlsYjNxQzlNeFNzdVFZMmI5N2hZb3F6bE5uVVRBaXloeFN6MzRDUE5EZF9EQi05Y1FLNzU2RDR0MVFqWXBmUQ?oc=5",
 "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
 "https://www.yna.co.kr/view/AKR20270102067600082",
 "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWkxWM29mUzFNa0hZYWFpTWpSV1RhYkpqenR4bHg5TW92V0JEdzdkQlNYNlBMLTJCdnpfODRGcmdVYkpneVRYS1dUSHlrenN0UEZXRHRaY21TZHBxZjRkZi1HQkg3ZExLTkxzWmVPZGdVOEdlYl9wLVdyUzA5eWs5ZVA1cmZIdXA4Q3J3V1Ayb2ZfWi0xYnptVVVB0gGfAUFVX3lxTE5vRFJ3aHpkMURETkdBaHlGc3M2bTI1VzZSbUJsQ2VmYnA2VW1OREgzVlFZNjhzLWtSei13S1VaVFdrOFNLRVpUXzl6eDZpWmV4ZmhBVzg1TmwtTGc3SVFKYnNRSHZ4dHlFMnRoV1ZCcHNoWXJKZTRRbjlEY0sya2dsRWtYS3ZiZ3BzZzhZcXJFWVNlMncxTVNpMk9VanhuUQ?oc=5",
@@ -999,10 +1000,10 @@
 "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzYtOGRjU0pDeE9tZ3c3Y0M3UWl0ejB1MEVOQkItUFZ1LXhfVWxjRE5yaVBBT0p5eDE1WVh6UmxZSm5jdnhxaXhVU2Jvd1AtSDZqRTRYZWRZT1k2SjA4aTFlenVIRE5YTVlhSVNWdV9pVGNoalRzV2pWYmViOHB1cg?oc=5",
 "https://www.yna.co.kr/view/AKR20261230049200009",
 "https://www.yna.co.kr/view/AKR20261230048900009",
-"https://www.yna.co.kr/view/AKR20261230050700051",
-"https://www.mk.co.kr/news/stock/12245796"
+"https://www.yna.co.kr/view/AKR20261230050700051"
 ],
 "seen_titles": [
+"f71e138fb6de99a8",
 "b0d4661ee3d9fff9",
 "ca7346e01820f5d2",
 "ecebce6ba280fb38",
@@ -2001,10 +2002,12 @@
 "698a6ba0cc0b844b",
 "667c1d1d2c0bf2ad",
 "824544806ff3edb4",
-"97f1a95426514f0c",
-"25907595bc871a5a"
+"97f1a95426514f0c"
 ],
-"pending": [],
+"pending": [
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mNzU0NUtWRkZKOXR0OHB4X1VwRTE2NjRZQ3FBazdya3U5dmZCUnR3QU5DMktCZWtITUdOdE5LSHBZeC1CSEJNRDlhaUtZaXB1R1J4N3NmZ0hwZw?oc=5",
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zQlFBUHhibzdidlh3SkZwMF9mUkZ6cktqajNlSHlPMURadkpPV2VibVJ6WE8tM1gwcnNXaGNrY0dNeU81SHh2YjF0WmZZY3pRZ0Fma3NTUXItZw?oc=5"
+],
 "posted": [
 {
 "t": 1798288766.1847627,
