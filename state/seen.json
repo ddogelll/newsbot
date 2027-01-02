@@ -1,6 +1,9 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lRks2ZDYySVg3em9oZXVmNEN5MUc5TVZXSThwQW9jSno3d0pRNm5naUw1VXowQ3FkN19TcXpVSi1BV1l1bXJCOS1sYjh2akFUTXQwRjlRZ3B4Zw?oc=5",
+"https://www.yna.co.kr/view/AKR20270102034200071",
+"https://www.yna.co.kr/view/AKR20270102034300071",
 "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xeUE4RUc1LXdWQ1FIMWo5cnk0Ums2aFdjQjRRZU81YmNRQV9VVkRoRGlCMExjUHhEM2dvOEhZUkR4Rm9GWlhacmFYek9JMXBDWlF3UzBWTQ?oc=5",
 "https://www.yna.co.kr/view/AKR20270102032700001",
 "https://www.yna.co.kr/view/AKR20270102031800003",
@@ -997,12 +1000,12 @@
 "https://news.google.com/rss/articles/CBMihgJBVV95cUxORWhJZnZrejRkclNOcU85SVZPUW9DS1dhTl8zNHhESUJSUXhqcXg0QVA0dUZrS2hud3VmMkRjX3UzY0tqN0pmTDdZZlVDWkpyajI1Rkowd1hNVWxxWWhraXRnTTlROE1wa2gzYzl6RDBQQWlnN3hySjIzNGRSVlJPdDVJTnQ0YklQeEMzNkxkS2JzblZIVVk2aEtROEJGWTFiRVY0VFY0VXBHenR5c0gzZ1R2SGZGR0pRSUZrWjdycG81aV84VGhjR0pnWXZjaVhpYkVfLWc3U3h5QjRJbTRWS08zZFQ4ZjVVUVdoV1JxRThkMG03U3ZMeElxQ01saUFoYVM3dXZ3?oc=5",
 "https://www.yna.co.kr/view/AKR20261230006000099",
 "https://www.yna.co.kr/view/AKR20261230003651071",
-"https://www.yna.co.kr/view/AKR20261230005700071",
-"https://www.yna.co.kr/view/AKR20261230005600072",
-"https://news.google.com/rss/articles/CBMikAJBVV95cUxORFI4YkJoRERjOU00SVJMb045OWtFZWZHYk9FRms0MTk5TjcwMmtqWlVDQnJhM1NBRUpBWTB4VllVV05fYWh6VXkybzh6Y2pYaGZMMzQ2bjM4el9zR2dmODNqaWdQRWJFNkh5dndkaWxISVJGbXB4aWJGbm9pblpFaVVrVFZheUVIOEZ1SnlqekdkUGZDR2c5dlU0ejVLSzd2Qk5VN25oOTBFeW9UMHBMdEt2SWZ4dkd6NjFVQ25nZEdFVUVQUDRKWEhkdzJhVGdvbktWZ2k3Xy01X1BCUDVUQ0hQbVl3TXZfZXN5aGtYMW5wSlhPTm55TUxDa1dIMnN1WW42Nk9ReHNTaFhldGk1Ng?oc=5",
-"https://www.yna.co.kr/view/AKR20261230005000072"
+"https://www.yna.co.kr/view/AKR20261230005700071"
 ],
 "seen_titles": [
+"47ca30ecd89d54b2",
+"f48cc3e3ea8a0dc9",
+"570f743b6deb94be",
 "b610e351cedf2594",
 "98eb107f34095e3b",
 "a98b2455f4cf1573",
@@ -1999,10 +2002,7 @@
 "c5babc7306b3458f",
 "47977a6d6402c3c6",
 "a3743141ba9f4d29",
-"9970daf52f3b5edf",
-"e254d68f932b3112",
-"bcdc9e5d250c1214",
-"4e58456480d98b78"
+"9970daf52f3b5edf"
 ],
 "pending": [],
 "posted": [
@@ -2317,6 +2317,10 @@
 {
 "t": 1798854544.0715153,
 "text": "산업통상부, 미국 이란 공습에 따른 원유 수급 및 가격 비상 모니터링 가동 / 산업통상부는 미국이 이란을 전격 공습하며 중동 위기가 고조됨에 따라 2일 오후 박동일 차관 주재로 원유 비상수급점검회의를 엽니다. 산업부 관계자는 원유 수급과 석유가격에 미칠 영향을 면밀히 모니터링하고 비상시 가용한 모든 수단을 준비하겠다고 밝혔습니다."
+},
+{
+"t": 1798855464.9794233,
+"text": "트럼프 미국 대통령, 이란 공격 지속 및 필요시 B-2 투입 시사 / 도널드 트럼프 미국 대통령은 이란 공격이 끝나려면 멀었다고 밝혔습니다. 트럼프 미국 대통령은 필요할 경우 B-2를 투입하겠다고 시사했습니다. 트럼프 미국 대통령은 이란 곡괭이산 타격 가능성이 매우 크다고 언급했습니다."
 }
 ]
 }
