@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20270102047500079",
 "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PNmhHYzI5MHVWb0FMZEltYzdqT0Vtc2JsdWJzQzYwQ3RNYUhfTFNNUUNBQ3hXSDVEdTM5SHAzM1B6dWZYd19ZXzNjakVGUQ?oc=5",
 "https://www.yna.co.kr/view/AKR20270102047400009",
 "https://www.yna.co.kr/view/AKR20270102046300079",
@@ -999,10 +1000,10 @@
 "https://www.yna.co.kr/view/AKR20261230009651072",
 "https://www.yna.co.kr/view/AKR20261230000600371",
 "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-"https://news.google.com/rss/articles/CBMikAFBVV95cUxQdndMSkNSVmN2WWNUYWY0MFIxNFhrbmQwTktrWFBISm1YLWdDNVN5ZndkUFdENFk1RzFDdnV3d3pmeFp2SmhnVE8wNjJEN3hSMTM0VDIxeE51dko3M1ZjaHdnb0Nra3pFOFdNRFJ3d2JhR3lUcVdCYmdaaEJIRm5RMVhZcXNJcU52Y1dadTVPeXU?oc=5",
-"https://www.yna.co.kr/view/AKR20261230022500008"
+"https://news.google.com/rss/articles/CBMikAFBVV95cUxQdndMSkNSVmN2WWNUYWY0MFIxNFhrbmQwTktrWFBISm1YLWdDNVN5ZndkUFdENFk1RzFDdnV3d3pmeFp2SmhnVE8wNjJEN3hSMTM0VDIxeE51dko3M1ZjaHdnb0Nra3pFOFdNRFJ3d2JhR3lUcVdCYmdaaEJIRm5RMVhZcXNJcU52Y1dadTVPeXU?oc=5"
 ],
 "seen_titles": [
+"b1b437bc79163ea5",
 "dae09268c429364a",
 "e39a6257221d0b4e",
 "4ebaaee1742ef32f",
@@ -2001,8 +2002,7 @@
 "975f11da3308a686",
 "816c7074701fdbe4",
 "21884a6865ee1c73",
-"75fd39d263552ed9",
-"b5e8516d7bc71d0b"
+"75fd39d263552ed9"
 ],
 "pending": [],
 "posted": [
@@ -2333,6 +2333,10 @@
 {
 "t": 1798859958.2483418,
 "text": "이란 원자력청, 포르도 핵시설 공습 피해 공식 확인 / 이란 원자력청이 포르도 핵시설이 공격을 받았다고 공식 확인했습니다. 관련 소식은 연합뉴스를 통해 보도되었습니다."
+},
+{
+"t": 1798868040.85348,
+"text": "이란 혁명수비대, 페르시아만과 오만해 유조선 접안 전면 금지 / 이란 혁명수비대가 미국과 이스라엘의 공습에 대응해 2일 오후 5시를 기해 페르시아만과 오만해 내 원유 터미널에 유조선 접안을 전면 금지한다고 발표했습니다. 혁명수비대는 명령을 어기는 모든 원유 터미널은 정당한 공격 표적으로 간주할 것이라고 경고했습니다. 또한 민간 기반 시설과 인사를 겨냥한 공격이 계속될 경우 다음 대응 역시 기반 시설을 향할 것이라고 덧붙"
 }
 ]
 }
