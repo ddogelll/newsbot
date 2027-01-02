@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20270102061400009",
 "https://www.yna.co.kr/view/AKR20270102061300109",
 "https://www.yna.co.kr/view/AKR20270102036151504",
 "https://www.yna.co.kr/view/AKR20270102060700109",
@@ -999,10 +1000,10 @@
 "https://www.yna.co.kr/view/AKR20261230034300063",
 "https://www.yna.co.kr/view/AKR20261230029900008",
 "https://www.yna.co.kr/view/AKR20261230030000017",
-"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uQ0dzTDJaZEF5eWtkcTMwSF9mZ0ZlMUFTUVhHMWUtcmJXc1hpcTFCc1htazZ3UkoxRVYxTmhiUVBGUGVzSDgwUWo1c2hyWWNWdTJHNUJ2dlRwWUdrNVNV?oc=5",
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oYmFjUGZ1LVBiTU9YY0JnamNfYUlVYXNqMzJIUGlxM0xrLXRHTUxuUW80UFdkNVpyUWNDNmNvdlpmZ2lVQS16X2Zpc3JYZ3VoeEJ2YmgzdU5DZw?oc=5"
+"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uQ0dzTDJaZEF5eWtkcTMwSF9mZ0ZlMUFTUVhHMWUtcmJXc1hpcTFCc1htazZ3UkoxRVYxTmhiUVBGUGVzSDgwUWo1c2hyWWNWdTJHNUJ2dlRwWUdrNVNV?oc=5"
 ],
 "seen_titles": [
+"e71661770f437fa7",
 "454372d4909a1fcb",
 "a05f4e5af76aae3d",
 "af2ed49812ae8e9a",
@@ -2001,8 +2002,7 @@
 "6327363c5c71da2d",
 "49294daa2c6639ae",
 "b745bf02a8e5dfaf",
-"7d994e399524ca2a",
-"763638ad02f47c10"
+"7d994e399524ca2a"
 ],
 "pending": [],
 "posted": [
@@ -2345,6 +2345,10 @@
 {
 "t": 1798879003.4349377,
 "text": "사우디·이라크 미국 대사관 드론 공격 받아 / 미국과 이스라엘의 공격 재개에 따른 이란의 반격으로 사우디아라비아와 이라크의 미국 대사관이 드론 공격을 받았습니다. 사우디 수도 리야드의 미국 대사관은 세 차례 드론 공격을 받아 시설에서 화재가 발생했습니다. 이라크 바그다드 주재 미국대사관도 오전 다섯 차례에 걸쳐 드론 공격을 받았습니다. 이란 혁명수비대는 오만과 바레인의 미군 주요 기지를 표적으로 공격했"
+},
+{
+"t": 1798879142.281045,
+"text": "미국, 호르무즈 해협 통과 선박 안보 지원 전격 중단 / 미국이 이란 공습을 재개한 직후 호르무즈 해협 통과 선박에 대한 안보 지원을 중단했습니다. 미군은 해운업체들에 지원 중단을 통보하면서 해협 통항을 권장하지 않으며 선원과 선박의 안전을 보장할 수 없다고 설명했습니다. 이란 이슬람혁명수비대는 걸프해역과 오만만의 석유 터미널에 유조선 접안을 금지했습니다."
 }
 ]
 }
