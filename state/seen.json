@@ -1,6 +1,11 @@
 {
 "initialized": true,
 "seen_links": [
+"https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5ZFJieXRyRV9UY2hHZjZGejA2cjBxb0RncWNYeE0ycm4tampKUV9lZWJSdGZmWW9BMWtXdlZyOFFvN25XbnZzeldHYmIwdlNjbldPM3JNTXFQTERm?oc=5",
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SMm9OS1RUMDFpS004VU0zUVA2Z2lwZHFfcWFFR3JfdmJHQmNnVUZRRHpSQWJBTTQ3X2k1OUNQakJ3eDZlZm5xM1ppcTZGaC1PT25lVFdPYm9jQQ?oc=5",
+"https://www.yna.co.kr/view/AKR20270102032552071",
+"https://www.yna.co.kr/view/AKR20270102013253071",
+"https://news.google.com/rss/articles/CBMijwFBVV95cUxQdlh3YkFDTWM1U1NRR2hHNkhqSXg5My04Q1ZaM2R5S1BNcUZZNWZTWDVMNlBOMDdNdV9sdzQ5VGpNdlE2aWNvWnk4SmFJTmxPMVB6UFptVFRMME93UVM1UVdhS0pnSGFRX3ZVeF9uNHhZa3labmNkNGtWYy1UbzhNeFVlSmhucDVGQkNidXlBRQ?oc=5",
 "https://www.yna.co.kr/view/AKR20270102043851004",
 "https://www.yna.co.kr/view/AKR20270102058252003",
 "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VaDFLMDJLc0c1c2otNjhxaVVzUUctcmxBbmx3LW5Ma0FUYkxWM083cEFVTTBEWnV1VXFjUldvcmdweWctel9SOWxWRFdUS1pyanfSAVNBVV95cUxQZzJSb2JrejE0TGRYOThNZFFydlFpNkF3ak54Q3JRRlVoNlhMRjNKM2JiNzlqQm96NXhNT1hwRUN3Q1YybHFnZEhnYmdMV0NRV2VuOA?oc=5",
@@ -995,14 +1000,14 @@
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oYmFjUGZ1LVBiTU9YY0JnamNfYUlVYXNqMzJIUGlxM0xrLXRHTUxuUW80UFdkNVpyUWNDNmNvdlpmZ2lVQS16X2Zpc3JYZ3VoeEJ2YmgzdU5DZw?oc=5",
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lTzFURS10NmUtbEt1Skh3cjdlVkpfVXNLaVRVQU5qODVBOGZCQmxrUU9hSGl5MVEwaEozNnFkLXJITTUtV0Y3WDdXT2xrNlhndXYzX21jU1lLZw?oc=5",
 "https://www.yna.co.kr/view/AKR20261230034600008",
-"https://www.yna.co.kr/view/AKR20261230034500008",
-"https://www.mk.co.kr/news/stock/12245722",
-"https://www.yna.co.kr/view/AKR20261230031600051",
-"https://www.yna.co.kr/view/AKR20261229168300017",
-"https://www.yna.co.kr/view/AKR20261230033000003",
-"https://www.yna.co.kr/view/AKR20261230022600071"
+"https://www.yna.co.kr/view/AKR20261230034500008"
 ],
 "seen_titles": [
+"0e32cf182786a867",
+"630db9fa9bebcb78",
+"129c028d6701e568",
+"457e834436d1f62e",
+"3186da93c63cc984",
 "0215efff2b2318c4",
 "c04907bf0d4ebc6b",
 "4d2e09eb8d5dd583",
@@ -1997,16 +2002,9 @@
 "763638ad02f47c10",
 "8f62eb70a79dcdb2",
 "891838d6eeb7d7ef",
-"3d7b9f3cb1b90a7f",
-"e59098aaf358f8e7",
-"b0a17e3c522b4e92",
-"7b261cbf03eb631d",
-"b595bcc4e695536e",
-"d1baabf78a4756d4"
+"3d7b9f3cb1b90a7f"
 ],
-"pending": [
-"https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5ZFJieXRyRV9UY2hHZjZGejA2cjBxb0RncWNYeE0ycm4tampKUV9lZWJSdGZmWW9BMWtXdlZyOFFvN25XbnZzeldHYmIwdlNjbldPM3JNTXFQTERm?oc=5"
-],
+"pending": [],
 "posted": [
 {
 "t": 1798288766.1847627,
@@ -2339,6 +2337,10 @@
 {
 "t": 1798868040.85348,
 "text": "이란 혁명수비대, 페르시아만과 오만해 유조선 접안 전면 금지 / 이란 혁명수비대가 미국과 이스라엘의 공습에 대응해 2일 오후 5시를 기해 페르시아만과 오만해 내 원유 터미널에 유조선 접안을 전면 금지한다고 발표했습니다. 혁명수비대는 명령을 어기는 모든 원유 터미널은 정당한 공격 표적으로 간주할 것이라고 경고했습니다. 또한 민간 기반 시설과 인사를 겨냥한 공격이 계속될 경우 다음 대응 역시 기반 시설을 향할 것이라고 덧붙"
+},
+{
+"t": 1798877357.1960773,
+"text": "미국과 이스라엘, 이란 전역 대규모 공습 및 초대형 비핵폭탄 GBU-43 투하 / 도널드 트럼프 미국 대통령이 이스라엘과 함께 새해 첫날 이란에 대한 대규모 공습을 감행했습니다. 미군은 이란 이슬람혁명수비대 해군 기지가 있는 파르시섬에 무게가 약 9.8t인 GBU-43 대형 공중폭발탄 1발을 투하했습니다. 이란 적신월사에 따르면 전체 31개 주 중 최소 27개 주가 공격받았으며 민간인 최소 9명이 사망했습니다."
 }
 ]
 }
