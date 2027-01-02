@@ -1,6 +1,7 @@
 {
 "initialized": true,
 "seen_links": [
+"https://www.yna.co.kr/view/AKR20270102061300109",
 "https://www.yna.co.kr/view/AKR20270102036151504",
 "https://www.yna.co.kr/view/AKR20270102060700109",
 "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5ZFJieXRyRV9UY2hHZjZGejA2cjBxb0RncWNYeE0ycm4tampKUV9lZWJSdGZmWW9BMWtXdlZyOFFvN25XbnZzeldHYmIwdlNjbldPM3JNTXFQTERm?oc=5",
@@ -999,10 +1000,10 @@
 "https://www.yna.co.kr/view/AKR20261230029900008",
 "https://www.yna.co.kr/view/AKR20261230030000017",
 "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uQ0dzTDJaZEF5eWtkcTMwSF9mZ0ZlMUFTUVhHMWUtcmJXc1hpcTFCc1htazZ3UkoxRVYxTmhiUVBGUGVzSDgwUWo1c2hyWWNWdTJHNUJ2dlRwWUdrNVNV?oc=5",
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oYmFjUGZ1LVBiTU9YY0JnamNfYUlVYXNqMzJIUGlxM0xrLXRHTUxuUW80UFdkNVpyUWNDNmNvdlpmZ2lVQS16X2Zpc3JYZ3VoeEJ2YmgzdU5DZw?oc=5",
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lTzFURS10NmUtbEt1Skh3cjdlVkpfVXNLaVRVQU5qODVBOGZCQmxrUU9hSGl5MVEwaEozNnFkLXJITTUtV0Y3WDdXT2xrNlhndXYzX21jU1lLZw?oc=5"
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oYmFjUGZ1LVBiTU9YY0JnamNfYUlVYXNqMzJIUGlxM0xrLXRHTUxuUW80UFdkNVpyUWNDNmNvdlpmZ2lVQS16X2Zpc3JYZ3VoeEJ2YmgzdU5DZw?oc=5"
 ],
 "seen_titles": [
+"454372d4909a1fcb",
 "a05f4e5af76aae3d",
 "af2ed49812ae8e9a",
 "0e32cf182786a867",
@@ -2001,8 +2002,7 @@
 "49294daa2c6639ae",
 "b745bf02a8e5dfaf",
 "7d994e399524ca2a",
-"763638ad02f47c10",
-"8f62eb70a79dcdb2"
+"763638ad02f47c10"
 ],
 "pending": [],
 "posted": [
@@ -2341,6 +2341,10 @@
 {
 "t": 1798877357.1960773,
 "text": "미국과 이스라엘, 이란 전역 대규모 공습 및 초대형 비핵폭탄 GBU-43 투하 / 도널드 트럼프 미국 대통령이 이스라엘과 함께 새해 첫날 이란에 대한 대규모 공습을 감행했습니다. 미군은 이란 이슬람혁명수비대 해군 기지가 있는 파르시섬에 무게가 약 9.8t인 GBU-43 대형 공중폭발탄 1발을 투하했습니다. 이란 적신월사에 따르면 전체 31개 주 중 최소 27개 주가 공격받았으며 민간인 최소 9명이 사망했습니다."
+},
+{
+"t": 1798879003.4349377,
+"text": "사우디·이라크 미국 대사관 드론 공격 받아 / 미국과 이스라엘의 공격 재개에 따른 이란의 반격으로 사우디아라비아와 이라크의 미국 대사관이 드론 공격을 받았습니다. 사우디 수도 리야드의 미국 대사관은 세 차례 드론 공격을 받아 시설에서 화재가 발생했습니다. 이라크 바그다드 주재 미국대사관도 오전 다섯 차례에 걸쳐 드론 공격을 받았습니다. 이란 혁명수비대는 오만과 바레인의 미군 주요 기지를 표적으로 공격했"
 }
 ]
 }
